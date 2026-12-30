@@ -14,7 +14,7 @@
     var d = dict[lang] || dict.en;
     document.documentElement.lang = lang === 'fil' ? 'fil' : 'en';
     document.querySelectorAll('[data-i18n]').forEach(function (el) { var v = d[el.getAttribute('data-i18n')]; if (v) el.textContent = v; });
-    ['placeholder', 'aria-label'].forEach(function (a) {
+    ['placeholder', 'aria-label', 'title'].forEach(function (a) {
       document.querySelectorAll('[data-i18n-' + a + ']').forEach(function (el) { var v = d[el.getAttribute('data-i18n-' + a)]; if (v) el.setAttribute(a, v); });
     });
     listeners.forEach(function (f) { f(); });
@@ -93,14 +93,16 @@
       }).filter(Boolean).sort(function (a, b) { return b.score - a.score; }).slice(0, 50);
       hits.forEach(function (h) {
         var li = document.createElement('li');
-        var kind = document.createElement('span'); kind.className = 'kind'; kind.textContent = h.r.k;
+        var kind = document.createElement('span'); kind.className = 'kind';
+        var kindKeys = { 'Page': 'kind_page', 'Service': 'kind_service', 'Office': 'kind_office', 'Official': 'kind_official', 'Project': 'kind_project', 'Hotline': 'kind_hotline', 'Transparency category': 'kind_transparency', 'Document': 'kind_document', 'Ordinance': 'issuance_ordinance', 'Resolution': 'issuance_resolution' };
+        kind.textContent = T(kindKeys[h.r.k] || h.r.k);
         var a = document.createElement('a'); a.href = BASE + h.r.u; a.textContent = h.r.t;
         li.appendChild(kind); li.appendChild(a); results.appendChild(li);
       });
       count.textContent = hits.length + ' ' + T('records');
       none.hidden = hits.length !== 0;
     }
-    fetch(BASE + 'search-index.json').then(function (r) { return r.json(); }).then(function (j) { index = j; render(); }).catch(function () { count.textContent = 'Search could not load. Browse by topic from the menu.'; });
+    fetch(BASE + 'search-index.json').then(function (r) { return r.json(); }).then(function (j) { index = j; render(); }).catch(function () { count.textContent = T('search_error'); });
     input.addEventListener('input', function () {
       var u = new URL(location.href); if (input.value) u.searchParams.set('q', input.value); else u.searchParams.delete('q');
       history.replaceState(null, '', u); render();
