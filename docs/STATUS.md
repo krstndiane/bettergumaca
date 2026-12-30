@@ -16,12 +16,14 @@ Kept by the Lead. Last updated 2026-12-30.
 | S3 | Site | Merged | Officials page: 12 records, checked by the Site agent at 360px and 1280px; Lead reviewed the phone screenshot |
 | S4 | Site | Merged, follow-up assigned | Budget page works empty. Follow-up S4b: published amounts, filter, Filipino labels |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
-| D4 | Data | Being checked | 40 projects on `data-d4-records`, not merged. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
+| D4 | Data | Checked, merges with S4b | 40 projects on `data-d4-records`, all matched on 2026-12-30. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
 | D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service |
 | S5 | Site | Waiting | S4b. Links, accessibility, keyboard and contrast |
-| C1 | Checker | In progress: D4 | Done: D1, D2, D2b, D2c, D3, D5 |
+| C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
+| T1 | Diane | Collecting | Signed consent forms from tricycle drivers and TODA dispatchers |
+| T2 | Site | Waiting | S4b. Tricycle page, built and tested with made-up records |
 | B1 | Budget | Waiting | O5 |
 
 ## Deviations from the plan
@@ -41,6 +43,8 @@ Diane asked the Lead on 2026-12-30 to do what is best for now. Until the reviewe
 - A phone number that may have been personal was removed from the files and from the git history before the first push.
 - Project amounts: the sources print approved budgets and project costs, not contract amounts. `projects.json` gets two more fields, `published_amount` (the exact printed figure) and `published_amount_label` (what the source calls it). `contract_amount` stays null unless a source gives one. Amounts are never described as money spent, and never added up.
 - PhilGEPS "Awarded" is the status of a notice, not the progress of the works. The site must say so.
+- Tricycle page (Diane, 2026-12-30): list any willing driver or TODA dispatcher who signs the consent form. Show name or nickname, number, TODA, body number, parking spot, barangays served, days and hours, night trips, and the date last confirmed. No home addresses, licence numbers or photos. No bookings and no promise of a ride.
+- The tricycle list is a private file supplied only when the site is built for publishing. It is never committed. Without it, the page explains that no one is listed yet. Removal requests are acted on right away.
 
 ## Empty searches
 

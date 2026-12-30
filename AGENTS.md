@@ -29,6 +29,7 @@ Better Gumaca is an independent, unofficial civic portal for the Municipality of
 - New or changed records get `needs-review`, with a `note` saying what a person must check. A rechecked record whose facts are all unchanged keeps its status.
 - Missing value: `null`. Document that cannot be found: `not-found` with a note. Never write that something does not exist.
 - Official work contacts only. No personal numbers, home addresses or resident data. If an office's published contact looks personal, flag it.
+- One exception, approved by Diane on 2026-12-30: tricycle drivers and TODA dispatchers who signed the consent form. Their details never go in this repository, its history, issues or test files; use made-up records for testing.
 - Report: `npm run validate` output, records added or changed, and anything odd or conflicting with its source link.
 
 ## Site

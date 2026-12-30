@@ -49,6 +49,7 @@ All records share the trust fields `id`, `source_org`, `source_label`, `source_u
 - Official titles, fees and numbers are copied exactly, never paraphrased.
 - "Not found" is never written as "does not exist".
 - Only official work contacts are published. No home addresses, personal numbers or resident data.
+- Exception (Diane, 2026-12-30): tricycle drivers and TODA dispatchers who sign a consent form. Their list is kept outside this repository. See `docs/STATUS.md`.
 - gumaca.gov.ph showed automated fetches a false "under construction" page in November, so read it in a real browser.
 
 ### Shared fields for the two new files
