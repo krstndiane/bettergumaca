@@ -3,72 +3,87 @@
     "id": "ord-12-2019",
     "number": "Municipal Ordinance No. 12-2019",
     "title": "An Ordinance Establishing the Prominent Clinic of the Municipality of Gumaca, Quezon and Defining its Operations, Functions and Administration",
-    "issued": null,
-    "filed": null,
+    "issued": "2019-07-22",
+    "filed": "2024-02-02",
     "registration": "ONAR 24-0140",
-    "url": "https://naro.law.upd.edu.ph/documents/3449",
+    "url": "https://naro.law.upd.edu.ph/issuances/3449",
     "source_org": "Office of the National Administrative Register, UP Law Center",
     "source_label": "National Administrative Register (NARO) record",
-    "source_url": "https://naro.law.upd.edu.ph/documents/3449",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3449",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person since the latest change: compare the number, title, both dates and the registration number with the register page. NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Title and dates copied from the NARO record page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Links updated from /documents/3449, which no longer opens; dates issued and filed added from the register page; title unchanged; status set to needs-review."
       }
     ]
   },
   {
     "id": "ord-39-2023",
     "number": "Municipal Ordinance No. 39-2023",
-    "title": "An Ordinance Providing for a Community-Based Mental Health Program and Delivery System in the Municipality of Gumaca, Quezon and Appropriating Funds Therefor",
-    "issued": null,
-    "filed": null,
+    "title": "An Ordinance Providing for a Community-Based Mental Health Program and Delivery System in the Municipality of Gumaca, Quezon and Appropriating Funds Therefor.",
+    "issued": "2023-09-25",
+    "filed": "2024-02-02",
     "registration": "ONAR 24-0140",
-    "url": "https://naro.law.upd.edu.ph/documents/3621",
+    "url": "https://naro.law.upd.edu.ph/issuances/3621",
     "source_org": "Office of the National Administrative Register, UP Law Center",
     "source_label": "National Administrative Register (NARO) record",
-    "source_url": "https://naro.law.upd.edu.ph/documents/3621",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3621",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person since the latest change: compare the number, title, both dates and the registration number with the register page. NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Title and dates copied from the NARO record page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Links updated from /documents/3621, which no longer opens; dates issued and filed added from the register page; final full stop added to the title to match the register; status set to needs-review."
       }
     ]
   },
   {
     "id": "ord-51-2023",
     "number": "Municipal Ordinance No. 51-2023",
-    "title": "An Ordinance Requiring all Establishments that Engage in Food Business to Provide Free Potable Water to their Customers in the Municipality of Gumaca, Quezon",
+    "title": "An Ordinance Requiring all Establishments that Engage in Food Business to Provide Free Potable Water to their Customers in the Municipality of Gumaca, Quezon.",
     "issued": "2023-12-04",
     "filed": "2024-02-02",
     "registration": "ONAR 24-0140",
-    "url": "https://naro.law.upd.edu.ph/documents/3396",
+    "url": "https://naro.law.upd.edu.ph/issuances/3396",
     "source_org": "Office of the National Administrative Register, UP Law Center",
     "source_label": "National Administrative Register (NARO) record",
-    "source_url": "https://naro.law.upd.edu.ph/documents/3396",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3396",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person since the latest change: compare the number, title, both dates and the registration number with the register page. NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Title and dates copied from the NARO record page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Links updated from /documents/3396, which no longer opens; final full stop added to the title to match the register; dates unchanged; status set to needs-review."
       }
     ]
   },
   {
     "id": "ord-53-2023",
     "number": "Municipal Ordinance No. 53-2023",
-    "title": "An Ordinance Providing Free School Supplies to Public School Pre-Elementary and Elementary Students in the Municipality of Gumaca and Appropriating Funds Therefor",
+    "title": "An Ordinance Providing Free School Supplies to Public School Pre-Elementary and Elementary Students in the Municipality of Gumaca and Appropriating Funds Therefor.",
     "issued": "2023-12-11",
     "filed": "2024-02-02",
     "registration": "ONAR 24-0140",
@@ -76,14 +91,2527 @@
     "source_org": "Office of the National Administrative Register, UP Law Center",
     "source_label": "National Administrative Register (NARO) record",
     "source_url": "https://naro.law.upd.edu.ph/issuances/3387",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person since the latest change: compare the number, title, both dates and the registration number with the register page. NARO describes itself as a research and reference catalogue; certified copies for official use must be obtained from the UP Law Center.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Title and dates copied from the NARO record page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Final full stop added to the title to match the register; links and dates unchanged; status set to needs-review."
+      }
+    ]
+  },
+  {
+    "id": "ord-1-2022",
+    "number": "Kautusang Bayan Blg. 1-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Bagong Taripa sa mga Pampasadang Tricycle sa mga Lansangang Nasasakupan ng Bayan ng Gumaca, Quezon at Nag-aamyenda sa Anumang Kautusang Bayan na Sumasalungat Dito.",
+    "issued": "2022-04-01",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3306",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3306",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-2-2022",
+    "number": "Municipal Ordinance no. 2-2022",
+    "title": "An Ordinance Reclassifying a Parcel of Land Situated in Barangay Panikihan, Municipality of Gumaca, Quezon Containing an Area of Eleven Thosuand Five Hundred and Seventy Four Square Meters (11,574 SQ.M.), More or Less, Covered by TCT No. T-486502 from Institutional to Commercial.",
+    "issued": "2022-04-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3307",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3307",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-6-2018",
+    "number": "Kautusang Bayan Blg. 6-2018",
+    "title": "Kautusang Bayan na Nagtatakda ng Komposisyon, Kapangyarihan at Gawain ng Acquired Immune Deficiency Syndrome (AIDS) Council ng Bayan ng Gumaca, Quezon at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalabag Dito",
+    "issued": "2018-04-16",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3309",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3309",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-16-2023",
+    "number": "Municipal Ordinance No. 16-2023",
+    "title": "An Ordinance Enacting the Gumaca, Quezon Barangay Health Workers (BHW) and Barangay Nutrition Scholars (BNS) Assistance, Benefits and Incentive Code of 2023.",
+    "issued": "2023-04-17",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3310",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3310",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-7-2020",
+    "number": "Kautusang Blg. 7-2020",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Sinumang Tao sa mga Lugar na Nasasakupan ng Bayan ng Gumaca, Quezon sa Panahon na Pinaiiral ang \"Enhanced Community Quarnatine\" at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalabag Dito",
+    "issued": "2020-04-23",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3311",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3311",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-17-2023",
+    "number": "Kautusang Bayan Blg. 17-2023",
+    "title": "Isang Kautusang Bayan na Nagtatakda ng Patakaran at Alituntunin Para sa Pagtatatag, Pagpapalakad at Pagpapanatili ng Sabungan sa Bayan ng Gumaca, Quezon at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalalabag Dito",
+    "issued": "2023-04-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3312",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3312",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-18-2023",
+    "number": "Kautusang Bayan Blg. 18-2023",
+    "title": "Isang Kautusang Bayan na Pansamantalang Nagsasara sa mga Lokal na Daan na Pagtatayuan ng Baluarte at Nagsususpendi o Nagpapaliban sa Pagpapatupad ng Kautusang Bayan Blg. 5-2017 at Iba Pang Umiiral na Kautusang Bayan Upang Bigyang Daan ang mga Gawain Para sa Pagdiriwang ng Araña't Baluarte Festival ng Bayan ng Gumaca Simula Mayo 3, 2023 Hangang Mayo 17, 2023",
+    "issued": "2023-04-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3313",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3313",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-8-2019",
+    "number": "Municipal Ordinance no. 8-2019",
+    "title": "An Ordinance Enacting the 2019 Children's Code of the Municipality of Gumaca, Quezon.",
+    "issued": "2019-04-29",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3314",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3314",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-9-2019",
+    "number": "Municipal Ordinance No. 9-2019",
+    "title": "An Ordinance Enacting the 2019 Modified Gender and Development Code of the Municipality of Gumaca, Quezon and other Purposes",
+    "issued": "2019-04-29",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3316",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3316",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-13-2023",
+    "number": "Municipal Ordinance No. 13-2023",
+    "title": "An Ordinance Declaring Every Last Week of June as the LGBTQIA+ Pride Festival Celebration in the Municipality of Gumaca, Creating Its Local Steering Committee and Providing Funds Thereof.",
+    "issued": "2023-04-04",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3317",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3317",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-14-2023",
+    "number": "Kautusang Bayan Blg. 14-2023",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagdiriwang ng Linggo ng mga May Kapansanan sa Bayan ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-04-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3318",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3318",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-15-2023",
+    "number": "Municipal Ordinance No. 15-2023 (Appropriation Ordinance no. 2-2023)",
+    "title": "An Ordinance Authorizing Supplemental Budget No. 1 of Municipal Government of Gumaca for Fiscal Year 2023 Amounting to One Hundred Million Seven Hundred Thirty One Thousand Three Hundred Ninety Six Pesos and Eighteen Centavos (Php 101,731,396.18) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2023-04-05",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3319",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3319",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The amount in words and the amount in figures in the register title do not agree; both are copied as shown.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-7-2019",
+    "number": "Kautusang Bayan Blg. 7-2019",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Palarong Pambayan Para sa Isports na Basketbol at Nagtatakda ng Multa at Parusa sa Sinumang Lalabag Dito.",
+    "issued": "2019-04-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3321",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3321",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-115-2016",
+    "number": "Kapisayahan Blg. 115-2016",
+    "title": "Kapasiyahan na Nagpapatibay sa Isang Kautusang Bayan na Nagdedeklara na Labag sa Batas ang Anumang Gawa, Salita, Aksyon at Pag-uugali ng Diskriminasyon Batay sa Kasarian, Pisikal na Kalagayan (PWD'S), Pagkakakilanlan, Oryentasyong Sekswal, Lahi o Lipi, Kulay, Angkan, Pinagmulang Bansa o Etnikong Pinagmulan, Relihiyong Kinaaaniban o Paniniwala at Nagtatakda ng Multa o Parusa sa Sinumang Lalabag Dito.",
+    "issued": "2016-04-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3323",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3323",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register spells the number as \"Kapisayahan\"; it is copied as shown.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-120-2016",
+    "number": "Resolution No. 120-2016",
+    "title": "A Resolution Enacting Municipal Ordinance Authorizing Supplemental Budget No. 1 of Municipal Government of Gumaca for Fiscal Year 2016 Amounting to Thirty Million Eight Hundred Ninety One Thousand Six Hundred Seventy Three Pesos and Thirty Nine Centavos (Php 30,891,673.39) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2016-04-25",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3324",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3324",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-15-2017",
+    "number": "Kautusang Bayan Blg. 15-2017",
+    "title": "Kautusang Bayan na Nagtataguyod sa Pamahalaang Lokal ng Bayan ng Gumaca, Quezon Bilang Isang Pambayang Tanggapan na Ligtas sa Ipinagbabawal na Gamot o Anumang Kahalintulad na Sangkap o Substansya at Nagtatakda ng Parusa sa Sinumang Lalabag Dito.",
+    "issued": "2017-08-14",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3327",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3327",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-29-2023-3328",
+    "number": "Kautusang Blg. 29-2023",
+    "title": "Kautusang Bayan na Nag-aatas sa mga May-ari o Tagapamahala ng mga Swimming Resort, Beach resort at ng Iba Pang Kahalintulad nito sa Bayan ng Gumaca, Quezon na Magtalaga ng Nakahimpil na \"Safety Personnel\" at Magkaroon ng Nakahandang mga Kagamitang Pangunang Lunas at Nagpapataw ng Parusa o/at Multa sa Sinumang Lalalabag Dito",
+    "issued": "2023-08-14",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3328",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3328",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3329); check the number against the official copy. The register gives this same title to Kautusang Bayan Blg. 25-2023 (record 3448).",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-29-2023-3329",
+    "number": "Kautusang Bayan Blg. 29-2023",
+    "title": "Kautusang Bayan na Nag-aatas sa Lahat ng mga Pambayang Tanggapan ng Pamahalaang Bayan ng Gumaga na Gamitin o Gugulin ang Hindi Bababa sa Sampung Porsyento (10%) ng Kanikanilang Kinauukulang Pinagtibay na Annual Procurement Plans (APPs) Upang Ibili ng mga Lokal na Produkto at Serbisyo ng Micro, Small and Medium Enterprise (MSMEs) at Maglaan ng Taunang Pondo Para Dito",
+    "issued": "2023-08-14",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3329",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3329",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3328); check the number against the official copy.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-13-2018",
+    "number": "Kautusang Bayan Blg. 13-2018",
+    "title": "Kautusang Bayan na Nagpapataw ng Bayarin Para sa Serbisyo sa Laboratoryo na Isasagawa sa Tanggapan ng Pambayang Kalusugan ng Bayan ng Gumaca, Quezon",
+    "issued": "2018-08-20",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3331",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3331",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-17-2017",
+    "number": "Municipal Ordinance no. 17-2017",
+    "title": "An Ordinance Enacting the Integrated Zoning Regulations of the Municipality of Gumaca, Quezon and Providing for the Administration, Enforcement and Amendment Thereof and for the Repeal of all Ordinances in Conflict Therewith",
+    "issued": "2017-08-22",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3332",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3332",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-14-2020",
+    "number": "Kautusang Bayan Blg. 14-2020",
+    "title": "Kautusang Bayan na Nagbabawal na Magpalipad ng Lobo at \"Sky Lantern\" sa Mga Lugar at Himpapawid na Nasasakupan ng Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o/at parusa sa Sinumang Lalabag Dito",
+    "issued": "2020-08-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3333",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3333",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-18-2017",
+    "number": "Municipal Ordinance No. 18-2017",
+    "title": "An Ordinance Creating the Gumaca's First 1000 Days of Life Program (G1K) and Appropriating Funds Therefor",
+    "issued": "2017-08-29",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3334",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3334",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-26-2023",
+    "number": "Municipal Ordinance No. 26-2023",
+    "title": "An Ordinance Establishing and Institutionalizing the Seal of Good Youth Governance for Sangguniang Kabataan of Gumaca, Quezon and Allocating Funds for the Purpose of the Seal of Good Youth Governance Incentive.",
+    "issued": "2023-08-07",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3383",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3383",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-226-2016",
+    "number": "Resolution No. 226-2016",
+    "title": "A Resolution Enacting Municipal Ordinance Authorizing Supplemental Budget No. 2 of Municipal Government of Gumaca for Fiscal Year 2016 Amounting to Three Million Five Hundred Twelve Thousand Two Hundred Eighty Eight Pesos and Eighty Centavos (Php 3,512,288.80) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2016-08-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3384",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3384",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-27-2023",
+    "number": "Municipal Ordinance No. 27-2023 (Appropriation Ordinance No. 3-2023)",
+    "title": "An Ordinance Authorizing Supplemental Budget No. 2 of Municipal Government of Gumaca for Fiscal Year 2023 Amounting to Twenty Two Million Two Hundred Thirty Two Thousand Three Hundred Thirty Seven Pesos and Eighty Five Centavos (Php 22,232,337.85) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2023-08-09",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3385",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3385",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-52-2023",
+    "number": "Municipal Ordinance No. 52-2023",
+    "title": "An Ordinance Providing Educational, Financial, Assistance to Gumaqueño Students Pursuing Nursing and Midwifery Courses at Southern Luzon State University (Gumaca Campus) and Appropriating Funds Therefor.",
+    "issued": "2023-12-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3386",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3386",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-54-2023",
+    "number": "Municipal Ordinance No. 54-2023",
+    "title": "An Ordinance Creating the Municipal ASF Task Force and Technical Working Group, and Adopting and Implementing the \"Bantay ASF sa Barangay\" or the \"BABay ASF Program\", and Providing Powers Thereof, and for Other purposes.",
+    "issued": "2023-12-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3388",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3388",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-11-2022",
+    "number": "Kautusang Bayan Blg. 11-2022",
+    "title": "Kautusang Bayan na Idinedeklarang Araw ng mga Retiradong Guro sa Bayan ng Gumaca ang Ikalawang Sabado ng Setyembre ng Bawat Taon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2022-12-12",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3389",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3389",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-36-2017",
+    "number": "Kautusang Bayan Blg. 36-2017",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagdiriwang ng Arañat Baluarte Festival sa Bayan ng Gumaca, Quezon",
+    "issued": "2017-12-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3390",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3390",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-55-2023",
+    "number": "Municipal Ordinance No. 55-2023 (Appropriation Ordinance No. 6-2023)",
+    "title": "An Ordinance Authorizing Supplemental Budget No. 4 of Municipal Government of Gumaca for Fiscal Year 2023 Amounting to Twenty Eight Million Two Hundred Sixty Five Thousand Three Hundred Thirty Nine Pesos and Sixteen Centavos (Php 28,265,339.16) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2023-12-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3391",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3391",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-12-2022",
+    "number": "Kautusang Bayan Blg. 12-2022",
+    "title": "Kautusang Bayan na Nag-aamyenda sa Kautusang Bayan Blg. 4-2020 na may pamagat na \"Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagkakaloob ng Karagdagang Benepisyo sa mga Nakatatandang Mamamayan ng Gumaca, Quezon na may Edad 60 Taong Gulang Hanggang 99 Taong Gulang at Naglalaan ng Taunang Pondo Para Dito\".",
+    "issued": "2022-12-22",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3392",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3392",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-13-2022",
+    "number": "Kautusang Bayan Blg. 13-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Buwanang Tulong Pinansyal sa mga Tagapangulo ng Nakatatandang Mamamayan sa bawat Barangay ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2022-12-22",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3393",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3393",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-50-2023",
+    "number": "Municipal Ordinance No. 50-2023",
+    "title": "An Ordinance Institutionalizing the Mass Fluoridization Program Among the Children Ages Two to Five Years Old in the Municipality of Gumaca, Quezon and Appropriating Funds Therefor.",
+    "issued": "2024-12-04",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3395",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3395",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register shows a date issued (2024-12-04) that is later than the date filed (2024-02-02) and does not fit the 2023 ordinance number; it is copied as shown.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-2-2023",
+    "number": "Kautusang Bayan Blg. 2-2023",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Paglalagay ng mga Kagamitang Pangkaligtasan sa mga Lansangang Madalas Pangyarihan ng Anumang Sakuna at Aksidente sa Bayan ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-02-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3397",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3397",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-2-2019",
+    "number": "Kautusang Bayan Blg. 2-2019",
+    "title": "Kautusang Bayan na Nagkakaloob ng Benepisyong Kaseguraduhan (Insurance Benefits) sa mga Halal at Hinirang na Opisyal ng mga Pamahalaang Barangay ng Bayan ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2019-02-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3398",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3398",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-130-2017",
+    "number": "Kapasiyahan Blg. 130-2017",
+    "title": "Kapasiyahan na Nagpapatibay sa Kautusang Bayan na Nagtatakda ng Kodigo ng Pamamahala sa Trapiko sa Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o/at Parusa sa Sinumang Lalabag Dito.",
+    "issued": "2017-02-06",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3399",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3399",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-131-2017",
+    "number": "Resolution No. 131-2017",
+    "title": "A Resolution Ratifying an Ordinance Regulating Meat Shops and other Allied Food Establishments in the Municipality of Gumaca, Quezon.",
+    "issued": "2017-02-06",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3400",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3400",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-88-2017",
+    "number": "Resolution No. 88-2017",
+    "title": "A Resolution Ratifying an Ordinance Amending Section 4 of the Municipal Ordinance No. 22-2000 Entitled \"An Ordinance Creating and Establishing the Gumaca Tourism Council, Its Compositions, Powers and Duties and Functions\".",
+    "issued": "2017-01-16",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3401",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3401",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-1-2019",
+    "number": "Kautusang Bayan Blg. 1-2019",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagkakaloob ng Pinansiyal na Insentibo sa mga Barangay Tanod, Barangay Health Workers, Barangay Nutrition Scholars at Lupong Tagapamayapa at Naglalaan ng Taunang Pondo Para Dito.",
+    "issued": "2019-01-21",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3413",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3413",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-1-2018",
+    "number": "Kautusang Bayan Blg. 1-2018",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagpapalakad at Pagpapanatili ng Community Fish Landing Center sa Bayan ng Gumaca, Quezon",
+    "issued": "2018-01-22",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3414",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3414",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-2-2018",
+    "number": "Kautusang Bayan Blg. 2-2018",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran Para sa Sustenable at Komprehensibong Programa para sa Luntiang Bayan ng Gumaca, Quezon",
+    "issued": "2018-01-22",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3415",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3415",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-2-2020",
+    "number": "Kautusang Bayan Blg. 2-2020",
+    "title": "Kautusang Bayan na Nag-aamyenda sa seksyon 4 (A) ng Kautusang Bayan Blg. 7-2018 na may pamagat na \"Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng \"Communication Allowance\" sa mga Halal at Hinirang na Opisyal ng Pamahalaang Bayan ng Gumaca at Naglalaan ng Kaukulang Pondo Para Dito\".",
+    "issued": "2020-01-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3416",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3416",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-116-2017",
+    "number": "Kapasiyahan Blg. 116-2017",
+    "title": "Kapasiyahan na Nagpapatibay sa Isang Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pangangalaga sa Iba't Ibang Uri ng mga Ibon at Idineklarang Sanktuwaryo ng mga Ibon ang Bayan ng Gumaca, Quezon at Nagtatakda ng Kaparusahan at Multa sa Sinumang Lalabag Dito.",
+    "issued": "2017-01-30",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3417",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3417",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-1-2017",
+    "number": "Resolution No. 1-2017",
+    "title": "A Resolution Ratifying the Clean River, Creek, Waterways and Coastal Ordinance of Gumaca, Quezon.",
+    "issued": "2017-01-09",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3418",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3418",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-13-2017",
+    "number": "Resolution No. 13-2017",
+    "title": "A Resolution Ratifying the Loan Agreement, Assignments and other Supporting Documents Pertaining to the Loan/Credit Facility Entered into by and Between the Municipal Government Unit of Gumaca, Quezon Represented by Honorable Mayor Erwin P. Caralian and the Land Bank of the Philippines Represented by its Quezon Lending Center Head, Mr. Alex A. Hinijosa in the Amount of Thirty Three Million Pesos (Php 33,000,000.00) for the Purpose of Financing the Expansion of Motor Pool Through the Acquisition of Brand New Heavy Equipment and to Secure the Same with Land Bank of the Philippines Subject to all Laws, Rules and Regulations.",
+    "issued": "2017-01-09",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3419",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3419",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-9-2020",
+    "number": "Kautusang Bayan Blg. 9-2020",
+    "title": "Kautusang Bayan na Nagpapatibay sa \"Anti Covid-19 Discrimination Act of 2020\" ng Bayan ng Gumaca, Quezon at Nagpapataw ng Parusa o/at Multa sa Sinumang Lalabag Dito",
+    "issued": "2020-07-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3445",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3445",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-10-2020",
+    "number": "Kautusang Bayan Blg. 10-2020",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagkakaloob ng Insentibo o Kompensasyon Para sa mga Health Workers at mga Aktibong \"Frontliners\" ng Pamahalaang Bayan ng Gumaca, Quezon sa Panahon ng Pagsagupa sa Iba't Ibang Suliraning Dulot ng Corona Virus Disease (Covid-19) at Naglalaan ng Pondo para Dito",
+    "issued": "2020-07-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3446",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3446",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-12-2017",
+    "number": "Kautusang Bayan Blg. 12-2017",
+    "title": "Isang Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Lahat ng mga Tanggapan sa mga Lugar na Nasasakupan ng Bayan ng Gumaca, Quezon Maging Pampubliko o Pampribado at sa Lahat ng Establisyemento na Maglaan ng Prayoridad na Linya o Kahalintulad na Uri ng Serbisyo Para sa mga Nakatatandang Mamamayan, May Pisikal na Kapansanan at Nagdadalang Tao at Nagtatakda ng Multa o Parusa sa Sinumang Lalabag Dito.",
+    "issued": "2017-07-17",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3447",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3447",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-25-2023",
+    "number": "Kautusang Bayan Blg. 25-2023",
+    "title": "Kautusang Bayan na Nag-aatas sa mga May-ari o Tagapamahala ng mga Swimming Resort, Beach resort at ng Iba Pang Kahalintulad nito sa Bayan ng Gumaca, Quezon na Magtalaga ng Nakahimpil na \"Safety Personnel\" at Magkaroon ng Nakahandang mga Kagamitang Pangunang Lunas at Nagpapataw ng Parusa o/at Multa sa Sinumang Lalalabag Dito",
+    "issued": "2023-07-17",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3448",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3448",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register gives this same title to Kautusang Blg. 29-2023 (record 3328).",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-347-2017",
+    "number": "Kapasiyahan Blg. 347-2017",
+    "title": "Kapasiyahan na Nagpapatibay sa Isang Kautusang Bayan na Nagtatakda ng Patakaran at Alituntunin Para sa Pagtatatag, Pagpapalakad at Pagpapanatili ng Sabungan sa Bayan ng Gumaca, Quezon at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalabag Dito.",
+    "issued": "2017-07-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3450",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3450",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-24-2023",
+    "number": "Municipal Ordinance No. 24-2023",
+    "title": "An Ordinance Creating the Gumaca Municipal Economic Management Office (GMEMO) for the Purpose of Establishing, Developing, Operating, Maintaining and Managing Sustainable Municipal Enterprises to Enhance the Income of the Municipality.",
+    "issued": "2023-07-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3451",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3451",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-1-2021",
+    "number": "Kautusang Bayan Blg. 1-2021",
+    "title": "Isang Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagkakaloob ng Pribilehiyong Maligtas (Relief) sa mga Bayarin Kaugnay ng Pagpaparehistro ng mga Bangka ng mga Mangingisda sa Bayan ng Gumaca, Quezon Alinsunod sa Itinatakda ng Seksyon 192 ng Kodigo ng Pamahalaang Lokal ng 1991",
+    "issued": "2021-07-05",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3452",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3452",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-4-2022",
+    "number": "Kautusang Bayan Blg. 4-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Pagkakaloob ng Puwesto sa Bagong Pamilihang Bayan ng Gumaca, Quezon",
+    "issued": "2022-06-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3453",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3453",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-5-2022",
+    "number": "Kautusang Bayan Blg. 5-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Medical Healthcare Benefits sa mga Pinuno at Kawani ng Pamahalaang Bayan ng Gumaca at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2022-06-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3454",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3454",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-6-2022",
+    "number": "Kautusang Bayan Blg. 6-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Karagdagang Pinansiyal na Benepisyo Para sa mga Guro at Kawani ng Kagawaran ng Edukasyon sa mga Paaralang Nasasakupan ng Bayan ng Gumaca at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2022-06-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3455",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3455",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-11-2019",
+    "number": "Municipal Ordinance No. 11-2019",
+    "title": "An Ordinance Enacting the Gumaca Tourism Code of 2019 and Prescribing Penalties for Violations Thereof.",
+    "issued": "2019-06-17",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3456",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3456",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-22-2023",
+    "number": "Municipal Ordinance No. 22-2023",
+    "title": "An Ordinance Institutionalizing the Gumaca Healthiest Public School Canteen Award and Appropriating Funds Therefor.",
+    "issued": "2023-06-26",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3457",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3457",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-23-2023",
+    "number": "Municipal Ordinance No. 23-2023",
+    "title": "An Ordinance Declaring the Last Week of September of Every Year as English Competency Week in the Municipality of Gumaca and Appropriating Funds Therefor.",
+    "issued": "2023-06-26",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3458",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3458",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-160-2016",
+    "number": "Resolution No. 160-2016",
+    "title": "A Resolution Enacting an Ordinance Establishing Water Conservation Programs in the Municipality of Gumaca, Quezon.",
+    "issued": "2016-06-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3459",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3459",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-161-2016",
+    "number": "Resolution No. 161-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the other Supplies Expenses (Tricycle Plates)",
+    "issued": "2016-06-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3460",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3460",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-7-2022",
+    "number": "Kautusang Bayan Blg. 7-2022",
+    "title": "Kautusang Bayan na Nag-aatas Para sa Pagpapatayo ng Isang Memorial Marker sa Pagitan ng Barangay San Agustin at Barangay Sastre, Gumaca, Quezon kung Saan Binawian ng Buhay si Dating Punong Bayan Rodolfo Barretto Caralian Noong Agosto 16, 1995 at Naglalaan ng Kaukulang Pondo Para Dito.",
+    "issued": "2022-06-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3461",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3461",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-8-2022",
+    "number": "Kautusang Bayan Blg. 8-2022",
+    "title": "Kautusang Bayan na Nagkakaloob ng Karagdagang Benepisyo at Tulong Pinansiyal sa mga Barangay Nutrition Scholars, Barangay Health Workers, Barangay Tanod, Lupon ng Tagapamayapa at Iba Pang Hinirang ng Sangguniang Barangay at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2022-06-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3462",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3462",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-6-2023",
+    "number": "Kautusang Bayan Blg. 6-2023",
+    "title": "Kautusang Bayan na Nag-aatas sa Lahat ng mga Pambayang Tanggapan ng Pamahalaang Bayan ng Gumaca na Gamitin o Gugulin ang Hindi Bababa sa Dalawampu't Limang Porsyento (25%) ng Kanikanilang Kinauukulang Pinagtibay na Annual Procurement Plans (APPs) Upang Ibili ng mga Lokal na Produkto at Serbisyo ng Micro, Small and Medium Enterprise (MSMEs) at Maglaan ng Taunang Pondo Para Dito",
+    "issued": "2023-03-13",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3463",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3463",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-4-2019",
+    "number": "Kautusang Bayan Blg. 4-2019",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Programa, Serbisyo, Pribilehiyo at mga Benepisyo para sa mga \"Solo/Single Parent\" ng Bayan ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "0219-03-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3464",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3464",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register shows the year issued as 0219; the date is copied as shown.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-9-2023",
+    "number": "Kautusang Bayan Blg. 9-2023",
+    "title": "Kautusang Bayan na Nag-aatas sa Lahat ng mga Mag-aaral na Magsisipagtapos sa Elementarya, Sekondarya, Kolehiyo Maging ang mga Mag-aaral sa Ilalim ng Alternative Learning System na Magtanim ng Hindi Bababa sa Isang (1) Punong Kahoy Bilang Isa sa mga Kinakailangang Isagawa Bago Makapagtapos sa Pag-aaral.",
+    "issued": "2023-03-20",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3465",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3465",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-10-2023",
+    "number": "Kautusang Bayan Blg. 10-2023",
+    "title": "Kautusang Bayan na Nagkakaloob ng Insentibo sa mga Lehitimong Mamamayan ng Bayan ng Gumaca na may Edad Animnapung (60) Taong Gulang Pataas na Magtatapos ng Pag-aaral sa Elementary, Sekondarya, Kolehiyo Maging ang mga Mag-aaral sa Ilalim ng Alternative Learning System at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-03-20",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3466",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3466",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-11-2023",
+    "number": "Kautusang Bayan Blg. 11-2023",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Tulong Pinansyal sa mga Tagapangulo ng Samahan ng mga may Kapansanan sa Bawat Barangay ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-03-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3467",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3467",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-12-2023",
+    "number": "Kautusang Bayan Blg. 12-2023",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Tulong Pinansyal sa mga Tagapangulo ng Samahan ng LGBTQIA+ sa Bawat Barangay ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-03-27",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3468",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3468",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-108-2016",
+    "number": "Resolution No. 108-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Salaries of Casual (Financial Accounts Analyst II) for the Period of March 16 - June 30, 2016.",
+    "issued": "2016-03-28",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3469",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3469",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-108b-2016",
+    "number": "Resolution No. 108 B-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Overtime Services of Personnel Under the Office of the Municipal Treasurer for the Period of March 28-April 23, 2016.",
+    "issued": "2016-03-28",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3470",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3470",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-3-2023",
+    "number": "Kautusang Bayan Blg. 3-2023",
+    "title": "Kautusang Bayan na Naglalaan ng Taunang Pondo Para sa Pagkakaloob ng Buwanang Karagdagang Benepisyo na Nagkakahalaga ng Isang Libong Piso sa Bawat Solo Parent ng Bayan ng Gumaca, Quezon Alinsunod sa Itinatakda ng Republic Act No. 11861 o ang Expanded Solo Parents Welfare Act.",
+    "issued": "2023-03-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3471",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3471",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-4-2023",
+    "number": "Kautusang Bayan Blg. 4-2023",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Tulong Pinansiyal sa mga Tagapangulo ng Solo Parent sa Bawat Barangay ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2023-03-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3472",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3472",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-5-2023",
+    "number": "Kautusang Bayan Blg. 5-2023",
+    "title": "Isang Kautusang Bayan na Nagtatakda ng Patakaran at Alituntunin at Para sa Pagpapalakad at Pagpapanatili ng Sabungan sa Bayan ng Gumaca, Quezon at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalalabag Dito",
+    "issued": "2023-03-06",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3473",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3473",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-77-2016",
+    "number": "Resolution No. 77-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Salaries of Casual (Nurse) for the Period of March-June 30, 2016.",
+    "issued": "2016-03-07",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3474",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3474",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-5-2020",
+    "number": "Municipal Ordinance No. 5-2020",
+    "title": "An Ordinance that will Regulate the Use of Road Barricades in all Schools, Churches, Highways Under Construction and Checkpoint Except AFP/PNP Checkpoints in the Municipality of Gumaca, Quezon.",
+    "issued": "2020-03-09",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3475",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3475",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-3-2022",
+    "number": "Kautusang Bayan Blg. 3-2022",
+    "title": "Kautusang Bayan na Nagbabawal o Naglilimita sa Paggamit ng Unmanned Aerial Vehicle (UAV) na mas Kilala sa Katawagang \"Drone\", o Anumang Kahalintulad nito sa Nalolooban ng Isang Daang Metro Mula sa mga Pasilidad ng Bureau of Jail Management and Penology at ng Himpilan ng Pulisya sa Bayan ng Gumaca, Quezon at Nagpapataw ng Multa at Parusa sa Sinumang Lalabag Dito",
+    "issued": "2022-05-30",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3476",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3476",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-267-2017",
+    "number": "Kapasiyahan Blg. 267-2017",
+    "title": "Kapasiyahan na Nagpapatibay sa Isang Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Sinumang Tao, Samahan, Tanggapan, Kompanya, Korporasyon o Kahalintulad nito na Magsasagawa ng Anumang Proyekto o Programa, mga Pagawaing Imprastraktura sa Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o/at Kaparusahan sa Sinumang Lalabag Dito.",
+    "issued": "2017-05-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3477",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3477",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-19-2023",
+    "number": "Municipal Ordinance No. 19-2023",
+    "title": "An Ordinance Implementing the Safe Spaces in the Municipality of Gumaca, Pursuant to Republic Act No. 11313 or the \"Act Defining General-Based Sexual Harassment in Streets. Public Spaces, Online, Workplaces, and Educational or Training Institutions, Providing Measures and Prescribing Penalties Therefor\".",
+    "issued": "2023-05-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3478",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3478",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-20-2023",
+    "number": "Municipal Ordinance No. 20-2023",
+    "title": "An Ordinance Establishing Guidelines and Policies on the Additional Financial Benefits for Public School Teachers in the Municipality of Gumaca and Appropriating Funds Therefor.",
+    "issued": "2023-05-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3479",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3479",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-21-2023",
+    "number": "Municipal Ordinance No. 21-2023",
+    "title": "An Ordinance Providing Incentives to Topnotchers in Examinations Conducted/Given by the Professional Regulatory Commission (PRC), The Civil Service Commission (CSC) and The Supreme Court (SC) Who are Residents of Gumaca, Quezon and Appropriating Funds Therefor.",
+    "issued": "2023-05-08",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3480",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3480",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-25-2019",
+    "number": "Kautusang Bayan Blg. 25-2019",
+    "title": "Kautusang Bayan na Nag-aamyenda sa Seksyon 8 ng Kautusang Bayan Blg. 13-2008 na may Pamagat na: \"Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Paggamit ng Videoke Machine ng Sinumang Tao sa Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o Parusa sa Sinumang Lalabag Dito\".",
+    "issued": "2019-11-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3557",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3557",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-376-2016",
+    "number": "Resolution No. 376-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Proposed Borrowing of the Municipality of Gumaca, Province of Quezon, in the Amount of Thirty Three Million Pesos (Php 33,000,000.00) from the Land Bank of the Philippines Intended for the Acquisition of Heavy Equipment",
+    "issued": "2016-11-14",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3558",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3558",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-9-2022",
+    "number": "Kautusang Bayan Blg. 9-2022",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa mga Lokal na Pamahalaan, Institusyon o Samahan na Maglalagak ng Kwalipikadong Kliyente na Pansamantalang Mamamalagi sa Crisis Center for Women and Children - The Haven Gumaca.",
+    "issued": "2022-11-21",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3559",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3559",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-407-2016",
+    "number": "Resolution No. 407-2016",
+    "title": "A Resolution Enacting Municipal Ordinance Authorizing Supplemental Budget No. 4 of Municipal Government of Gumaca for Fiscal Year 2016 Amounting to Thirty Four Million Eight Hundred Thirty Three Thousand One Hundred Seventy Three Pesos and Twenty One Centavos (Php 34, 833,173.21) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose",
+    "issued": "2016-11-28",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3560",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3560",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-411-2016",
+    "number": "Resolution No. 411-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Yearend Bonus of Casual Nurse",
+    "issued": "2016-11-28",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3561",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3561",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-30-2018",
+    "number": "Kautusang Bayan Blg. 30-2018",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Pagkilala o/at Pinasiyal na Insentibo sa Sinumang Mamamayan, Samahan o Tanggapan na Nagsisilbing Katuwang ng Pamahalaang Bayan ng Gumaca Upang Matamo ang Komprehensibong Programa para sa Luntian at Makakalikasang Bayan ng Gumaca, Quezon",
+    "issued": "2018-11-05",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3562",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3562",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-366-2016",
+    "number": "Resolution No. 366-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for Various Expenditures",
+    "issued": "2016-11-07",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3563",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3563",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register gives this same title to Resolution No. 355-2016 (record 3591).",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-372-2016",
+    "number": "Resolution No. 372-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor and the Presiding Officer to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Yearend Bonus of Municipal Officials and Employees for CY 2016",
+    "issued": "2016-11-07",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3564",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3564",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-43-2023",
+    "number": "Municipal Ordinance No. 43-2023",
+    "title": "An Ordinance Institutionalizing the Gumaca Climate Change Awareness and Education Program and Appropriating Funds Therefor.",
+    "issued": "2023-10-16",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3565",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3565",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-44-2023",
+    "number": "Municipal Ordinance No. 44-2023",
+    "title": "An Ordinance Providing Recognitions and Incentives to Gumaqueño Student Athletes Who Excel in the Provincial, Regional or National Sports Competitions and Appropriating Funds Therefor.",
+    "issued": "2023-10-16",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3581",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3581",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-353-2016",
+    "number": "Kapasiyahan Blg. 353-2016",
+    "title": "Kapasiyahan na Nagpapatibay sa Kautusang Bayan na Nag-aamyenda sa Alituntunin at Patakaran ng Pagkakaloob ng Rights sa mga Manininda sa Pamilihang Bayan at Nagtatakda ng Kapangyarihan at Komposisyon ng Gumaca Market Committee",
+    "issued": "2016-10-17",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3582",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3582",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-22-2017",
+    "number": "Kautusang Bayan Blg. 22-2017",
+    "title": "Kautusang Bayan na Nag-aamyenda sa Seksyon 6 at 7 ng Kautusang Bayan Blg. 21-2012 na may Pamagat na: \"Isang Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Paggagawad ng \"Natatanging Anak ng Bayan ng Gumaca\" Bilang Isa sa Gawain sa Pagdiriwang ng Araw ng Pagkakatatag ng Bayan ng Gumaca at Nagtatakda ng Kaukulang Pondo Mula sa Taunang Badyet ng Pamahalaang Bayan ng Gumaca, Quezon\".",
+    "issued": "2017-10-02",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3584",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3584",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-45-2023-3586",
+    "number": "Municipal Ordinance No. 45-2023",
+    "title": "An Ordinance Mandating the Barangays in the Municipality of Gumaca to Include in thier Respective Environmental Programs and Projects the Growing of Native Trees in their respective Territorial Jurisdiction to Promote Ecological Balance and for other Purposes.",
+    "issued": "2023-10-23",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3586",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3586",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3587); check the number against the official copy.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-45-2023-3587",
+    "number": "Municipal Ordinance No. 45-2023",
+    "title": "An Ordinance Institutionalizing Distinguished Public Service Award Incentives for all Elected Barangay Officials in the Municipality of Gumaca who have Completed and Rendered Three (3) Consecutive Terms and Appropriating Funds Therefor.",
+    "issued": "2023-10-23",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3587",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3587",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3586); check the number against the official copy.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-354-2016",
+    "number": "Kapasiyahan Blg. 354-2016",
+    "title": "Kapasiyahan na Nagpapatibay sa Isang Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran ng Pamahalaang Bayan ng Gumaca sa Pagkakaloob ng Halagang Sampung Libong Piso (Php 10,000.00) Sa mga Mamamayan ng Gumaca na may Edad Isang Daang (100) Taon pataas at Naglalaan ng Taunang Pondo Para Dito.",
+    "issued": "2016-10-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3589",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3589",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-355-2016",
+    "number": "Resolution No. 355-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for Various Expenditures",
+    "issued": "2016-10-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3591",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3591",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register gives this same title to Resolution No. 366-2016 (record 3563).",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-47-2023",
+    "number": "Municipal Ordinance No. 47-2023 (Appropriation No. 4 2023)",
+    "title": "An Ordinance Authorizing Supplemental Budget No. 3 of Municipal Government of Gumaca for Fiscal Year 2023 Amounting to Five Million Seven Hundred Eighty Nine Thousand Sixty Four Pesos and Eleven Centavos (Php 5,789,064.11) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2023-10-25",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3592",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3592",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-49-2023",
+    "number": "Municipal Ordinance No. 49-2023 (Augmentation Ordinance No. 1-2023)",
+    "title": "An Ordinance Authorizing the Presiding Officer to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for other MOOE.",
+    "issued": "2023-10-25",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3593",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3593",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-341-2016",
+    "number": "Resolution No. 341-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 to other MOOE for the Provision of Financial Assistance to Affected Squatters in Brgy. Binambang (Civil Case No. 1199) Relative to Section 28 of Republic Act No. 7279, otherwise known as the Urban Development and Housing Act of 1992.",
+    "issued": "2016-10-03",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3594",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3594",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-32-2023",
+    "number": "Municipal Ordinance No. 32-2023",
+    "title": "An Ordinance Strengthening the Violence Against Women and Children (VAWC) Desk in Every Barangay of Gumaca, Quezon and Funds Therefor.",
+    "issued": "2023-09-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3595",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3595",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-33-2023-3596",
+    "number": "Municipal Ordinance No. 33-2023",
+    "title": "An Ordinance Implementing the Provision of Emergency Relief and Protection for Children Before, During, and After Disasters and other Emergency Situations.",
+    "issued": "2023-09-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3596",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3596",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3597); check the number against the official copy.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-33-2023-3597",
+    "number": "Municipal Ordinance No. 33-2023",
+    "title": "An Ordinance Establishing Local Policies and Guidelines for the Provision of Assistance to Individuals in Crisis Situation (AICS) and other Purposes in the Municipality of Gumaca, Quezon.",
+    "issued": "2023-09-11",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3597",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3597",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The register uses this number for more than one issuance (also record 3596); check the number against the official copy.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-17-2020",
+    "number": "Kautusang Bayan Blg. 17-2020",
+    "title": "Isang Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran Para sa Regulasyon at Pagkontrol ng Sakit na African Swine Fever (ASF) sa Nasasakupan ng Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o/at parusa sa Sinumang Lalabag Dito.",
+    "issued": "2020-09-14",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3598",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3598",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-35-2023",
+    "number": "Municipal Ordinance No. 35-2023",
+    "title": "An Ordinance Institutionalizing the Gumaca Eco-Friendliest Public Schools Award and Appropriating Funds Therefor.",
+    "issued": "2023-09-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3599",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3599",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-38-2023",
+    "number": "Kautusang Bayan Blg. 38-2023",
+    "title": "Kautusang Bayan na Nagdadagdag ng Probisyon at Nag-aamyenda sa Seksyon 10 at Seksyon 11 ng Kautsusang Bayan Blg. 17-2023 na may Pamagat na : \"Isang Kautusang Bayan na Nagtatakda ng Patakaran at Alituntunin Para sa Pagtatatag, Pagpapalakad at Pagpapanatili ng Sabungan sa Bayan ng Gumaca, Quezon at Nagtatakda ng Parusa o/at Multa sa Sinumang Lalalabag Dito\".",
+    "issued": "2023-09-18",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3611",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3611",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-302-2016",
+    "number": "Resolution No. 302-2016",
+    "title": "A Resolution Enacting Municipal Ordinance Authorizing Supplemental Budget No. 3 of Municipal Government of Gumaca for Fiscal Year 2016 Amounting to Six Million Four Hundred Twenty One Thousand Eighty Six Pesos and Twenty Nine Centavos (Php 6,421,586.29) Covering the Various Expenditure for the Operation of the Municipal Government and Appropriating the Necessary Funds for the Purpose.",
+    "issued": "2016-09-19",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3612",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3612",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page. The amount in words and the amount in figures in the register title do not agree; both are copied as shown.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-15-2019",
+    "number": "Municipal Ordinance No. 15-2019",
+    "title": "An Ordinance Declaring the Second Week of August Every year as \"Linggo ng Kabataan\" in the Municipality of Gumaca and Providing Funds for the Implementation Thereof.",
+    "issued": "2019-09-02",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3613",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3613",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-17-2018",
+    "number": "Kautusang Bayan Blg. 17-2018",
+    "title": "Kautusang Bayan na Nag-aamyenda sa Seksyon 4, 6 at Nagdadagdag ng Ilang Probisyon sa Kautusang Bayan Blg. 25-2012 na may Pamagat na Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran ng Pamahalaang Bayan sa Pagkakaloob ng Tulong Pinansyal sa mga Mag-aaral sa Kolehiyo na Nabibilang sa Mahihirap na Pamilya at Lehitimong Mamamayan ng Bayan ng Gumaca, Quezon",
+    "issued": "2018-09-24",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3620",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3620",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-304-2016",
+    "number": "Kapasiyahan Blg. 304-2016",
+    "title": "Kapasiyahan na Nagpapatibay sa Kautusang Bayan na Nag-aamyenda sa Kautusang Bayan Blg. 15-2011 at Nagtatakda ng mga Panibagong Patakaran at Alituntunin sa Pagkakaloob ng Pinansyal na Insentibo ng Pamahalaang Bayan ng Gumaca sa mga Mag-aaral na Magtatapos sa Elementarya, Sekondarya at Kolehiyo at mga Pangulo ng Student Government Organization at Naglalaan ng Taunang Pondo Para Dito",
+    "issued": "2016-09-26",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3623",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3623",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-19-2020",
+    "number": "Kautusang Bayan Blg. 19-2020",
+    "title": "Kautusang Bayan na Nagtatakda ng Alituntunin at Patakaran sa Pagkakaloob ng Tulong Pinansyal na Pangmedikal sa mga Halal at Hinirang na Opisyal ng Sangguniang Barangay ng Bayan ng Gumaca, Quezon at Naglalaan ng Taunang Pondo Para Dito.",
+    "issued": "2020-09-28",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3625",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3625",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-30-2023",
+    "number": "Municipal Ordinance No. 30-2023",
+    "title": "An Ordinance Prohibiting the Selling and Promotion of Junk Food and Sugary Drinks to Preparatory, Elementary and High School Students in Public and Private Schools in the Municipality of Gumaca and Providing Penalties for Violations Thereof.",
+    "issued": "2023-09-04",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3626",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3626",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-31-2023",
+    "number": "Municipal Ordinance No. 31-2023",
+    "title": "An Ordinance Institutionalizing the Observance of Earth Day in the Municipality of Gumaca on April 22 of Every Year and Appropriating Funds Therefor.",
+    "issued": "2023-09-04",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3627",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3627",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "res-267-2016",
+    "number": "Resolution No. 267-2016",
+    "title": "A Resolution Enacting an Ordinance Authorizing the Municipal Mayor to Use Savings for Augmentation in Accordance with the Local Government Code of 1991 for the Salaries of Casual (Financial Accounts Analyst II) for the Period of August 1-31, 2016.",
+    "issued": "2016-09-05",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3628",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3628",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
+      }
+    ]
+  },
+  {
+    "id": "ord-16-2020",
+    "number": "Kautusang Bayan Blg. 16-2020",
+    "title": "Kautusang Bayan na Nagtatakda ng mga Alituntunin at Patakaran sa Lahat ng mga Pampublikong Tanggapan/Lugar at mga Pampublikong Gawain sa Bayan ng Gumaca, Quezon at Nagtatakda ng Multa o/at parusa sa Sinumang Lalabag Dito.",
+    "issued": "2020-09-07",
+    "filed": "2024-02-02",
+    "registration": "ONAR 24-0140",
+    "url": "https://naro.law.upd.edu.ph/issuances/3629",
+    "source_org": "Office of the National Administrative Register, UP Law Center",
+    "source_label": "National Administrative Register (NARO) record",
+    "source_url": "https://naro.law.upd.edu.ph/issuances/3629",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Not yet checked by a person: compare the number, title, both dates and the registration number with the register page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Number, title, dates and registration copied from the NARO record page."
       }
     ]
   }
