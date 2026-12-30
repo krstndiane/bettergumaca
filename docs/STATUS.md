@@ -14,11 +14,11 @@ Kept by the Lead. Last updated 2026-12-30.
 | D5 | Data | Lead reviewed, being checked | On `data-d5-ordinances`: 118 of 122 recorded. Diane decides on 4 entries whose titles name individuals |
 | O3 | Diane | Waiting | O2 |
 | S3, S4 | Site | Assigned | Continues on `site-s1-s2` |
-| D3 | Data | Lead reviewed, being checked | On `data-d3-officials`: mayor, vice mayor, 10 members. The Castillo and Marquez seats may have changed after the November 2026 barangay and SK elections; Diane to confirm. Term dates not found in an official source |
+| D3 | Data | Checked, note fixes in progress | On `data-d3-officials`. All 12 names and positions matched. Whether the Castillo and Marquez seats changed after the November 2026 elections cannot be confirmed online; for Diane's reviewers |
 | D4 | Data | Ready, queued | Start when a data session is free |
 | D2b | Data | Assigned | Engineering Office charter, 12 services, on `data-d2-charters`. Added by the Lead; not one of the plan's 5 |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | D1 and D2 done; D3, D5 running | Records added or changed after a check need another one: D1 additions, D2 follow-ups, D2b |
+| C1 | Checker | D1, D2, D3 done; D5 running | Records added or changed after a check need another one: D1 additions, D2 follow-ups, D2b, D3 notes |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
