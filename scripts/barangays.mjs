@@ -72,7 +72,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
 
   const eyebrow = r => `<div class="eyebrow"><span data-town${r.poblacion ? '' : ' hidden'}>${t('town_label')}</span><span data-other${r.poblacion ? ' hidden' : ''}>${t('barangay')}</span></div>`;
   function map(selected, current = false) {
-    const options = barangays.map(r => `<option value="${r.psgc}" data-population="${population(r.population_2020)}"${r === selected ? ' selected' : ''}>${esc(r.name)}</option>`).join('');
+    const options = barangays.map(r => `<option value="${r.psgc}" data-population="${population(r.population_2024)}"${r === selected ? ' selected' : ''}>${esc(r.name)}</option>`).join('');
     return `<section class="map-column" id="map" aria-labelledby="map-heading">
     <div class="map-panel" data-current="${current ? selected.psgc : ''}">
       <div class="map-head">
@@ -98,7 +98,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
         <div class="map-hover" role="group" aria-labelledby="map-name" aria-hidden="true" hidden>
           <div class="map-info">
             ${eyebrow(selected)}<strong id="map-name"></strong>
-            <span data-people></span> ${t('people_2020')}
+            <span data-people></span> ${t('people_2024')}
           </div>
           <div class="map-actions">
             <a class="button">${t('open_barangay')}</a>
@@ -144,7 +144,9 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
       <a class="pill" href="${href('#map')}">${t('back_map')}</a>
       <div><div class="eyebrow">${t(kind(r))}</div><h1>${esc(r.name)}</h1></div>
       <dl class="tiles">
-        <div><dt>${t('census_2020')}</dt><dd>${population(r.population_2020)}</dd><dd>${population(r.population_2015)} ${t('census_2015')}</dd></div>
+        <div><dt>${t('census_2024')}</dt><dd>${population(r.population_2024)}</dd>
+          <dd>${population(r.population_2020)} ${t('census_2020')}</dd>
+          <dd>${population(r.population_2015)} ${t('census_2015')}</dd></div>
         <div><dt>${t('land_area')}</dt><dd>${r.area_km2} km²</dd><dd>${t('area_note')}</dd></div>
         <div><dt>${t('psgc')}</dt><dd>${r.psgc}</dd><dd>${t('psgc_note')}</dd></div>
       </dl>

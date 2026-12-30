@@ -164,9 +164,9 @@ function checkBarangays({ barangays, sources, viewBox, fort_position }) {
       err(`${where}: invalid neighbor codes`);
     }
   }
-  for (const [field, total] of [['population_2020', 71942], ['population_2015', 73877]]) {
-    if (barangays.some(r => !Number.isInteger(r[field]) || r[field] < 0) || barangays.reduce((sum, r) => sum + r[field], 0) !== total) {
-      err(`barangays: ${field} must contain whole counts adding up to ${total}`);
+  for (const [field, total, minimum] of [['population_2024', 72454, 1], ['population_2020', 71942, 0], ['population_2015', 73877, 0]]) {
+    if (barangays.some(r => !Number.isInteger(r[field]) || r[field] < minimum) || barangays.reduce((sum, r) => sum + r[field], 0) !== total) {
+      err(`barangays: ${field} must contain ${minimum === 1 ? 'positive' : 'nonnegative'} integers adding up to ${total}`);
     }
   }
 }
