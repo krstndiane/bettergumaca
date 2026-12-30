@@ -71,10 +71,10 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
   const list = barangays.map(r => `<li ${attrs(`${r.name} ${r.psgc} ${r.id}`)}>${link(r)}</li>`).join('');
 
   const eyebrow = r => `<div class="eyebrow"><span data-town${r.poblacion ? '' : ' hidden'}>${t('town_label')}</span><span data-other${r.poblacion ? ' hidden' : ''}>${t('barangay')}</span></div>`;
-  function map(selected) {
+  function map(selected, current = false) {
     const options = barangays.map(r => `<option value="${r.psgc}" data-population="${population(r.population_2020)}"${r === selected ? ' selected' : ''}>${esc(r.name)}</option>`).join('');
     return `<section class="map-column" id="map" aria-labelledby="map-heading">
-    <div class="map-panel">
+    <div class="map-panel" data-current="${current ? selected.psgc : ''}">
       <div class="map-head">
         <div><h2 id="map-heading">${t('find_barangay')}</h2>${t('map_hint')}</div>
         <div class="zoom" hidden>
@@ -95,10 +95,18 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
           <g class="preview" aria-hidden="true"></g>
           <g class="labels" aria-hidden="true"></g>
         </svg>
-        <div class="map-hover" aria-hidden="true" hidden>
-          ${eyebrow(selected)}<strong></strong>
-          <span data-people></span> ${t('people_2020')}
+        <div class="map-hover" role="group" aria-labelledby="map-name" aria-hidden="true" hidden>
+          <div class="map-info">
+            ${eyebrow(selected)}<strong id="map-name"></strong>
+            <span data-people></span> ${t('people_2020')}
+          </div>
+          <div class="map-actions">
+            <a class="button">${t('open_barangay')}</a>
+            <button type="button" ${ta('map_close', 'aria-label')} hidden>×</button>
+          </div>
         </div>
+        <span class="map-label" aria-hidden="true" hidden></span>
+        <span class="sr" role="status" aria-atomic="true"></span>
       </div>
       <div class="map-tools">
         <div class="legend"><span>${t('town')} (${town.length})</span><span>${t('other_barangays')} (${barangays.length - town.length})</span></div>
@@ -112,15 +120,8 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
       </div>
       <div id="map-list" tabindex="-1">
         <div class="picker" hidden><label for="brgy">${t('choose_barangay')}</label>
-        <select id="brgy">${options}</select></div>
+        <select id="brgy"><option value="" hidden disabled data-i18n="map_prompt">${esc(EN.map_prompt)}</option>${options}</select></div>
         <details class="map-fallback"><summary>${t('choose_barangay')}</summary><ul class="directory">${list}</ul></details>
-      </div>
-      <div class="map-card">
-        <div aria-live="polite" aria-atomic="true">
-          ${eyebrow(selected)}
-          <h3>${esc(selected.name)}</h3><span data-people>${population(selected.population_2020)}</span> ${t('people_2020')}
-        </div>
-        <a class="button" href="${href(path(selected))}">${t('open_barangay')}</a>
       </div>
     </div>
     ${sourceLine}
@@ -156,7 +157,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
     </div>`;
     layout({
       p: path(r), title: r.name, desc: `${r.name} · ${EN.barangays_intro}`,
-      body: `<div class="wrap feature">${facts}${map(r)}</div>${r.id === 'barangay-san-diego-poblacion' ? `<div class="wrap">${tower}</div>` : ''}`,
+      body: `<div class="wrap feature">${facts}${map(r, true)}</div>${r.id === 'barangay-san-diego-poblacion' ? `<div class="wrap">${tower}</div>` : ''}`,
     });
   }
   return { homeMap: map(barangays.find(r => r.id === 'barangay-san-vicente')), tower };

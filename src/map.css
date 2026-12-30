@@ -1,5 +1,5 @@
 /* The map remains a set of links without the picker script. */
-.map-panel, .map-head, .zoom, .legend, .map-card, .neighbors {
+.map-panel, .map-head, .zoom, .legend, .neighbors {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -12,8 +12,7 @@
   border-radius: 28px;
   line-height: 1.25;
 }
-.map-head, .map-card { justify-content: space-between; gap: 12px; }
-.map-head { align-items: start; }
+.map-head { justify-content: space-between; gap: 12px; align-items: start; }
 .map-head h2 { font-size: 1.625rem; margin: 0 0 4px; }
 .zoom button { padding-inline: 16px; }
 .map-canvas { position: relative; }
@@ -65,14 +64,14 @@
 @keyframes lift { from { transform: translateY(0); } }
 .labels { font-size: 16px; font-weight: 700; fill: var(--ink); text-anchor: middle; }
 .labels .on-top { fill: var(--white); }
-.map-hover {
+.map-hover, .map-label {
   position: absolute;
   z-index: 1;
   inset: 0 auto auto 0;
   width: max-content;
-  max-width: min(252px, 94%);
+  max-width: min(264px, 98%);
   pointer-events: none;
-  padding: 12px 16px;
+  padding: 12px 14px;
   background: rgb(255 255 255 / .98);
   border: 1px solid rgb(255 255 255 / .9);
   border-radius: 16px;
@@ -80,16 +79,29 @@
   font-size: .875rem;
 }
 @supports ((backdrop-filter: blur(6px)) or (-webkit-backdrop-filter: blur(6px))) {
-  .map-hover {
+  .map-hover, .map-label {
     background: rgb(255 255 255 / .86);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
-  .map-hover { background: rgb(255 255 255 / .98); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .map-hover, .map-label { background: rgb(255 255 255 / .98); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 .map-hover strong { display: block; margin: 3px 0; font: 600 1.25rem/1.1 var(--heading); color: var(--cherry); }
+.map-hover.pinned { pointer-events: auto; z-index: 2; }
+.map-actions { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 8px; }
+.map-actions .button { min-height: 44px; padding-inline: 14px; }
+.map-actions button { flex: 0 0 44px; height: 44px; padding: 0; font-size: 1.5rem; font-weight: 500; background: transparent; border-color: transparent; }
+.map-actions button:hover { text-decoration: none; background: var(--oat); }
+.map-hover:has(.button[hidden]) { display: flex; align-items: start; }
+.map-hover:has(.button[hidden]) .map-actions { margin: -6px -8px 0 0; }
+.map-label { padding: 6px 10px; font-weight: 700; color: var(--cherry); }
+@media (max-width: 36rem) {
+  .map-hover { padding: 8px 10px; }
+  .map-hover strong { margin-block: 1px; font-size: 1.125rem; }
+  .map-actions { margin-top: 5px; }
+}
 .map-tools { display: flex; flex-wrap: wrap-reverse; gap: 10px; align-items: center; justify-content: space-between; }
 .map-controls { display: flex; gap: 6px; margin-left: auto; }
 .map-controls button { width: 44px; height: 44px; padding: 0; font-size: 1.5rem; font-weight: 500; }
@@ -102,8 +114,6 @@
 .legend > span + span::before { background: var(--butter); border: 1px solid var(--olive); }
 .picker label { display: block; font-weight: 700; margin-bottom: 6px; }
 .picker select { min-height: 48px; }
-.map-card { align-items: center; padding: 20px 24px; border-radius: 18px; background: var(--white); }
-.map-card h3 { margin: 2px 0; font-size: 1.5rem; }
 .eyebrow { color: var(--olive); font-weight: 700; }
 .map-credit { margin: 20px 0 0; }
 .barangay { display: flex; flex-direction: column; gap: 28px; }
@@ -139,5 +149,4 @@
 }
 @media (max-width: 23rem) {
   .map-panel { padding-inline: 20px; }
-  .map-card { padding-inline: 16px; }
 }
