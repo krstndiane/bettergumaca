@@ -630,14 +630,8 @@
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
     "retrieved": "2026-12-30",
-    "links": [
-      {
-        "label": "View PDF",
-        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Quarterly-Unliquidated-Cash-Advances.pdf"
-      }
-    ],
     "status": "needs-review",
-    "note": "The official page says: \"FDP Form 12: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". The file opened: it has Gumaca reports for all four quarters listed. A person must check the contents.",
+    "note": "The official page says: \"FDP Form 12: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". The file is on the official page and lists named people, so this site does not link straight to it. It opened on 2026-12-30 and has Gumaca reports for all four quarters listed. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -658,6 +652,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Direct file link removed because the file lists named people. The record now points only to the official Transparency Seal page. Official status unchanged."
       }
     ]
   },
