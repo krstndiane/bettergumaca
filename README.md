@@ -6,27 +6,31 @@ An independent, community-maintained civic information portal for the **Municipa
 
 ## What it does
 
-The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows sources and last-checked dates for public records, and says plainly what has not been published yet. Its tricycle directory is separate and includes contact details only from drivers or TODA dispatchers who signed consent, with a last-confirmed date.
+The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows sources and last-checked dates for public records, and says plainly what has not been published yet.
 
-**Status: work in progress, not deployed.** Most records are marked `needs-review`: they were copied from official pages and still need a person to compare them with the source.
+**Status: work in progress, not deployed.** Most records are marked `needs-review` and still need a person to compare them with their sources.
+
+**The tricycle directory is on hold and is not built by default.** The build includes it only when `TRICYCLE_LIST_FILE` points to a private file outside the repository. Each driver or TODA dispatcher must sign a consent form, and each listing must show when the contact details were last confirmed.
 
 ## What is in it (updated 2026-12-30)
 
 | Section | Records | Notes |
 | --- | --- | --- |
-| Services | 53 | Copied from office pages. Civil Registrar and Rural Health Unit services are not listed individually yet, because their Citizen's Charter links do not open |
+| Services | 53 | From office pages and Citizen's Charters. Civil Registrar and Rural Health Unit services are grouped by office because their Charter PDF links returned 404s |
 | Offices | 17 | Heads, locations, hours, phones, emails |
+| Barangays | 59 | All `needs-review`. Interactive map and individual pages with [sources and credits](data/barangays.json). Population figures come from the 2015 and 2020 PSA censuses via PhilAtlas, the town proper list from Wikipedia and the fort location from Wikidata |
 | Officials | 12 | Mayor, vice mayor and Sangguniang Bayan |
 | Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
 | Transparency | 20 | Every mandated disclosure category, with the status the Municipality itself reports |
+| Budget and projects | 40 | 2 DILG SubayBAYAN projects and 38 PhilGEPS notices. Amounts are labelled “Total Project Cost” or “Approved Budget for the Contract” as published. They do not show money spent |
 | Documents | 10 | Citizen's Charters and downloadable forms |
 | Ordinances | 120 | Ordinances and resolutions, from the 122 Gumaca issuances in the UP Law Center register |
 | Known issues | 7 | Broken links and gaps found on the official site |
 
 ### Two findings worth knowing
 
-1. **No financial documents are published.** The official Transparency Seal page lists all 20 mandated categories — annual budget, procurement plans, bid results, fund utilisation, statements of receipts and expenditures — as "To be published". That is the Municipality's own stated status, and the transparency page reproduces it and points to DILG, DBM, COA, PhilGEPS and the FOI portal instead. This project makes no accusation about it.
-2. **Two sitemap links are broken.** The sitemap's "Philippines Transparency Seal" link redirects to a news article, and its "Town Profile" link returns a 404. The Municipal Engineering Office is missing from the offices directory and is reachable only through a path containing `__trashed`. All are recorded on the Known issues page with the date checked.
+1. **All 20 municipal disclosure categories were marked "To be published".** That was the status on the Municipality's Transparency Seal page when checked on 2026-11-18. Better Gumaca reproduces those labels and links to DILG, DBM, COA, PhilGEPS and the FOI portal.
+2. **Two links on the official sitemap failed when checked on 2026-11-18.** "Philippines Transparency Seal" redirected to a news article and "Town Profile" returned a 404. Better Gumaca now lists the Municipal Engineering Office and its permit services. The office record was updated on 2026-12-30 using the [official Engineering Office page](https://gumaca.gov.ph/gumaca-engineering-office/).
 
 ## Stack, and why
 
@@ -34,7 +38,7 @@ The repository was empty, so there were no conventions to inherit.
 
 The BetterLGU templates ([Better Solano](https://github.com/BetterSolano/bettersolano), [Better Los Baños](https://github.com/BetterLosBanos/betterlb), [Better Local Gov](https://github.com/iyanski/betterlocalgov)) are all React + TypeScript, which was the stated preference. **They could not be used here: the build environment has no access to the npm registry, so no template could be installed, run or tested.** Shipping an untested scaffold would be worse than shipping something that demonstrably works.
 
-So this is a zero-dependency static site: a Node build script renders `data/*.json` into plain HTML, CSS and a small progressive-enhancement script.
+A Node build script renders `data/*.json` into a static site with plain HTML, CSS and optional JavaScript. The build has no external dependencies.
 
 | | Chosen: zero-dependency Node + static HTML | Alternative: React + TypeScript template |
 | --- | --- | --- |
@@ -61,8 +65,11 @@ npm run check-links  # tests every external link (needs internet), writes report
 
 ```
 data/        Source of truth: one JSON file per section
-src/         styles.css, app.js (optional enhancement), i18n.json (English + Filipino)
+src/         styles.css, app.js, menu.js, i18n.json (English and Filipino)
+             map.css and map.js (interactive map), logo-*.svg (site logos)
+src/fonts/   Local Fraunces and DM Sans font files and their licenses
 scripts/     build.mjs, validate.mjs, check-links.mjs, serve.mjs
+             barangays.mjs builds the map and individual barangay pages
 docs/        Architecture, maintenance guide, research backlog, directory draft
 dist/        Build output (not committed)
 ```
@@ -70,9 +77,8 @@ dist/        Build output (not committed)
 ## Content rules
 
 - **Primary sources first:** the official municipal website, then DILG, DBM, COA, PhilGEPS and the UP Law Center. News articles and social posts are not recorded as data.
-- Records copied from published sources carry `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`. Tricycle contacts instead show signed consent and a last-confirmed date; their private list is supplied at build time and never stored in this repository.
-- **Nothing is invented.** Official facts are copied from cited sources. Tricycle driver and TODA dispatcher contact details are the exception: they come from a separate private build-time file, only after signed consent.
-- Only facts checked against their source are published. Charter PDFs that have not been read are linked, never summarised from guesswork; tricycle contacts show signed consent and a last-confirmed date instead of a source link.
+- Most public records carry `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`. Barangay records share a source list in [data/barangays.json](data/barangays.json). Their names, codes and population figures still need a direct check against PSA records.
+- **Nothing is invented.** Official facts are copied from cited sources. Unread Charter PDFs are linked without a summary.
 - **"Not found" is not "does not exist."** The Assessor's Charter is marked `not-found` with a note saying the page states it is pending upload.
 - Conflicts are shown, not resolved silently. The two offices that list pre-marriage counseling give different fees, and both records say so.
 - Paraphrased titles are never published as if exact.
@@ -85,7 +91,7 @@ Read [docs/MAINTAINING.md](docs/MAINTAINING.md), also published at `/maintain/`.
 
 ## Accessibility and privacy
 
-Semantic HTML, one `h1` per page, labelled form controls, visible 3px focus outlines, 44px minimum tap targets on phone and text links, a keyboard-reachable scrollable table, and no horizontal scrolling at 360px. Tested in headless Chrome at 360px and 1280px. The site sets no cookies, loads no third-party resources, and does not ask visitors for personal information. It publishes contact details only for tricycle drivers or TODA dispatchers who sign consent; their private list is read at build time and is never committed. Only the language choice is stored in the browser.
+Semantic HTML, one `h1` per page, labelled form controls, visible 3px focus outlines, 44px minimum tap targets on phone and text links, a keyboard-reachable scrollable table, and no horizontal scrolling at 360px. Tested in headless Chrome at 360px and 1280px. The site sets no cookies, loads no third-party resources, and does not ask visitors for personal information. The private tricycle list must never be committed. Only the language choice is stored in the browser.
 
 ## Deployment
 
@@ -100,8 +106,10 @@ Set `BASE_PATH` when serving from a sub-path and `SITE_URL` for canonical links 
 
 ## BetterLGU directory
 
-Gumaca was not listed on 2026-11-18. See [docs/BETTERLGU-DIRECTORY-DRAFT.md](docs/BETTERLGU-DIRECTORY-DRAFT.md) for a draft **Planned** row and the registration steps. Recheck the live directory first; the page was truncated when read.
+[Pull request #621](https://github.com/jmacj/better-lgu-directory/pull/621) is open and awaiting review. It proposes listing Better Gumaca as **Work in Progress** with a link to this repository.
 
 ## License
 
 Code is under the [MIT License](LICENSE). Original text is under [CC BY 4.0](LICENSE-CONTENT.md). Documents quoted or linked from here remain the property of their publishers.
+
+The map uses boundaries and codes from NAMRIA and PSA via OCHA COD-AB (CC BY-IGO) and simplified shapes from [faeldon/philippines-json-maps](https://github.com/faeldon/philippines-json-maps) (MIT). [Fraunces](src/fonts/fraunces-LICENSE.txt) and [DM Sans](src/fonts/dm-sans-LICENSE.txt) are bundled under the SIL Open Font License 1.1. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md) for third-party credits and license details.
