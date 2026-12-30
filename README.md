@@ -6,7 +6,7 @@ An independent, community-maintained civic information portal for the **Municipa
 
 ## What it does
 
-The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows the source and last-checked date for each one, and says plainly what has not been published yet.
+The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows sources and last-checked dates for public records, and says plainly what has not been published yet. Its tricycle directory is separate and includes contact details only from drivers or TODA dispatchers who signed consent, with a last-confirmed date.
 
 **Status: work in progress, not deployed.** Most records are marked `needs-review`: they were copied from official pages and still need a person to compare them with the source.
 
@@ -70,9 +70,9 @@ dist/        Build output (not committed)
 ## Content rules
 
 - **Primary sources first:** the official municipal website, then DILG, DBM, COA, PhilGEPS and the UP Law Center. News articles and social posts are not recorded as data.
-- Every record carries `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`.
-- **Nothing is invented.** No official, fee, processing time, date, contact detail or barangay detail appears unless a cited source states it.
-- Only verified fields are published. Charter PDFs that have not been read are linked, never summarised from guesswork.
+- Records copied from published sources carry `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`. Tricycle contacts instead show signed consent and a last-confirmed date; their private list is supplied at build time and never stored in this repository.
+- **Nothing is invented.** Official facts are copied from cited sources. Tricycle driver and TODA dispatcher contact details are the exception: they come from a separate private build-time file, only after signed consent.
+- Only facts checked against their source are published. Charter PDFs that have not been read are linked, never summarised from guesswork; tricycle contacts show signed consent and a last-confirmed date instead of a source link.
 - **"Not found" is not "does not exist."** The Assessor's Charter is marked `not-found` with a note saying the page states it is pending upload.
 - Conflicts are shown, not resolved silently. The two offices that list pre-marriage counseling give different fees, and both records say so.
 - Paraphrased titles are never published as if exact.
@@ -85,7 +85,7 @@ Read [docs/MAINTAINING.md](docs/MAINTAINING.md), also published at `/maintain/`.
 
 ## Accessibility and privacy
 
-Semantic HTML, one `h1` per page, labelled form controls, visible 3px focus outlines, 44px minimum tap targets on phone numbers, a keyboard-reachable scrollable table, and no horizontal scrolling at 360px. Tested in headless Chrome at 360px and 1280px. The site sets no cookies, loads no third-party resources, and collects no personal data; only the language choice is stored in the browser.
+Semantic HTML, one `h1` per page, labelled form controls, visible 3px focus outlines, 44px minimum tap targets on phone and text links, a keyboard-reachable scrollable table, and no horizontal scrolling at 360px. Tested in headless Chrome at 360px and 1280px. The site sets no cookies, loads no third-party resources, and does not ask visitors for personal information. It publishes contact details only for tricycle drivers or TODA dispatchers who sign consent; their private list is read at build time and is never committed. Only the language choice is stored in the browser.
 
 ## Deployment
 
