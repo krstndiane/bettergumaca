@@ -91,7 +91,7 @@
     "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The official page lists ten members of the Sangguniang Bayan besides the presiding officer. The roster is not recorded here; open the official page for the list. A person must check: the presiding officer and contact details against the page.",
+    "note": "The ten members of the Sangguniang Bayan are listed on this site's Officials page. A person must check: the presiding officer and contact details against the page.",
     "history": [
       {
         "date": "2026-11-18",
@@ -102,6 +102,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change to office facts. Note updated: the member list could be read in full this time and shows ten members."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note updated: the members are now listed on this site's Officials page. Office facts rechecked, no change."
       }
     ]
   },
@@ -124,13 +129,13 @@
     "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/mcro-citizens-charter.pdf",
     "charter_note": "The office page still links to its Citizen's Charter PDF, but the link returned \"Page not found\" (404) when opened on 2026-12-30.",
     "official_page": "https://gumaca.gov.ph/civil-registrar-gumaca/",
-    "staff_count": null,
+    "staff_count": 10,
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Office of the Municipal Civil Registrar page",
     "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "A person must check: the Citizen's Charter link, and the location and hours, which now follow the page's exact wording.",
+    "note": "A person must check: the Citizen's Charter link, and the location and hours, which now follow the page's exact wording. Also check the staff count of 10.",
     "history": [
       {
         "date": "2026-11-18",
@@ -141,6 +146,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Charter PDF link returned 404 on 2026-12-30; link kept as published. Location and office hours reworded to match the page exactly. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Staff count set to 10, counted from the Staff Directory list on the page, head of office included. The page states no total."
       }
     ]
   },
@@ -239,13 +249,13 @@
     "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
     "charter_note": "The office page still links to its Citizen's Charter PDF, but the link returned \"Page not found\" (404) when opened on 2026-12-30.",
     "official_page": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
-    "staff_count": null,
+    "staff_count": 13,
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Office of the Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The official page lists office hours as \"Pending confirmation\", so no hours are shown here. A person must check: the Citizen's Charter link.",
+    "note": "The official page lists office hours as \"Pending confirmation\", so no hours are shown here. A person must check: the Citizen's Charter link. Also check the staff count of 13.",
     "history": [
       {
         "date": "2026-11-18",
@@ -256,6 +266,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Charter PDF link returned 404 on 2026-12-30; link kept as published. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Staff count set to 13, counted from the numbered Staff Roster on the page, head of office included. The page states no total."
       }
     ]
   },
@@ -279,13 +294,13 @@
     "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
     "charter_note": "The office page still links to its Citizen's Charter PDF, but the link returned \"Page not found\" (404) when opened on 2026-12-30.",
     "official_page": "https://gumaca.gov.ph/mswdo-gumaca/",
-    "staff_count": null,
+    "staff_count": 37,
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Social Welfare and Development Office page",
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "A person must check: the Citizen's Charter link, and the location and hours, which now follow the page's exact wording.",
+    "note": "A person must check: the Citizen's Charter link, and the location and hours, which now follow the page's exact wording. Also check the staff count of 37.",
     "history": [
       {
         "date": "2026-11-18",
@@ -296,6 +311,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Charter PDF link returned 404 on 2026-12-30; link kept as published. Location and office hours reworded to match the page exactly. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Staff count set to 37, counted from the numbered Staff Roster on the page, head of office and job order staff included. The page states no total."
       }
     ]
   },
@@ -334,6 +354,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Head of office and position added from the page's public staff listing. Location reworded to match the page exactly. Charter PDF link returned 404 on 2026-12-30; link kept as published. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change. Staff count left empty: the page shows a \"Public staff listing\" but does not say it is complete."
       }
     ]
   },
@@ -398,7 +423,7 @@
     "source_url": "https://gumaca.gov.ph/peso-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "A unit under the Office of the Municipal Mayor, per the offices directory. A person must check: the phone numbers. The page gives only the first as the office phone, and prints both beside individual staff names, so the second may be a personal number.",
+    "note": "A unit under the Office of the Municipal Mayor, per the offices directory. A person must check: the office phone against the page's Office Directory section. The page also prints this number beside a staff member's name.",
     "history": [
       {
         "date": "2026-11-18",
@@ -409,6 +434,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Phone numbers kept but flagged: the page ties the second number to a staff member and not to the office. Punctuation in the location matched to the page. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Second mobile number removed: the page prints it only beside a staff member, not as an office contact. Staff count left empty: the page shows a \"Public staff listing\" but does not say it is complete."
       }
     ]
   },
@@ -435,8 +465,8 @@
     "source_label": "Local Economic Development and Investment Promotion Office page",
     "source_url": "https://gumaca.gov.ph/ledipo-gumaca/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": "The official page states that LEDIPO's frontline citizen services have not yet been supplied to the municipal website team.",
+    "status": "needs-review",
+    "note": "The official page states that LEDIPO's frontline citizen services have not yet been supplied to the municipal website team. The page names no head of office, but its staff listing describes one staff member as \"LAOO I · Designated LEDIPO\". A person must check: whether that person should be shown as head of office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -447,6 +477,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note updated with the page's wording about the designated LEDIPO. Head of office left empty. Staff count left empty: the page shows a \"Public staff listing\" but does not say it is complete."
       }
     ]
   },
@@ -524,6 +559,101 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Old source https://gumaca.gov.ph/meo/ returned 404. Source and official page changed to https://gumaca.gov.ph/gumaca-engineering-office/, linked from the official directory. Head, position, location, hours, phone, email, charter link and staff count added from that page."
+      }
+    ]
+  },
+  {
+    "id": "office-hrmo",
+    "name": "Office of the Human Resource Management Officer",
+    "short_name": "HRMO",
+    "category": "Human resources",
+    "head_name": "Veneracion C. Caparros",
+    "head_position": "MGADH I (HRMO IV)",
+    "location": "2nd Floor, HRMO, J.P. Rizal St., Brgy. Pipisik (Poblacion), Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM, Monday to Friday",
+    "phones": [
+      "(042) 317-4963"
+    ],
+    "emails": [
+      "hrgmc.lgu@gmail.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-HR.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/hrmo/",
+    "staff_count": 7,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Human Resource Management Officer page",
+    "source_url": "https://gumaca.gov.ph/hrmo/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The page lists only internal services for municipal officials and employees, but its Citizen's Charter also has an external service for barangay officials, \"Issuance of Barangay Certification\". A person must check: every field, because this record is new.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page, which the official Offices and Departments directory links to. Staff count of 7 counted from the Staff Roster on the page, head of office included; the page states no total."
+      }
+    ]
+  },
+  {
+    "id": "office-bac",
+    "name": "Bids and Awards Committee",
+    "short_name": "BAC",
+    "category": "Procurement",
+    "head_name": null,
+    "head_position": null,
+    "location": null,
+    "office_hours": null,
+    "phones": [],
+    "emails": [],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/offices-and-departments/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Offices and Departments directory page",
+    "source_url": "https://gumaca.gov.ph/offices-and-departments/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "This record uses the official directory page as its source. The directory says the committee handles procurement for the municipal offices, but its links to the committee's own page returned \"Page not found\" (404) on 2026-12-30, so no head, location, phone or email is shown here. A person must check: whether the committee's page opens now.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the official Offices and Departments directory. Both links to the committee's own page (https://gumaca.gov.ph/bac-gumaca/ and https://gumaca.gov.ph/?page_id=11530) led to \"Page not found\"."
+      }
+    ]
+  },
+  {
+    "id": "office-mpdc",
+    "name": "Office of the Municipal Planning and Development Coordinator",
+    "short_name": "MPDC",
+    "category": "Planning and development",
+    "head_name": "Atty. Rolando R. Recto",
+    "head_position": "Municipal Administrator / Acting MPDC",
+    "location": "2nd Floor, MPDC & Engineering Building, Municipal Compound, Gumaca, Quezon",
+    "office_hours": "8:00 AM–5:00 PM, Mon–Fri",
+    "phones": [
+      "(042) 317-6399"
+    ],
+    "emails": [
+      "mpdc_gumaca@yahoo.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/mpdc-gumaca/",
+    "staff_count": 10,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning and Development Coordinator page",
+    "source_url": "https://gumaca.gov.ph/mpdc-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The page's Office Directory shows the head as \"Atty.\" and \"Municipal Administrator / Acting MPDC\"; its Staff Roster shows the same person as \"EnP.\" and \"Acting Municipal Planning and Development Coordinator\". A person must check: every field, because this record is new.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page, which the official Offices and Departments directory links to. Staff count of 10 counted from the numbered Staff Roster on the page, head of office included; the page states no total."
       }
     ]
   }
