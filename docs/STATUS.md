@@ -16,7 +16,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | S3 | Site | Merged | Officials page: 12 records, checked by the Site agent at 360px and 1280px; Lead reviewed the phone screenshot |
 | S4 | Site | Merged | Budget page with 40 projects, amounts with their source labels, filter, English and Filipino |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
-| D4 | Data | Checked and merged, waiting for O4 | 40 projects, all matched on 2026-12-30. Adding fund-source differences to three notes. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
+| D4 | Data | Checked and merged, waiting for O4 | 40 projects, all matched on 2026-12-30. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
 | D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service |
 | S5 | Site | Waiting | T2. Links, accessibility, keyboard and contrast |
