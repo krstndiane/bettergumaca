@@ -14,22 +14,29 @@ const site = read('site.json');
 const today = new Date();
 const ids = new Set();
 const BANNED = /lorem|ipsum|\bsample\b|placeholder|example\.com|\bmock\b|\bdummy\b|\bTBD\b|\bTODO\b/i;
+const validDate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) === value;
+const validHttpUrl = (value) => {
+  if (typeof value !== 'string') return false;
+  try { return ['http:', 'https:'].includes(new URL(value).protocol); } catch { return false; }
+};
 
 function phone(n, where) {
   const d = n.replace(/\D/g, '');
   const ok = /^09\d{9}$/.test(d) || /^639\d{9}$/.test(d) || /^042\d{7}$/.test(d);
   if (!ok) warn(`${where}: phone "${n}" is not a standard 11-digit mobile (09…), +63 mobile, or (042) landline. Confirm against the source.`);
 }
-function common(r, where, { needHistory = true } = {}) {
-  if (!r.source_url || !/^https:\/\//.test(r.source_url)) err(`${where}: source_url must be an https URL`);
+function common(r, where, { needHistory = true, allowHttp = false } = {}) {
+  if (!r.source_url || !(allowHttp ? validHttpUrl(r.source_url) : /^https:\/\//.test(r.source_url) && validHttpUrl(r.source_url))) {
+    err(`${where}: source_url must be a valid ${allowHttp ? 'http(s)' : 'https'} URL`);
+  }
   if (!r.source_label) err(`${where}: missing source_label`);
   if (!r.source_org) warn(`${where}: no source_org (which organisation published this)`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(r.retrieved || '')) err(`${where}: retrieved must be YYYY-MM-DD`);
+  if (!validDate(r.retrieved)) err(`${where}: retrieved must be a real date in YYYY-MM-DD format`);
   else {
     const age = Math.floor((today - new Date(r.retrieved + 'T00:00:00Z')) / 86400000);
     if (age < 0) err(`${where}: retrieved date is in the future`);
     const kind = (r.id || '').split('-')[0];
-    const limit = { hotline: site.review_cadence.hotlines, office: site.review_cadence.offices, svc: site.review_cadence.services, doc: site.review_cadence.documents, ts: site.review_cadence.transparency }[kind] || site.stale_after_days;
+    const limit = { hotline: site.review_cadence.hotlines, office: site.review_cadence.offices, svc: site.review_cadence.services, doc: site.review_cadence.documents, ts: site.review_cadence.transparency, official: site.review_cadence.officials, project: site.review_cadence.projects }[kind] || site.stale_after_days;
     if (age > limit) warn(`${where}: last checked ${age} days ago (cadence for this type is ${limit} days)`);
   }
   if (!STATUSES.includes(r.status)) err(`${where}: status must be one of ${STATUSES.join(', ')}`);
@@ -47,7 +54,7 @@ function common(r, where, { needHistory = true } = {}) {
   }
 }
 
-for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency', 'ordinances']) {
+for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency', 'ordinances', 'officials', 'projects']) {
   const rows = read(f + '.json');
   if (!Array.isArray(rows)) { err(`${f}.json must be an array`); continue; }
   for (const r of rows) {
@@ -55,7 +62,7 @@ for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency',
     if (!r.id) { err(`${where}: missing id`); continue; }
     if (ids.has(r.id)) err(`${where}: duplicate id`);
     ids.add(r.id);
-    common(r, where);
+    common(r, where, { allowHttp: f === 'officials' || f === 'projects' });
     if (f === 'offices') {
       (r.phones || []).forEach((n) => phone(n, where));
       (r.emails || []).forEach((e) => { if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(e)) err(`${where}: "${e}" is not a valid email`); });
@@ -82,6 +89,37 @@ for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency',
       if (/^(an ordinance )?(providing|establishing|requiring)\b.{0,25}$/i.test(r.title)) warn(`${where}: title looks truncated`);
     }
     if (f === 'transparency' && !r.official_status) err(`${where}: official_status is required`);
+    if (f === 'officials' || f === 'projects') {
+      const fields = f === 'officials'
+        ? ['id', 'name', 'position', 'body', 'term_start', 'term_end', 'office_id', 'source_org', 'source_label', 'source_url', 'retrieved', 'status', 'note', 'history']
+        : ['id', 'title', 'location', 'implementing_office', 'contractor', 'contract_amount', 'fund_source', 'start_date', 'target_completion', 'project_status', 'url', 'source_org', 'source_label', 'source_url', 'retrieved', 'status', 'note', 'history'];
+      for (const field of fields) {
+        if (!Object.hasOwn(r, field)) err(`${where}: missing required field "${field}"`);
+      }
+      const required = f === 'officials' ? ['id', 'name', 'position', 'body'] : ['id', 'title'];
+      for (const field of required) {
+        if (typeof r[field] !== 'string' || !r[field].trim()) err(`${where}: ${field} must be a non-empty string`);
+      }
+      for (const field of fields.filter((key) => !required.includes(key) && !['history', ...(f === 'projects' ? ['contract_amount'] : [])].includes(key))) {
+        if (r[field] !== null && typeof r[field] !== 'string') err(`${where}: ${field} must be a string or null`);
+      }
+      for (const field of (f === 'officials' ? ['term_start', 'term_end'] : ['start_date', 'target_completion'])) {
+        const value = r[field];
+        if (value !== null && !validDate(value)) {
+          err(`${where}: ${field} must be null or a real date in YYYY-MM-DD format`);
+        }
+      }
+      for (const field of ['source_url', ...(f === 'projects' ? ['url'] : [])]) {
+        const value = r[field];
+        if (value !== null && !validHttpUrl(value)) err(`${where}: ${field} must be null or a valid http(s) URL`);
+      }
+      if (f === 'officials' && r.office_id !== null && !read('offices.json').some((o) => o.id === r.office_id)) {
+        err(`${where}: office_id "${r.office_id}" does not match any office; use null when no office applies`);
+      }
+      if (f === 'projects' && r.contract_amount !== null && (typeof r.contract_amount !== 'string' || !r.contract_amount.trim())) {
+        err(`${where}: contract_amount must be null or the exact published amount as a string`);
+      }
+    }
   }
 }
 
