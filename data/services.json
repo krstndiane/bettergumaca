@@ -261,14 +261,19 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "MSWDO page",
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual fees, requirements and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so the 8 services are now listed individually on this site from the office page and have not been compared with the charter. To check: compare them once the PDF opens, then decide whether this entry is still needed.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing. Individual services not yet transcribed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Updated the note: services are now listed individually and the charter PDF returned a 404."
       }
     ]
   },
@@ -281,20 +286,25 @@
     "fee": null,
     "processing_time": null,
     "requirements": [],
-    "summary": "The office page states it offers 10 services in 4 categories. Three are listed individually on this site.",
+    "summary": "The office page states it offers 10 services in 4 categories. All 10 are listed individually on this site.",
     "url": null,
     "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Office of the Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "The remaining services have not been transcribed yet. Open the Charter PDF for them.",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so the 10 services are now listed individually on this site from the office page and have not been compared with the charter. To check: compare them once the PDF opens, then decide whether this entry is still needed.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Updated the note: services are now listed individually and the charter PDF returned a 404. Updated the summary to match."
       }
     ]
   },
@@ -339,14 +349,19 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Budget Officer page",
     "source_url": "https://gumaca.gov.ph/mbo-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual services have not been transcribed yet. Open the Charter PDF for them.",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so the 2 services on the office page are now listed individually on this site from that page and have not been compared with the charter. To check: compare them once the PDF opens, then decide whether this entry is still needed.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Updated the note: services are now listed individually and the charter PDF returned a 404."
       }
     ]
   },
@@ -361,18 +376,23 @@
     "requirements": [],
     "summary": "18 permit application forms, including building, electrical, plumbing, sanitary, fencing, demolition and occupancy forms.",
     "url": null,
-    "charter_url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Engineering Office page",
-    "source_url": "https://gumaca.gov.ph/meo/",
-    "retrieved": "2026-11-18",
+    "source_url": "https://gumaca.gov.ph/gumaca-engineering-office/",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The forms were uploaded in 2021 and no fees or processing times are published with them. Confirm the current version with the office before use.",
+    "note": "The office page lists 18 forms. It also describes 12 services with requirements, processing times and fees, which are not yet listed individually on this site; see the office page or the Citizen's Charter. To check: that the 18 forms are the current versions.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the MEO page, which is reachable only through the sitemap."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked against the office's current page; the old address (https://gumaca.gov.ph/meo/) returned a 404. Updated the source link and note, and added the charter link."
       }
     ]
   },

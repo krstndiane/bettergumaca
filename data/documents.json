@@ -12,15 +12,20 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Civil Registrar page",
     "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "link_status": "not-tested",
-    "note": "The period comes from the upload path (2026/09), not from the document itself.",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "link_status": "broken",
+    "note": "The period comes from the upload path (2026/09), not from the document itself. The link returned a 404 (page not found) on 2026-12-30, although the office page still links to it. To check: open the link again, or ask the office for a copy.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the link in a browser: 404. The office page still links to the same address."
       }
     ]
   },
@@ -37,15 +42,20 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Gumaca Rural Health Unit page",
     "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "link_status": "not-tested",
-    "note": null,
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "link_status": "broken",
+    "note": "The link returned a 404 (page not found) on 2026-12-30, although the office page still links to it. To check: open the link again, or ask the office for a copy.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the link in a browser: 404. The office page still links to the same address."
       }
     ]
   },
@@ -62,15 +72,20 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "link_status": "not-tested",
-    "note": null,
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "link_status": "broken",
+    "note": "The link returned a 404 (page not found) on 2026-12-30, although the office page still links to it. To check: open the link again, or ask the office for a copy.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the link in a browser: 404. The office page still links to the same address."
       }
     ]
   },
@@ -87,15 +102,20 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "MSWDO page",
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "link_status": "not-tested",
-    "note": null,
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "link_status": "broken",
+    "note": "The link returned a 404 (page not found) on 2026-12-30, although the office page still links to it. To check: open the link again, or ask the office for a copy.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the link in a browser: 404. The office page still links to the same address."
       }
     ]
   },
@@ -112,15 +132,20 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Budget Officer page",
     "source_url": "https://gumaca.gov.ph/mbo-gumaca/",
-    "retrieved": "2026-11-18",
-    "status": "verified",
-    "link_status": "not-tested",
-    "note": null,
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "link_status": "broken",
+    "note": "The link returned a 404 (page not found) on 2026-12-30, although the office page still links to it. To check: open the link again, or ask the office for a copy.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the link in a browser: 404. The office page still links to the same address."
       }
     ]
   },
@@ -229,23 +254,28 @@
     "title": "Building permit application forms (18 forms)",
     "type": "Forms",
     "issuing_office": "Municipal Engineering Office",
-    "period": "Uploaded July 2021",
+    "period": "17 forms uploaded July 2021; Civil/Structural Permit uploaded November 2026",
     "file_type": "PDF",
-    "url": "https://gumaca.gov.ph/meo/",
-    "summary": "Architectural, civil/structural, electrical, electronics, mechanical, plumbing, sanitary, fencing, excavation, demolition, repair, scaffolding, sign, sidewalk and occupancy forms, plus the DPWH unified application forms.",
-    "listed_at": "https://gumaca.gov.ph/meo/",
+    "url": "https://gumaca.gov.ph/gumaca-engineering-office/",
+    "summary": "Architectural, civil/structural, electrical, electronics, mechanical, plumbing, sanitary, fencing, excavation, demolition, repair, scaffolding, sign, sidewalk, certificate of completion and occupancy forms, plus the DPWH unified application forms.",
+    "listed_at": "https://gumaca.gov.ph/gumaca-engineering-office/",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Municipal Engineering Office page",
-    "source_url": "https://gumaca.gov.ph/meo/",
-    "retrieved": "2026-11-18",
+    "source_url": "https://gumaca.gov.ph/gumaca-engineering-office/",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
-    "link_status": "not-tested",
-    "note": "Uploaded in 2021. Confirm with the office that these are still the current versions.",
+    "link_status": "ok",
+    "note": "The upload dates come from the file links (2021/07 and 2026/11), not from the forms. Two of the 18 form links were opened on 2026-12-30 (Architectural Permit and Civil/Structural Permit) and both worked; the other 16 were not opened. Confirm with the office that these are still the current versions.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked against the office's current page; the old address (https://gumaca.gov.ph/meo/) returned a 404. Updated the links, period, summary and note."
       }
     ]
   }
