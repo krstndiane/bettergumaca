@@ -17,27 +17,85 @@
 .map-head h2 { font-size: 1.625rem; margin: 0 0 4px; }
 .zoom button { padding-inline: 16px; }
 .map-canvas { position: relative; }
-.map-svg { display: block; width: 100%; height: auto; max-height: 430px; overflow: hidden; }
-.edge, .raised, .fort { pointer-events: none; }
+.map-svg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 620 / 580;
+  max-height: 430px;
+  overflow: hidden;
+  --step: 2.2px;
+  --lift: -6px;
+}
+.map-svg.interactive { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.map-svg:not(.magnified) { overflow: visible; }
+.map-svg.magnified { touch-action: none; cursor: grab; }
+.map-svg.dragging, .map-svg.dragging a { cursor: grabbing; }
+.edge, .raised, .preview, .labels { pointer-events: none; }
 .edge { fill: var(--olive); stroke: var(--olive); stroke-width: 1.5; }
-/* Each copy offsets its own silhouette without stretching the geography. */
 .edge .layer-5 { transform: translateY(calc(5 * var(--step))); }
 .edge .layer-4 { transform: translateY(calc(4 * var(--step))); }
 .edge .layer-3 { transform: translateY(calc(3 * var(--step))); }
 .edge .layer-2 { transform: translateY(calc(2 * var(--step))); }
 .edge .layer-1 { transform: translateY(var(--step)); }
-.map-svg { --step: 2.2px; --lift: -6px; }
-.zoomed .map-svg { --step: .28px; --lift: -.9px; }
-.shapes a, .raised use:last-child { fill: var(--butter); stroke: var(--white); stroke-width: 1.4; }
+.shapes a { pointer-events: fill; fill: var(--butter); stroke: var(--white); stroke-width: 1.4; }
 .shapes .town { fill: var(--leaf); }
-.shapes a:hover, .shapes a:focus-visible { fill: var(--cherry); }
-.shapes a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.raised use:first-child { fill: var(--edge-dark); stroke: var(--edge-dark); stroke-width: 1.5; }
-.raised use:last-child { fill: var(--cherry); transform: translateY(var(--lift)); }
-.fort { fill: var(--ink); font-weight: 700; font-size: 16px; }
-.fort path { stroke: var(--ink); stroke-width: 1.5; }
-.zoomed .fort g { transform: scale(.13); }
-.map-hover { position: absolute; inset: 0 auto auto 0; padding: 8px 12px; background: var(--ink); color: var(--white); border-radius: 12px; pointer-events: none; }
+/* Native SVG focus rings scale with the geography. Keep keyboard focus in
+   screen pixels, with the lifted preview identifying the focused shape. */
+.shapes a:focus { outline: none; box-shadow: none; }
+.map-svg:has(.shapes a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+.map-svg:has(.shapes a:focus-visible) .preview use:last-child { stroke-width: 3; }
+.map-svg:not(.interactive) .shapes a:focus-visible { fill: var(--cherry); stroke: var(--ink); stroke-width: 3; }
+.raised, .preview { fill: var(--edge-dark); stroke: var(--edge-dark); stroke-width: 1.5; }
+.raised use:last-child, .preview use:last-child {
+  fill: var(--cherry);
+  stroke: var(--butter);
+  stroke-width: 2;
+  transform: translateY(var(--lift));
+}
+.preview use:last-child { stroke: var(--white); stroke-width: 1.4; transform: translateY(calc(1.4 * var(--lift))); }
+.map-svg:has(.preview:not(.current) use) .raised use:last-child {
+  stroke: var(--butter);
+  stroke-width: 3;
+  stroke-dasharray: 6 3;
+}
+.preview.current use:last-child { stroke: var(--butter); stroke-width: 2; }
+@media (prefers-reduced-motion: no-preference) {
+  .preview use:last-child { animation: lift .15s ease-out; }
+}
+@keyframes lift { from { transform: translateY(0); } }
+.labels { font-size: 16px; font-weight: 700; fill: var(--ink); text-anchor: middle; }
+.labels .on-top { fill: var(--white); }
+.map-hover {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto auto 0;
+  width: max-content;
+  max-width: min(252px, 94%);
+  pointer-events: none;
+  padding: 12px 16px;
+  background: rgb(255 255 255 / .98);
+  border: 1px solid rgb(255 255 255 / .9);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgb(43 26 24 / .14), 0 1px 4px rgb(43 26 24 / .05);
+  font-size: .875rem;
+}
+@supports ((backdrop-filter: blur(6px)) or (-webkit-backdrop-filter: blur(6px))) {
+  .map-hover {
+    background: rgb(255 255 255 / .86);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .map-hover { background: rgb(255 255 255 / .98); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+.map-hover strong { display: block; margin: 3px 0; font: 600 1.25rem/1.1 var(--heading); color: var(--cherry); }
+.map-tools { display: flex; flex-wrap: wrap-reverse; gap: 10px; align-items: center; justify-content: space-between; }
+.map-controls { display: flex; gap: 6px; margin-left: auto; }
+.map-controls button { width: 44px; height: 44px; padding: 0; font-size: 1.5rem; font-weight: 500; }
+.map-controls button:hover { background: var(--cherry); color: var(--butter); text-decoration: none; }
+.map-controls svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+
 .legend { gap: 8px 20px; font-size: .875rem; }
 .legend > span { display: inline-block; }
 .legend > span::before { content: ""; display: inline-block; vertical-align: -.12em; margin-right: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--leaf); }
