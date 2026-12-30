@@ -159,5 +159,49 @@
         "change": "Rechecked, no change"
       }
     ]
+  },
+  {
+    "id": "hotline-quezelco",
+    "agency": "QUEZELCO I",
+    "office": "Quezon I Electric Cooperative",
+    "numbers": [
+      "042-318-8156",
+      "0929-177-5652"
+    ],
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Emergency Hotlines page",
+    "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "An electric cooperative, not a municipal office. The page says it handles power outages and downed or sparking power lines. A person must check: both numbers against the page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the official Emergency Hotlines page."
+      }
+    ]
+  },
+  {
+    "id": "hotline-water-district",
+    "agency": "Gumaca Water District",
+    "office": "Water supply concerns",
+    "numbers": [
+      "0995-387-0743",
+      "0961-402-8571"
+    ],
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Emergency Hotlines page",
+    "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Both numbers are mobile numbers; the page lists no landline. A person must check: both numbers against the page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the official Emergency Hotlines page."
+      }
+    ]
   }
 ]
