@@ -19,7 +19,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Checked and merged, waiting for O4 | 40 projects, all matched on 2026-12-30. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
 | D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service |
-| S5 | Site | Narrowed | Links, tricycle page fixes and Filipino labels only. Layout, keyboard and contrast checks move to after S7 |
+| S5 | Site | Part done | Tricycle fixes and Filipino text merged. Link check 2026-12-30: 121 of 204 links opened; 83 returned 403, nearly all gumaca.gov.ph, which refuses automated requests, so check those by hand in a browser. Layout, keyboard and contrast checks follow S7 |
 | C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
 | S7 | Brand (Codex, GPT-6.3 Astra) | Assigned | Diane's branding kit: new look, homepage, barangay map and 59 barangay pages, on `brand-ui` |
 | D6 | Data | Waiting | S7. Compare barangay names, codes and populations with PSA itself; the kit took populations from PhilAtlas, the town proper list from Wikipedia and the fort location from Wikidata |
