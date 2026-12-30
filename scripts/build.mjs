@@ -19,6 +19,8 @@ const documents = read('data/documents.json');
 const hotlines = read('data/hotlines.json');
 const transparency = read('data/transparency.json');
 const ordinances = read('data/ordinances.json');
+const officials = read('data/officials.json');
+const projects = read('data/projects.json');
 const issues = read('data/site-issues.json');
 const updates = read('data/updates.json');
 const tasks = read('data/tasks.json');
@@ -44,7 +46,7 @@ const STATUS = {
 const badge = (s) => `<span class="badge badge-${STATUS[s][1]}" title="${esc(STATUS[s][2])}">${esc(STATUS[s][0])}</span>`;
 const cadence = (r) => {
   const kind = r.id.split('-')[0];
-  const limit = ({ hotline: site.review_cadence.hotlines, office: site.review_cadence.offices, svc: site.review_cadence.services, doc: site.review_cadence.documents, ts: site.review_cadence.transparency })[kind] || site.stale_after_days;
+  const limit = ({ hotline: site.review_cadence.hotlines, office: site.review_cadence.offices, svc: site.review_cadence.services, doc: site.review_cadence.documents, ts: site.review_cadence.transparency, official: site.review_cadence.officials, project: site.review_cadence.projects })[kind] || site.stale_after_days;
   return daysSince(r.retrieved) > limit;
 };
 const staleFlag = (r) => (cadence(r) ? `<span class="badge badge-warn">${t('due_recheck')}</span>` : '');

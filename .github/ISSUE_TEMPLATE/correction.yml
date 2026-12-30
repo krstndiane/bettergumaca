@@ -1,0 +1,34 @@
+name: Report a correction
+description: Point out something on Better Gumaca that needs correcting.
+title: "[Correction] "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Better Gumaca is an independent community project, not the Municipality
+        of Gumaca or its official website. Please do not include personal details.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Which Better Gumaca page has the issue?
+      placeholder: https://… or the page title
+    validations:
+      required: true
+  - type: textarea
+    id: what_is_wrong
+    attributes:
+      label: What is wrong?
+      description: Describe the correction needed.
+      placeholder: Tell us what should be corrected.
+    validations:
+      required: true
+  - type: input
+    id: official_source
+    attributes:
+      label: Link to the official source
+      description: Add a link to the official page or document showing the correct information.
+      placeholder: https://…
+    validations:
+      required: true

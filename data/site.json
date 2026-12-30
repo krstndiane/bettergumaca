@@ -20,6 +20,8 @@
     "offices": 90,
     "services": 90,
     "documents": 120,
-    "transparency": 90
+    "transparency": 90,
+    "officials": 90,
+    "projects": 90
   }
 }
