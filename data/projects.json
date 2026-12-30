@@ -6,6 +6,8 @@
     "implementing_office": null,
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "Php 5,000,000.00",
+    "published_amount_label": "Total Project Cost",
     "fund_source": "Financial Assistance to Local Government Unit Program",
     "start_date": null,
     "target_completion": null,
@@ -16,12 +18,17 @@
     "source_url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=39832&source=RBME",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The page gives a Total Project Cost of Php 5,000,000.00. This is a project cost, not a contract amount, so contract_amount is empty. It gives funding year 2026, Date of NADAI July 29, 2026 and no barangay in its Barangay(s) field. fund_source is the page's Program field, and project_status is its Physical Status. It names no implementing office or contractor. A person must check: the title, cost, program and physical status against the page.",
+    "note": "Funding year 2026. The page gives a Date of NADAI of 29 July 2026 and names no barangay, implementing office or contractor. The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public SubayBAYAN project page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -32,6 +39,8 @@
     "implementing_office": null,
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "Php 5,000,000.00",
+    "published_amount_label": "Total Project Cost",
     "fund_source": "Financial Assistance to Local Government Unit Program",
     "start_date": null,
     "target_completion": null,
@@ -42,12 +51,17 @@
     "source_url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=26067&source=RBME",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The page gives a Total Project Cost of Php 5,000,000.00. This is a project cost, not a contract amount, so contract_amount is empty. It gives funding year 2026, Date of NADAI March 18, 2026 and no barangay in its Barangay(s) field. fund_source is the page's Program field, and project_status is its Physical Status. It names no implementing office or contractor. A person must check: the title, cost, program and physical status against the page.",
+    "note": "Funding year 2026. The page gives a Date of NADAI of 18 March 2026 and names no barangay, implementing office or contractor. The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public SubayBAYAN project page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -58,6 +72,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 300,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -68,12 +84,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242708",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 300,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 16/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 16 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -84,6 +105,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 5,940,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "TRUST FUND",
     "start_date": null,
     "target_completion": null,
@@ -94,12 +117,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242575",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 5,940,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 15/09/2026 (day/month/year); delivery period 180 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 15 September 2026, with a delivery period of 180 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -110,6 +138,8 @@
     "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 260,939.57",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -120,12 +150,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239058",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 260,939.57. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 12/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 12 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -136,6 +171,8 @@
     "implementing_office": "BARANGAY VILLA TAÑADA, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 152,470.14",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -146,12 +183,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239039",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 152,470.14. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 12/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 12 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -162,6 +204,8 @@
     "implementing_office": "BARANGAY VILLA TAÑADA, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 299,852.14",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -172,12 +216,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239013",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 299,852.14. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 12/09/2026 (day/month/year); delivery period 45 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 12 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -188,6 +237,8 @@
     "implementing_office": "BARANGAY SAN DIEGO POBLACION, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 149,792.28",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -198,12 +249,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238173",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 149,792.28. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 11/09/2026 (day/month/year); delivery period 14 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 11 September 2026, with a delivery period of 14 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -214,6 +270,8 @@
     "implementing_office": "BARANGAY MAUNLAD, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 124,986.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -224,12 +282,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238148",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 124,986.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 11/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 11 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -240,6 +303,8 @@
     "implementing_office": "BARANGAY MATAAS NA BUNDOK, GUMACA",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 210,258.63",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -250,12 +315,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13231127",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 210,258.63. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 08/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and whether the status has changed.",
+    "note": "Published 8 September 2026, with a delivery period of 30 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -266,6 +336,8 @@
     "implementing_office": "BARANGAY TABING DAGAT, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 340,381.05",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -276,12 +348,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13230872",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 340,381.05. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 08/09/2026 (day/month/year); delivery period 45 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 8 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -292,6 +369,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 399,979.24",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -302,12 +381,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13228205",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 399,979.24. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/09/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. The location is taken from the title. An earlier notice, reference 13217645, has the same solicitation number (2026-788); check that both are the same project. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. An earlier notice, reference 13217645, has the same solicitation number (2026-788); check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -318,6 +402,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 2,000,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% MDF - CURRENT APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -328,12 +414,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226216",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 2,000,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 04/09/2026 (day/month/year); delivery period 21 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 4 September 2026, with a delivery period of 21 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -344,6 +435,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 500,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% MDF - CURRENT APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -354,12 +447,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226181",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 500,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 04/09/2026 (day/month/year); delivery period 45 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 4 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -370,6 +468,8 @@
     "implementing_office": "BARANGAY TABING DAGAT, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 199,948.62",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -380,12 +480,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223211",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 199,948.62. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 03/09/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. An earlier notice, reference 13209307, has a nearly identical title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, budget and status against the page, and whether the status has changed.",
+    "note": "Published 3 September 2026, with a delivery period of 15 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209307, has a nearly identical title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -396,6 +501,8 @@
     "implementing_office": "BARANGAY PROGRESO, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 349,700.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -406,12 +513,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223163",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 349,700.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 03/09/2026 (day/month/year); delivery period 7 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. An earlier notice, reference 13209388, has the same title and barangay; check that both are the same project. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 3 September 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209388, has the same title and barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -422,6 +534,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 1,500,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% MDF - CURRENT APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -432,12 +546,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13208918",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 1,500,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 25/08/2026 (day/month/year); delivery period 45 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 25 August 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -448,6 +567,8 @@
     "implementing_office": "BARANGAY TUMAYAN, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 1,748,742.07",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20%MDF",
     "start_date": null,
     "target_completion": null,
@@ -458,12 +579,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204862",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 1,748,742.07. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 21/08/2026 (day/month/year); delivery period 90 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. An earlier notice, reference 13092527, has a similar title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 21 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13092527, has a similar title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -474,6 +600,8 @@
     "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 148,558.62",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20%BDF",
     "start_date": null,
     "target_completion": null,
@@ -484,12 +612,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204749",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 148,558.62. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 21/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 21 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -500,6 +633,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 279,998.78",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -510,12 +645,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195304",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 279,998.78. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 17/08/2026 (day/month/year); delivery period 7 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 17 August 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -526,6 +666,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 1,999,952.37",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% MDF - CURRENT APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -536,12 +678,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195089",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 1,999,952.37. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 17/08/2026 (day/month/year); delivery period 120 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 17 August 2026, with a delivery period of 120 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -552,6 +699,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 1,350,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "5% MDRRMF 2026",
     "start_date": null,
     "target_completion": null,
@@ -562,12 +711,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194398",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 1,350,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 14/08/2026 (day/month/year); delivery period 90 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 14 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -578,6 +732,8 @@
     "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 10,000,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% MDF - CURRENT APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -588,12 +744,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194382",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 10,000,000.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 14/08/2026 (day/month/year); delivery period 120 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 14 August 2026, with a delivery period of 120 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -604,6 +765,8 @@
     "implementing_office": "BARANGAY ANONANGIN, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 605,350.16",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -614,12 +777,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193491",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 605,350.16. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 14/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 14 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -630,6 +798,8 @@
     "implementing_office": "BARANGAY PENAFRANCIA, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 149,940.00",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -640,12 +810,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193421",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 149,940.00. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 14/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 14 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -656,6 +831,8 @@
     "implementing_office": "BARANGAY CASASAHAN ILAYA. GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 399,987.45",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -666,12 +843,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13190877",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 399,987.45. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 13/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 13 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -682,6 +864,8 @@
     "implementing_office": "BARANGAY GITNANG BARRIO, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 1,039,996.90",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -692,12 +876,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13184025",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 1,039,996.90. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 08/08/2026 (day/month/year); delivery period 90 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 8 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -708,6 +897,8 @@
     "implementing_office": "BARANGAY SASTRE - GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 261,612.54",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -718,12 +909,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13183989",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 261,612.54. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 08/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 8 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -734,6 +930,8 @@
     "implementing_office": "BARANGAY CALUMANGUIN, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 399,981.70",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -744,12 +942,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182047",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 399,981.70. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -760,6 +963,8 @@
     "implementing_office": "BARANGAY CALUMANGUIN, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 199,994.10",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -770,12 +975,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182011",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 199,994.10. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -786,6 +996,8 @@
     "implementing_office": "BARANGAY VILLA PADUA, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 257,462.52",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
     "start_date": null,
     "target_completion": null,
@@ -796,12 +1008,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181970",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 257,462.52. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -812,6 +1029,8 @@
     "implementing_office": "BARANGAY CAWAYAN - GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 770,495.20",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -822,12 +1041,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181899",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 770,495.20. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 90 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -838,6 +1062,8 @@
     "implementing_office": "BARANGAY VILLA BOTA, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 129,955.98",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -848,12 +1074,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181770",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 129,955.98. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -864,6 +1095,8 @@
     "implementing_office": "BARANGAY LABNIG, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 199,981.18",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BDF",
     "start_date": null,
     "target_completion": null,
@@ -874,12 +1107,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181709",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 199,981.18. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 07/08/2026 (day/month/year); delivery period 15 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -890,6 +1128,8 @@
     "implementing_office": "BARANGAY ROSARIO, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 299,996.34",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -900,12 +1140,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13179202",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 299,996.34. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 06/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 6 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -916,6 +1161,8 @@
     "implementing_office": "BARANGAY BUTAGUIN, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 216,669.74",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -926,12 +1173,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13178689",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 216,669.74. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 06/08/2026 (day/month/year); delivery period 60 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 6 August 2026, with a delivery period of 60 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -942,6 +1194,8 @@
     "implementing_office": "PROVINCE OF QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 6,999,890.75",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": null,
     "start_date": null,
     "target_completion": null,
@@ -952,12 +1206,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13161767",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 6,999,890.75. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 02/08/2026 (day/month/year); delivery period 210 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, budget and status against the page, and whether the status has changed.",
+    "note": "Published 2 August 2026, with a delivery period of 210 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -968,6 +1227,8 @@
     "implementing_office": "BARANGAY ROSARIO, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 149,968.32",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -978,12 +1239,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171219",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 149,968.32. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 01/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -994,6 +1260,8 @@
     "implementing_office": "BARANGAY PIPISIK, GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 249,996.18",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -1004,12 +1272,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171167",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 249,996.18. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 01/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   },
@@ -1020,6 +1293,8 @@
     "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
     "contractor": null,
     "contract_amount": null,
+    "published_amount": "PHP 149,811.16",
+    "published_amount_label": "Approved Budget for the Contract",
     "fund_source": "20% BARANGAY DEVELOPMENT FUND",
     "start_date": null,
     "target_completion": null,
@@ -1030,12 +1305,17 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171121",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The notice prints an Approved Budget for the Contract of PHP 149,811.16. This is the budget set before bidding, not a contract amount, so contract_amount is empty. Published 01/08/2026 (day/month/year); delivery period 30 Day/s. project_status is the status of the notice, not the progress of the works. implementing_office is the procuring entity. The page names no winning contractor. A person must check: the title, procuring entity, budget and status against the page, and look for the award notice.",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
       }
     ]
   }
