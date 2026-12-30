@@ -11,12 +11,12 @@ Kept by the Lead. Last updated 2026-12-30.
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
 | D1 | Data | Merged | 8 hotlines, 17 offices. The 2 new hotlines and 3 new offices still need a Checker |
 | D2 | Data | Part merged, part blocked | 17 new services. MCRO (20) and RHU (25) wait for the charter PDFs. Follow-up edits need a Checker |
-| D5 | Data | Being checked | 118 of 122. The two cockpit franchises (3394, 3622) are being added on `data-notes-fixes` |
+| D5 | Data | Merged, being checked | 120 of 122. Two left out because they concern named employees' leave credits. The two franchises (3394, 3622) were added after the check started |
 | O3 | Diane | Waiting | O2 |
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
-| D3 | Data | Notes being fixed | On `data-notes-fixes` |
-| D4 | Data | Ready, queued | Next when a session is free |
+| D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
+| D4 | Data | Assigned | On `data-d4-records`. Search log goes under Empty searches below |
 | D2b | Data | Assigned | Engineering Office charter, on `data-d2b-engineering`. Planning and human resources charters also open |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
 | C1 | Checker | D5 running | Still to check: 2 new hotlines, 3 new offices, D2 follow-up edits, and everything in progress |
