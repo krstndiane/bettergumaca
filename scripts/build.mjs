@@ -61,7 +61,7 @@ function provenance(r) {
 }
 
 /* ---------- layout ---------- */
-const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
+const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
 const favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23145a52'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 2 9.6A5 5 0 0 1 17 24H9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E";
 const pages = [];
 
@@ -137,12 +137,13 @@ const addIdx = (title, kind, p, id, text) => index.push({ t: title, k: kind, u: 
 const topics = [
   ['services/', 'nav_services', services.length, 'Fees, requirements and processing times, with the office that handles each'],
   ['offices/', 'nav_offices', offices.length, 'Heads, locations, phone numbers and emails in one list'],
+  ['officials/', 'nav_officials', officials.length, null, 'topic_officials'],
   ['hotlines/', 'nav_hotlines', hotlines.length, 'Disaster, police, fire, health, coast guard and hospital numbers'],
   ['transparency/', 'nav_transparency', transparency.length, 'What the Municipality must publish, and what is published so far'],
   ['documents/', 'nav_documents', documents.length, "Citizen's Charters and downloadable forms"],
   ['ordinances/', 'nav_ordinances', ordinances.length, 'Municipal ordinances filed with the UP Law Center'],
 ];
-const cards = topics.map(([p, k, n, d]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${esc(d)}</p><p class="meta">${n === 0 ? t('no_records') : `${n} ${t('records')}`}</p></li>`).join('');
+const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t('no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee);
 layout({
   p: '', title: site.name,
@@ -227,6 +228,48 @@ ${provenance(o)}</li>`;
     body: `${pageHead(t('nav_offices'), 'Contact details are copied from each office page on the official website. The official directory page lists 12 offices; two more (General Services and Engineering) are published on the site but missing from it, and are included here.')}
 <div class="wrap" data-filter-root><h2 class="sr">Filter and list</h2>${filterBar('of', [{ attr: 'category', label: 'Category', options: offices.map((o) => o.category) }])}
 <ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>`,
+  });
+}
+
+/* ---------- Officials ---------- */
+{
+  addIdx(EN.nav_officials, 'Page', 'officials/', 'officials-page', EN.officials_lead);
+  const roleOrder = (official) => {
+    const position = official.position.toLowerCase();
+    if (position.includes('vice') && position.includes('mayor')) return 1;
+    if (position.includes('mayor')) return 0;
+    return 2;
+  };
+  const byBody = new Map();
+  officials.forEach((official, index) => {
+    addIdx(official.name, 'Official', 'officials/', official.id, `${official.name} ${official.position} ${official.body}`);
+    if (!byBody.has(official.body)) byBody.set(official.body, { body: official.body, index, members: [] });
+    byBody.get(official.body).members.push(official);
+  });
+  const groups = [...byBody.values()].sort((a, b) => {
+    const aRole = Math.min(...a.members.map(roleOrder)), bRole = Math.min(...b.members.map(roleOrder));
+    return aRole - bRole || a.index - b.index;
+  });
+  const sections = groups.map((group, groupIndex) => {
+    const items = group.members.slice().sort((a, b) => roleOrder(a) - roleOrder(b)).map((official) => {
+      const office = official.office_id ? offices.find((o) => o.id === official.office_id) : null;
+      const term = [official.term_start, official.term_end].filter(Boolean).map((date) => `<time datetime="${esc(date)}">${fmtDate(date)}</time>`);
+      const facts = term.length ? `<dl class="facts"><div><dt>${t('officials_term')}</dt><dd>${term.join(' – ')}</dd></div></dl>` : '';
+      const officeLink = office ? `<p class="links"><a href="${href(`offices/#${office.id}`)}">${t('officials_office')}: ${esc(office.name)}</a></p>` : '';
+      return `<li id="${esc(official.id)}" class="card" ${attrs(`${official.name} ${official.position} ${official.body}`)}>
+<h3>${esc(official.name)}</h3><p class="meta">${esc(official.position)} ${badge(official.status)}${staleFlag(official)}</p>
+${facts}${officeLink}${official.note ? `<p class="note">${esc(official.note)}</p>` : ''}
+<p class="small">${t('source')}: ${ext(official.source_url, esc(official.source_label))} · ${t('last_checked')}: <time datetime="${esc(official.retrieved)}">${fmtDate(official.retrieved)}</time></p>
+${provenance(official)}</li>`;
+    }).join('');
+    return `<section aria-labelledby="official-body-${groupIndex}"><h2 id="official-body-${groupIndex}">${esc(group.body)}</h2><ul class="cards cols">${items}</ul></section>`;
+  }).join('');
+  const empty = `<section class="empty-state" aria-labelledby="officials-empty-title"><h2 id="officials-empty-title">${t('officials_empty_title')}</h2>
+<p>${t('officials_empty_body')}</p><p>${ext(site.official_site, t('officials_empty_link'))}</p></section>`;
+  layout({
+    p: 'officials/', title: EN.nav_officials,
+    desc: EN.officials_lead,
+    body: `${pageHead(t('nav_officials'), t('officials_lead'))}<div class="wrap" id="officials-page">${officials.length ? sections : empty}</div>`,
   });
 }
 
