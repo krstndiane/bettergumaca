@@ -4,7 +4,7 @@ Kept by the Lead. Last updated 2026-12-30.
 
 | ID | Owner | State | Blockers or notes |
 | --- | --- | --- | --- |
-| O1 | Diane | Done | [Pull request 621](https://github.com/jmacj/better-lgu-directory/pull/621) opened 2026-12-30 by the Lead at Diane's request. Waiting for the directory's review. Move the row to Work in Progress within 30 days of the merge |
+| O1 | Diane | Done | [Pull request 621](https://github.com/jmacj/better-lgu-directory/pull/621), updated 2026-12-30 to Work in Progress with the repo link. Waiting for the directory's review |
 | O2 | Diane | Done | Published to `krstndiane/bettergumaca` at Diane's request, 2026-12-30 |
 | L1 | Lead | Done locally | Goes out with Diane's first push |
 | S1 | Site | Done | Merged to local `main` 2026-12-30 with Diane's approval |
@@ -12,7 +12,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | D1 | Data | Merged | 8 hotlines, 17 offices. The 2 new hotlines and 3 new offices still need a Checker |
 | D2 | Data | Part merged, part blocked | 17 new services. MCRO (20) and RHU (25) wait for the charter PDFs. Follow-up edits need a Checker |
 | D5 | Data | Merged, being checked | 120 of 122. Two left out because they concern named employees' leave credits. The two franchises (3394, 3622) were added after the check started |
-| O3 | Diane | Waiting | O2 |
+| O3 | Diane | Part done | Directory row updated in pull request 621. Left: connect Vercel |
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
