@@ -1,1 +1,266 @@
-[]
+[
+  {
+    "id": "official-webster-letargo",
+    "name": "Hon. Webster D. Letargo",
+    "position": "Municipal Mayor",
+    "body": "Office of the Municipal Mayor",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-mayor",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Mayor page",
+    "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Municipal Mayor page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-rico-banal",
+    "name": "Hon. Rico J. Bañal",
+    "position": "Municipal Vice Mayor",
+    "body": "Office of the Vice Mayor",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-vice-mayor",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Vice Mayor page",
+    "source_url": "https://gumaca.gov.ph/vice-mayor-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name and position against the source page. The Sangguniang Bayan page (https://gumaca.gov.ph/sangguniang-bayan-gumaca/) also lists this official as its Presiding Officer. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Vice Mayor page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-jan-carlo-mendoza",
+    "name": "Hon. Jan Carlo C. Mendoza, Ph.D.",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. That post, and the Local Special Bodies table on the source page, omit \"Ph.D.\" The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-jeric-allen-teng",
+    "name": "Hon. Jeric Allen U. Teng",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-raquel-mendoza",
+    "name": "Hon. Raquel M. Mendoza",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-elchor-caralian",
+    "name": "Hon. Elchor P. Caralian, MD, MPA",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The suffix varies: \"MD, MPA\" in the member list, \"M.D.\" in the Local Special Bodies table on the same page, and none in the post. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-espedito-sibal",
+    "name": "Hon. Espedito F. Sibal",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. A post on the July 2025 executive briefing (https://gumaca.gov.ph/gearing-up-for-the-next-chapter-lgu-gumaca-conducts-executive-briefing-on-the-state-of-local-governance/) spells the first name \"Espedite\"; the source page and the oath-taking post both print \"Espedito\". The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-john-genmar-ylagan",
+    "name": "Hon. John Genmar L. Ylagan",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-ronald-aldwin-cortes",
+    "name": "Hon. Ronald Aldwin C. Cortes",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-ruvilon-juancho-mercurio",
+    "name": "Hon. Ruvilon Juancho T. Mercurio",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. The municipality's post on the June 29, 2025 oath-taking (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) also lists this official, with the full middle name instead of the initial. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-geordil-castillo",
+    "name": "Hon. Geordil S. Castillo",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. Confirm with the Sangguniang Bayan that this member still holds the seat. Republic Act No. 12232 (https://lawphil.net/statutes/repacts/ra2025/ra_12232_2025.html) set barangay and SK elections for the first Monday of November 2026, with new terms starting December 1, 2026. The source page was last modified on December 4, 2026, but does not say whether this seat was rechecked after that election. Ex officio basis: a 2024 post on gumaca.gov.ph (search the site for \"Castillo\") names this official as president of the municipal Liga ng mga Barangay, representing the barangays in the Sangguniang Bayan. The source page itself prints only \"Member\", and the June 29, 2025 oath-taking post (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) does not list this name. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "official-stephanie-marquez",
+    "name": "Hon. Stephanie C. Marquez",
+    "position": "Member, Sangguniang Bayan",
+    "body": "Sangguniang Bayan",
+    "term_start": null,
+    "term_end": null,
+    "office_id": "office-sb",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Check the name, suffixes and position against the source page. Confirm with the Sangguniang Bayan that this member still holds the seat, and on what basis. Republic Act No. 12232 (https://lawphil.net/statutes/repacts/ra2025/ra_12232_2025.html) set barangay and SK elections for the first Monday of November 2026, with new terms starting December 1, 2026. The source page was last modified on December 4, 2026, but does not say whether this seat was rechecked after that election. A post on the July 2025 executive briefing (https://gumaca.gov.ph/gearing-up-for-the-next-chapter-lgu-gumaca-conducts-executive-briefing-on-the-state-of-local-governance/) calls Stephanie Marquez \"PPSK President\", but no official page opened says the seat is ex officio, so it is not marked as such. The source page prints only \"Member\", and the June 29, 2025 oath-taking post (https://gumaca.gov.ph/a-new-chapter-newly-elected-public-officials-of-gumaca-formally-take-oath/) does not list this name. The official pages opened did not state term dates, so both are left blank.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Office of the Sangguniang Bayan page on the official municipal website."
+      }
+    ]
+  }
+]
