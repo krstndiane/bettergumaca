@@ -16,11 +16,11 @@ Kept by the Lead. Last updated 2026-12-30.
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
-| D4 | Data | Lead reviewed, to be checked | 40 projects on `data-d4-records`, not merged: 38 PhilGEPS, 2 DILG. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md). Needs a field for published amounts first |
+| D4 | Data | Amount fields being added, then C1 | 40 projects on `data-d4-records`, not merged. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
-| D2c | Data | Being checked | 8 planning services and 1 human resources service on `data-d2b-engineering` |
+| D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service. Small wording follow-ups in progress |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | 1 running | D2c. Next: D4. Done: D1, D2, D2b, D3, D5 |
+| C1 | Checker | Next: D4 | Done: D1, D2, D2b, D2c, D3, D5 |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
