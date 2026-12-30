@@ -10,7 +10,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "verified",
     "note": "The same mobile number is listed for Gumaca MDRRMO on the Quezon Provincial Government hotlines page.",
     "history": [
@@ -18,6 +18,11 @@
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -32,7 +37,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "verified",
     "note": null,
     "history": [
@@ -40,6 +45,11 @@
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -48,21 +58,27 @@
     "agency": "Bureau of Fire Protection",
     "office": "Bureau of Fire Protection, Gumaca",
     "numbers": [
-      "042-317-62100",
+      "042-317-6210",
+      "042-317-7583",
       "0908-378-9372",
       "0917-861-6285"
     ],
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The first number is printed with nine digits after the area code (042-317-62100), which is one digit longer than the other landlines in this list. It is shown exactly as published; confirm before relying on it, and use the mobile numbers meanwhile.",
+    "note": "The Emergency Hotlines page now prints the first landline as 042-317-6210 (it was 042-317-62100 when checked on 2026-11-18) and adds a second landline, 042-317-7583. A person must check: both landlines against the page. No second official source was found: the Quezon Provincial Government hotlines page lists no Gumaca fire station number, and the BFP website did not open on 2026-12-30.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Landline changed on the source page from 042-317-62100 to 042-317-6210; second landline 042-317-7583 added on the source page. Both mobile numbers unchanged."
       }
     ]
   },
@@ -76,7 +92,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "verified",
     "note": null,
     "history": [
@@ -84,6 +100,11 @@
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -97,7 +118,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "verified",
     "note": null,
     "history": [
@@ -105,6 +126,11 @@
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -118,7 +144,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "verified",
     "note": "A provincial hospital, not a municipal office.",
     "history": [
@@ -126,6 +152,11 @@
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Emergency Hotlines page. The page states it is reviewed regularly but shows no date of last review."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   }
