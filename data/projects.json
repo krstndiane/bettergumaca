@@ -18,7 +18,7 @@
     "source_url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=39832&source=RBME",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "Funding year 2026. The page gives a Date of NADAI of 29 July 2026 and names no barangay, implementing office or contractor. The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
+    "note": "Funding year 2026. The page gives a Date of NADAI of 29 July 2026 and names no implementing office or contractor. The location comes from the project title; the page's Barangay(s) field reads \"N/A\". The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
     "history": [
       {
         "date": "2026-12-30",
@@ -29,6 +29,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note now says the location comes from the project title. Other facts unchanged."
       }
     ]
   },
@@ -480,7 +485,7 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223211",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "Published 3 September 2026, with a delivery period of 15 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209307, has a nearly identical title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
+    "note": "Published 3 September 2026, with a delivery period of 15 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209307, has a nearly identical title and the same barangay; check that both are the same project. Earlier notice 13209307, for what looks like the same project, lists a different source of fund: \"20%MDF\". A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
     "history": [
       {
         "date": "2026-12-30",
@@ -491,6 +496,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note now gives the source of fund shown on earlier notice 13209307. Other facts unchanged."
       }
     ]
   },
@@ -513,7 +523,7 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223163",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "Published 3 September 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209388, has the same title and barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "note": "Published 3 September 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209388, has the same title and barangay; check that both are the same project. Earlier notice 13209388, for what looks like the same project, lists a different source of fund: \"20%MDF\". A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
@@ -524,6 +534,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note now gives the source of fund shown on earlier notice 13209388. Other facts unchanged."
       }
     ]
   },
@@ -579,7 +594,7 @@
     "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204862",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "Published 21 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13092527, has a similar title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "note": "Published 21 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13092527, has a similar title and the same barangay; check that both are the same project. Earlier notice 13092527, for what looks like the same project, lists a different source of fund: \"20% BDF\". A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
     "history": [
       {
         "date": "2026-12-30",
@@ -590,6 +605,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Note now gives the source of fund shown on earlier notice 13092527. Other facts unchanged."
       }
     ]
   },
