@@ -1,10 +1,7 @@
-# Optional: builds and deploys dist/ to GitHub Pages.
-# Nothing here runs until this folder is pushed to a GitHub repository with Pages enabled
-# (Settings → Pages → Source: GitHub Actions).
+# Manual-only GitHub Pages fallback. The planned production deployment is through Vercel.
+# Diane handles deployment; do not use this as an automatic push deployment.
 name: Deploy to GitHub Pages
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
