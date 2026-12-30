@@ -85,6 +85,7 @@ function loadTricycleList() {
     for (const field of ['barangays', 'days']) {
       if (!Array.isArray(row[field]) || row[field].length === 0 || row[field].some((value) => !nonEmptyString(value))) addError(position, field, 'must be a non-empty list of strings');
     }
+    if (Array.isArray(row.days) && row.days.some((day) => !['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].includes(day))) addError(position, 'days', 'must contain only Mon, Tue, Wed, Thu, Fri, Sat or Sun');
     for (const field of ['hours_from', 'hours_to']) {
       if (!nonEmptyString(row[field]) || !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(row[field])) addError(position, field, 'must use HH:MM');
     }
@@ -99,6 +100,7 @@ function loadTricycleList() {
 }
 
 const site = read('data/site.json');
+const tricycleRemovalContact = typeof site.tricycle_removal_contact === 'string' ? site.tricycle_removal_contact.trim() : '';
 const i18n = read('src/i18n.json');
 const EN = i18n.en;
 const offices = read('data/offices.json');
@@ -110,6 +112,7 @@ const ordinances = read('data/ordinances.json');
 const officials = read('data/officials.json');
 const projects = read('data/projects.json');
 const tricycles = loadTricycleList();
+if (tricycles.length && !tricycleRemovalContact) throw new Error('tricycle_removal_contact: required when the private tricycle list has records');
 const issues = read('data/site-issues.json');
 const updates = read('data/updates.json');
 const tasks = read('data/tasks.json');
@@ -128,12 +131,12 @@ const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ''; }
 const ext = (url, label) => `<a class="ext" href="${esc(url)}" rel="noopener noreferrer">${label}</a>`;
 
 const STATUS = {
-  verified: ['Verified', 'ok', 'Copied from the cited official page on the date checked.'],
-  'needs-review': ['Needs review', 'warn', 'Something about this record looks wrong or incomplete. See the note.'],
-  outdated: ['Outdated', 'warn', 'A newer version is known to exist.'],
-  'not-found': ['Not found', 'muted', 'The source names this but no file or value was available on the date checked. It does not mean none exists.'],
+  verified: ['status_verified', 'status_verified_title', 'ok'],
+  'needs-review': ['status_needs_review', 'status_needs_review_title', 'warn'],
+  outdated: ['status_outdated', 'status_outdated_title', 'warn'],
+  'not-found': ['status_not_found', 'status_not_found_title', 'muted'],
 };
-const badge = (s) => `<span class="badge badge-${STATUS[s][1]}" title="${esc(STATUS[s][2])}">${esc(STATUS[s][0])}</span>`;
+const badge = (s) => `<span class="badge badge-${STATUS[s][2]}" ${ta(STATUS[s][1], 'title')}>${t(STATUS[s][0])}</span>`;
 const cadence = (r) => {
   const kind = r.id.split('-')[0];
   const limit = ({ hotline: site.review_cadence.hotlines, office: site.review_cadence.offices, svc: site.review_cadence.services, doc: site.review_cadence.documents, ts: site.review_cadence.transparency, official: site.review_cadence.officials, project: site.review_cadence.projects })[kind] || site.stale_after_days;
@@ -225,17 +228,17 @@ const addIdx = (title, kind, p, id, text) => index.push({ t: title, k: kind, u: 
 
 /* ---------- Home ---------- */
 const topics = [
-  ['services/', 'nav_services', services.length, 'Fees, requirements and processing times, with the office that handles each'],
-  ['offices/', 'nav_offices', offices.length, 'Heads, locations, phone numbers and emails in one list'],
-  ['officials/', 'nav_officials', officials.length, null, 'topic_officials'],
-  ['budget/', 'nav_budget', projects.length, null, 'topic_budget'],
-  ['hotlines/', 'nav_hotlines', hotlines.length, 'Disaster, police, fire, health, coast guard and hospital numbers'],
-  ['tricycles/', 'nav_tricycles', tricycles.length, null, 'topic_tricycles'],
-  ['transparency/', 'nav_transparency', transparency.length, 'What the Municipality must publish, and what is published so far'],
-  ['documents/', 'nav_documents', documents.length, "Citizen's Charters and downloadable forms"],
-  ['ordinances/', 'nav_ordinances', ordinances.length, 'Municipal ordinances filed with the UP Law Center'],
+  ['services/', 'nav_services', services.length, 'home_services_desc'],
+  ['offices/', 'nav_offices', offices.length, 'home_offices_desc'],
+  ['officials/', 'nav_officials', officials.length, 'topic_officials'],
+  ['budget/', 'nav_budget', projects.length, 'topic_budget'],
+  ['hotlines/', 'nav_hotlines', hotlines.length, 'home_hotlines_desc'],
+  ['tricycles/', 'nav_tricycles', tricycles.length, 'topic_tricycles'],
+  ['transparency/', 'nav_transparency', transparency.length, 'home_transparency_desc'],
+  ['documents/', 'nav_documents', documents.length, 'home_documents_desc'],
+  ['ordinances/', 'nav_ordinances', ordinances.length, 'home_ordinances_desc'],
 ];
-const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : k === 'nav_tricycles' ? 'tricycles_empty_title' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
+const cards = topics.map(([p, k, n, descriptionKey]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${t(descriptionKey)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : k === 'nav_tricycles' ? 'tricycles_empty_title' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee);
 layout({
   p: '', title: site.name,
@@ -251,16 +254,16 @@ layout({
 <p><a href="${href('hotlines/')}">${t('view_all')}</a></p></section>
 <section aria-labelledby="topics-h"><h2 id="topics-h">${t('topics')}</h2><ul class="cards cols">${cards}</ul></section>
 <div class="two">
-<section aria-labelledby="rec-h"><h2 id="rec-h">${t('recent')}</h2><ul class="updates">${updates.map((u) => `<li><time datetime="${u.date}">${fmtDate(u.date)}</time><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p>${ext(u.source_url, 'Source')}</li>`).join('')}</ul></section>
+<section aria-labelledby="rec-h"><h2 id="rec-h">${t('recent')}</h2><ul class="updates">${updates.map((u) => `<li><time datetime="${u.date}">${fmtDate(u.date)}</time><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p>${ext(u.source_url, t('source'))}</li>`).join('')}</ul></section>
 <section aria-labelledby="ds-h"><h2 id="ds-h">${t('data_status')}</h2><p>${t('data_status_text')}</p>
 <ul class="plain">${Object.keys(STATUS).map((s) => { const n = [...offices, ...services, ...documents, ...hotlines].filter((r) => r.status === s).length; return n ? `<li>${badge(s)} ${n}</li>` : ''; }).join('')}</ul>
-<p><strong>${feeServices.length}</strong> services have a published fee and processing time. <strong>${transparency.filter((x) => x.official_status === 'To be published').length}</strong> mandated disclosure categories are marked “To be published” by the Municipality.</p>
+<p><strong>${feeServices.length}</strong> ${t('home_fee_stat')} <strong>${transparency.filter((x) => x.official_status === 'To be published').length}</strong> ${t('home_transparency_stat_before')} “To be published” ${t('home_transparency_stat_after')}</p>
 <p><a href="${href('tasks/')}">${t('footer_tasks')}</a> · <a href="${href('known-issues/')}">${t('nav_issues')}</a> · <a href="${href('maintain/')}">${t('footer_maintain')}</a></p>
 <h3>${t('official_links')}</h3><ul class="plain">
-<li>${ext(site.official_site, 'gumaca.gov.ph (official site)')}</li>
-<li>${ext('https://gumaca.gov.ph/transparency-seal/', 'Official Transparency Seal page')}</li>
-<li>${ext('https://www.foi.gov.ph/', 'Freedom of Information (national portal)')}</li>
-<li>${ext('https://fdpp.dilg.gov.ph/', 'DILG Full Disclosure Policy Portal')}</li></ul>
+<li>${ext(site.official_site, t('home_gumaca_official'))}</li>
+<li>${ext('https://gumaca.gov.ph/transparency-seal/', t('home_transparency_official'))}</li>
+<li>${ext('https://www.foi.gov.ph/', t('home_foi'))}</li>
+<li>${ext('https://fdpp.dilg.gov.ph/', t('home_fdpp'))}</li></ul>
 </section></div>
 </div>`,
 });
@@ -271,12 +274,12 @@ layout({
     addIdx(s.name, 'Service', 'services/', s.id, `${s.name} ${s.office} ${s.kind} ${(s.requirements || []).join(' ')} ${s.summary || ''}`);
     const req = (s.requirements || []).length
       ? `<div class="req"><h4>${t('what_to_bring')}</h4><ul>${s.requirements.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></div>` : '';
-    const facts = [s.fee ? [EN.fee, s.fee] : null, s.processing_time ? [EN.processing, s.processing_time] : null, [EN.office, s.office]].filter(Boolean);
+    const facts = [s.fee ? [t('fee'), s.fee] : null, s.processing_time ? [t('processing'), s.processing_time] : null, [t('office'), s.office]].filter(Boolean);
     return `<li id="${s.id}" class="card" ${attrs(`${s.name} ${s.office} ${(s.requirements || []).join(' ')}`, { kind: s.kind, office: s.office })}>
 <h3>${esc(s.name)}</h3>
 <p class="meta">${esc(s.kind)} ${badge(s.status)}${staleFlag(s)}</p>
 ${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
-<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
 ${req}
 ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
 <p class="links">${s.url ? ext(s.url, s.kind === 'Online service' ? t('open_service') : t('open_page')) : ''}
@@ -287,8 +290,8 @@ ${provenance(s)}</li>`;
   layout({
     p: 'services/', title: 'Services',
     desc: "Municipal services in Gumaca with published fees, processing times and requirements, grouped by office, each linked to the official page or Citizen's Charter.",
-    body: `${pageHead(t('nav_services'), `Fees and processing times are copied from the office pages on the official website, which cite each office's ARTA Citizen's Charter. Where a charter has not been transcribed yet, this page says so and links to the PDF. Always confirm fees with the office before paying.`)}
-<div class="wrap" data-filter-root><h2 class="sr">Filter and list</h2>${filterBar('sv', [{ attr: 'office', label: 'Office', options: services.map((s) => s.office) }, { attr: 'kind', label: 'Type', options: services.map((s) => s.kind) }])}
+    body: `${pageHead(t('nav_services'), t('service_intro'))}
+<div class="wrap" data-filter-root><h2 class="sr">${t('filter_heading')}</h2>${filterBar('sv', [{ attr: 'office', labelKey: 'filter_office', options: services.map((s) => s.office) }, { attr: 'kind', labelKey: 'filter_type', options: services.map((s) => s.kind) }])}
 <ul class="cards" data-filter-list>${items}</ul>${noMatch}</div>`,
   });
 }
@@ -298,17 +301,17 @@ ${provenance(s)}</li>`;
   const items = offices.map((o) => {
     addIdx(o.name, 'Office', 'offices/', o.id, `${o.name} ${o.short_name} ${o.head_name || ''} ${o.category} ${o.emails.join(' ')}`);
     const rows = [
-      o.head_name ? [EN.head, `${esc(o.head_name)}${o.head_position ? ` <span class="muted">(${esc(o.head_position)})</span>` : ''}`] : null,
-      o.location ? [EN.location, esc(o.location)] : null,
-      o.office_hours ? [EN.hours, esc(o.office_hours)] : null,
-      o.phones.length ? [EN.phone, o.phones.map((n) => `<a class="call" href="${tel(n)}">${esc(n)}</a>`).join(' ')] : null,
-      o.emails.length ? [EN.email, o.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join('<br>')] : null,
-      o.staff_count ? [EN.staff, `${o.staff_count} listed on the official page`] : null,
+      o.head_name ? [t('head'), `${esc(o.head_name)}${o.head_position ? ` <span class="muted">(${esc(o.head_position)})</span>` : ''}`] : null,
+      o.location ? [t('location'), esc(o.location)] : null,
+      o.office_hours ? [t('hours'), esc(o.office_hours)] : null,
+      o.phones.length ? [t('phone'), o.phones.map((n) => `<a class="call" href="${tel(n)}">${esc(n)}</a>`).join(' ')] : null,
+      o.emails.length ? [t('email'), o.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join('<br>')] : null,
+      o.staff_count ? [t('staff'), `${o.staff_count} ${t('offices_staff_listed')}`] : null,
     ].filter(Boolean);
     return `<li id="${o.id}" class="card" ${attrs(`${o.name} ${o.short_name} ${o.head_name || ''}`, { category: o.category })}>
 <h3>${esc(o.name)} <span class="acr">${esc(o.short_name)}</span></h3>
 <p class="meta">${esc(o.category)} ${badge(o.status)}${staleFlag(o)}</p>
-<dl class="facts wide">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('')}</dl>
+<dl class="facts wide">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
 ${o.note ? `<p class="note">${esc(o.note)}</p>` : ''}
 ${o.charter_note ? `<p class="note">${esc(o.charter_note)}</p>` : ''}
 <p class="links">${ext(o.official_page, t('official_page'))}${o.charter_url ? ext(o.charter_url, t('open_charter')) : ''}</p>
@@ -317,8 +320,8 @@ ${provenance(o)}</li>`;
   layout({
     p: 'offices/', title: 'Offices and officials',
     desc: 'Directory of Gumaca municipal offices with heads, locations, office hours, phone numbers and emails, copied from the official website.',
-    body: `${pageHead(t('nav_offices'), 'Contact details are copied from each office page on the official website. The official directory page lists 12 offices; two more (General Services and Engineering) are published on the site but missing from it, and are included here.')}
-<div class="wrap" data-filter-root><h2 class="sr">Filter and list</h2>${filterBar('of', [{ attr: 'category', label: 'Category', options: offices.map((o) => o.category) }])}
+    body: `${pageHead(t('nav_offices'), t('offices_intro'))}
+<div class="wrap" data-filter-root><h2 class="sr">${t('filter_heading')}</h2>${filterBar('of', [{ attr: 'category', labelKey: 'filter_category', options: offices.map((o) => o.category) }])}
 <ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>`,
   });
 }
@@ -393,7 +396,7 @@ ${provenance(official)}</li>`;
     ].filter(([, value]) => value !== null && value !== undefined);
     const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
     const projectLink = project.url ? `<p class="links">${ext(project.url, t('budget_project_link'))}</p>` : '';
-    const checkStatus = `<span class="badge badge-${STATUS[project.status][1]}">${t(projectStatusLabels[project.status])}</span>`;
+    const checkStatus = `<span class="badge badge-${STATUS[project.status][2]}">${t(projectStatusLabels[project.status])}</span>`;
     const searchText = [project.title, project.location, project.implementing_office, project.contractor, project.contract_amount, project.published_amount_label, project.published_amount, project.fund_source, project.project_status].filter(Boolean).join(' ');
     return `<li id="${esc(project.id)}" class="card" ${attrs(searchText)}>
 <h3>${esc(project.title)}</h3><p class="meta">${t('budget_record_check_status')} ${checkStatus}${staleFlag(project)}</p>${facts}
@@ -420,14 +423,23 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
   addIdx(EN.tricycles_title, 'Page', 'tricycles/', 'tricycles-page', EN.tricycles_lead);
   const roleLabels = { driver: 'tricycles_role_driver', dispatcher: 'tricycles_role_dispatcher' };
   const contactLabels = { call: 'tricycles_contact_call', text: 'tricycles_contact_text', both: 'tricycles_contact_both' };
+  const dayLabels = { Mon: 'tricycles_day_mon', Tue: 'tricycles_day_tue', Wed: 'tricycles_day_wed', Thu: 'tricycles_day_thu', Fri: 'tricycles_day_fri', Sat: 'tricycles_day_sat', Sun: 'tricycles_day_sun' };
+  const clock = (value) => {
+    const [hour, minute] = value.split(':').map(Number);
+    const suffix = hour < 12 ? 'AM' : 'PM';
+    return `${hour % 12 || 12}:${String(minute).padStart(2, '0')} ${suffix}`;
+  };
+  const clockMinutes = (value) => Number(value.slice(0, 2)) * 60 + Number(value.slice(3));
   const items = tricycles.map((record) => {
+    const days = record.days.map((day) => t(dayLabels[day])).join(', ');
+    const nextDay = clockMinutes(record.hours_to) < clockMinutes(record.hours_from) ? ` (${t('tricycles_next_day')})` : '';
     const fields = [
       [t('tricycles_toda'), { html: esc(record.toda) }],
       [record.role === 'driver' ? t('tricycles_body_number') : null, record.role === 'driver' ? { html: esc(record.body_number) } : null],
       [t('tricycles_parking_spot'), { html: esc(record.parking_spot) }],
       [t('tricycles_barangays'), { html: esc(record.barangays.join(', ')) }],
-      [t('tricycles_days'), { html: esc(record.days.join(', ')) }],
-      [t('tricycles_hours'), { html: esc(`${record.hours_from}–${record.hours_to}`) }],
+      [t('tricycles_days'), { html: days }],
+      [t('tricycles_hours'), { html: `${esc(clock(record.hours_from))} ${t('tricycles_to')} ${esc(clock(record.hours_to))}${nextDay}` }],
       [t('tricycles_night_trips'), { html: t(record.night_trips ? 'tricycles_yes' : 'tricycles_no') }],
       [t('tricycles_contact_by'), { html: t(contactLabels[record.contact_by]) }],
     ].filter(([, value]) => value !== null && value !== undefined);
@@ -444,12 +456,16 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
   }).join('');
   const empty = `<section class="empty-state" aria-labelledby="tricycles-empty-title"><h2 id="tricycles-empty-title">${t('tricycles_empty_title')}</h2><p>${t('tricycles_empty_body')}</p></section>`;
   const list = tricycles.length ? `<div data-filter-root><h2 class="sr">${t('tricycles_list_heading')}</h2>${filterBar('tc', [{ attr: 'barangays', labelKey: 'tricycles_barangay_filter', options: tricycles.flatMap((record) => record.barangays), multiple: true }])}<ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>` : empty;
-  const removalContact = typeof site.tricycle_removal_contact === 'string' && site.tricycle_removal_contact.trim()
-    ? `<section class="callout" aria-labelledby="tricycles-removal-contact"><h2 id="tricycles-removal-contact">${t('tricycles_removal_contact_heading')}</h2><p>${esc(site.tricycle_removal_contact)}</p></section>`
+  const removalContact = tricycleRemovalContact
+    ? `<section class="callout" aria-labelledby="tricycles-removal-contact"><h2 id="tricycles-removal-contact">${t('tricycles_removal_contact_heading')}</h2><p>${esc(tricycleRemovalContact)}</p></section>`
     : '';
+  const noteItems = [t('tricycles_note_hours'), t('tricycles_note_body_number'), t('tricycles_note_no_booking')];
+  if (tricycleRemovalContact) noteItems.push(t('tricycles_note_removal'));
+  noteItems.push(t('tricycles_note_no_github'));
+  const note = `<ul class="note note-list">${noteItems.map((item) => `<li>${item}</li>`).join('')}</ul>`;
   layout({
     p: 'tricycles/', title: EN.tricycles_title, desc: EN.tricycles_lead, noindex: true, hideCorrectionLink: true,
-    body: `${pageHead(t('tricycles_title'), t('tricycles_lead'))}<div class="wrap" id="tricycles-page"><p class="note">${t('tricycles_note')}</p>${list}${removalContact}</div>`,
+    body: `${pageHead(t('tricycles_title'), t('tricycles_lead'))}<div class="wrap" id="tricycles-page">${note}${list}${removalContact}</div>`,
   });
 }
 
@@ -458,18 +474,18 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
   const items = hotlines.map((h) => {
     addIdx(h.agency, 'Hotline', 'hotlines/', h.id, `${h.agency} ${h.office} ${h.numbers.join(' ')}`);
     return `<li id="${h.id}" class="card"><h3>${esc(h.agency)}</h3><p class="muted">${esc(h.office)}</p>
-<p class="phones">${h.numbers.map((n) => `<a class="call" href="${tel(n)}"><span class="sr">${EN.call} </span>${esc(n)}</a>`).join('')}</p>
+<p class="phones">${h.numbers.map((n) => `<a class="call" href="${tel(n)}"><span class="sr">${t('call')} </span>${esc(n)}</a>`).join('')}</p>
 <p class="meta">${badge(h.status)}${staleFlag(h)}</p>${h.note ? `<p class="note">${esc(h.note)}</p>` : ''}${provenance(h)}</li>`;
   }).join('');
   layout({
     p: 'hotlines/', title: 'Emergency hotlines',
     desc: 'Emergency hotline numbers for Gumaca, Quezon: MDRRMO (KALASAG), police, fire, municipal health office, coast guard and the district hospital.',
-    body: `${pageHead(t('nav_hotlines'), `Tap a number to call. Numbers are copied from the official Emergency Hotlines page, which says it is reviewed regularly but shows no date of last review. In a life-threatening emergency you can also dial 911.`)}
-<div class="wrap"><h2 class="sr">Emergency numbers</h2><ul class="cards cols">${items}</ul>
+    body: `${pageHead(t('nav_hotlines'), t('hotline_intro'))}
+<div class="wrap"><h2 class="sr">${t('hotline_numbers_heading')}</h2><ul class="cards cols">${items}</ul>
 <section class="callout"><h2>${t('general_enquiries')}</h2>
 <p>${esc(site.official_contact.address)} · ${esc(site.official_contact.hours)}</p>
 <p><a class="call" href="${tel(site.official_contact.mobile)}">${esc(site.official_contact.mobile)}</a> <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a></p>
-<p class="small">From the official website's contact details, checked ${fmtDate(site.last_data_update)}.</p></section></div>`,
+<p class="small">${t('hotline_contact_source')} ${fmtDate(site.last_data_update)}.</p></section></div>`,
   });
 }
 
@@ -480,25 +496,25 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
   layout({
     p: 'transparency/', title: 'Transparency and public finance',
     desc: 'What the Municipality of Gumaca is required to publish under the Transparency Seal and the Full Disclosure Policy, the status of each category, and where else to look for the records.',
-    body: `${pageHead(t('nav_transparency'), 'Philippine law requires every local government to publish certain financial documents. This page shows the full list and the status the Municipality itself reports for each one.')}
+    body: `${pageHead(t('nav_transparency'), t('transparency_intro'))}
 <div class="wrap">
-<section class="callout urgent"><h2>What the Municipality reports</h2>
-<p>On ${fmtDate(site.last_data_update)}, the official Transparency Seal page listed <strong>all ${transparency.length} mandated categories</strong> as <strong>“To be published”</strong>. No budget, procurement, fund-utilisation or audit document was available from the municipal website on that date.</p>
-<p>This is the Municipality's own stated status, quoted from its page. It is not a finding of wrongdoing by this project, and it does not mean the records do not exist: they may be filed with national agencies, posted at the Municipal Hall, or available on request.</p>
-<p>${ext('https://gumaca.gov.ph/transparency-seal/', 'Official Transparency Seal page')}</p></section>
-<h2>Mandated categories</h2>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Mandated disclosure categories, scrollable table"><table><caption class="sr">Mandated disclosure categories and their status</caption>
-<thead><tr><th scope="col">Document</th><th scope="col">Frequency</th><th scope="col">Mandate</th><th scope="col">Status reported by the Municipality</th></tr></thead>
+<section class="callout urgent"><h2>${t('transparency_reports_heading')}</h2>
+<p>${t('transparency_report_prefix')} ${fmtDate(site.last_data_update)}, ${t('transparency_report_suffix')} <strong>${transparency.length}</strong> ${t('transparency_mandated_categories')} ${t('transparency_report_as')} <strong>“To be published”</strong>. ${t('transparency_report_after')}</p>
+<p>${t('transparency_context')}</p>
+<p>${ext('https://gumaca.gov.ph/transparency-seal/', t('transparency_official_link'))}</p></section>
+<h2>${t('transparency_categories')}</h2>
+<div class="table-wrap" tabindex="0" role="region" ${ta('transparency_table_label', 'aria-label')}><table><caption class="sr">${t('transparency_table_caption')}</caption>
+<thead><tr><th scope="col">${t('transparency_document')}</th><th scope="col">${t('transparency_frequency')}</th><th scope="col">${t('transparency_mandate')}</th><th scope="col">${t('transparency_status')}</th></tr></thead>
 <tbody>${rows}</tbody></table></div>
-<h2>Where else to look</h2>
+<h2>${t('transparency_where')}</h2>
 <ul class="plain">
-<li>${ext('https://fdpp.dilg.gov.ph/', 'DILG Full Disclosure Policy Portal')} — where local governments upload the Full Disclosure documents listed above. Not yet searched for Gumaca.</li>
-<li>${ext('https://www.dbm.gov.ph/index.php/about-the-transparency-seal', 'DBM Transparency Seal guidance')} — the national rule behind the first seven categories.</li>
-<li>${ext('https://www.coa.gov.ph/', 'Commission on Audit')} — annual audit reports on municipal accounts. No Gumaca report has been located yet.</li>
-<li>${ext('https://www.philgeps.gov.ph/', 'PhilGEPS')} — national procurement postings, including bid notices and awards.</li>
-<li>${ext('https://www.foi.gov.ph/', 'Eiya, the national FOI portal')} — to request records that are not published.</li>
+<li>${ext('https://fdpp.dilg.gov.ph/', t('transparency_fdpp'))}${t('transparency_fdpp_note')}</li>
+<li>${ext('https://www.dbm.gov.ph/index.php/about-the-transparency-seal', t('transparency_dbm'))}${t('transparency_dbm_note')}</li>
+<li>${ext('https://www.coa.gov.ph/', t('transparency_coa'))}${t('transparency_coa_note')}</li>
+<li>${ext('https://www.philgeps.gov.ph/', t('transparency_philgeps'))}${t('transparency_philgeps_note')}</li>
+<li>${ext('https://www.foi.gov.ph/', t('transparency_foi'))}${t('transparency_foi_note')}</li>
 </ul>
-<p class="note">Each of these is a research task, not a published result. Nothing from them is recorded on this site yet. See the <a href="${href('tasks/')}">research backlog</a>.</p>
+<p class="note">${t('transparency_research_note')} <a href="${href('tasks/')}">${t('footer_tasks')}</a>.</p>
 </div>`,
   });
 }
@@ -509,8 +525,8 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
     addIdx(d.title, 'Document', 'documents/', d.id, `${d.title} ${d.type} ${d.issuing_office} ${d.period || ''} ${d.summary || ''}`);
     return `<li id="${d.id}" class="card" ${attrs(`${d.title} ${d.type} ${d.issuing_office}`, { type: d.type, office: d.issuing_office })}>
 <h3>${esc(d.title)}</h3>
-<dl class="facts"><div><dt>Type</dt><dd>${esc(d.type)}</dd></div><div><dt>Issuing office</dt><dd>${esc(d.issuing_office)}</dd></div>
-<div><dt>Date or period</dt><dd>${d.period ? esc(d.period) : 'Not stated at source'}</dd></div><div><dt>Format</dt><dd>${d.file_type ? esc(d.file_type) : 'No file available'}</dd></div></dl>
+<dl class="facts"><div><dt>${t('documents_type')}</dt><dd>${esc(d.type)}</dd></div><div><dt>${t('documents_issuing_office')}</dt><dd>${esc(d.issuing_office)}</dd></div>
+<div><dt>${t('documents_date_period')}</dt><dd>${d.period ? esc(d.period) : t('documents_not_stated')}</dd></div><div><dt>${t('documents_format')}</dt><dd>${d.file_type ? esc(d.file_type) : t('documents_no_file')}</dd></div></dl>
 <p class="meta">${badge(d.status)}${staleFlag(d)}</p>
 ${d.summary ? `<p>${esc(d.summary)}</p>` : ''}
 ${d.note ? `<p class="note">${esc(d.note)}</p>` : ''}
@@ -521,8 +537,8 @@ ${provenance(d)}</li>`;
   layout({
     p: 'documents/', title: 'Documents and forms',
     desc: "Citizen's Charters and downloadable forms published by Gumaca municipal offices, with issuing office, period and source link.",
-    body: `${pageHead(t('nav_documents'), `These are the documents published on the official website. Budget, procurement and audit records are not among them; see the <a href="${href('transparency/')}">transparency page</a> for what is mandated and where else to look.`)}
-<div class="wrap" data-filter-root><h2 class="sr">Filter and list</h2>${filterBar('dc', [{ attr: 'type', label: 'Type', options: documents.map((d) => d.type) }, { attr: 'office', label: 'Office', options: documents.map((d) => d.issuing_office) }])}
+    body: `${pageHead(t('nav_documents'), `${t('documents_intro_before')} <a href="${href('transparency/')}">${t('nav_transparency')}</a> ${t('documents_intro_after')}`)}
+<div class="wrap" data-filter-root><h2 class="sr">${t('filter_heading')}</h2>${filterBar('dc', [{ attr: 'type', labelKey: 'filter_type', options: documents.map((d) => d.type) }, { attr: 'office', labelKey: 'filter_office', options: documents.map((d) => d.issuing_office) }])}
 <ul class="cards" data-filter-list>${items}</ul>${noMatch}</div>`,
   });
 }
@@ -534,9 +550,9 @@ ${provenance(d)}</li>`;
     addIdx(o.number, isResolution ? EN.issuance_resolution : EN.issuance_ordinance, 'ordinances/', o.id, `${o.number} ${o.title}`);
     return `<li id="${o.id}" class="card" ${attrs(`${o.number} ${o.title}`)}>
 <h3>${esc(o.number)}</h3><p>${esc(o.title)}</p>
-<dl class="facts"><div><dt>Date issued</dt><dd>${o.issued ? fmtDate(o.issued) : 'Not shown on the record'}</dd></div>
-<div><dt>Date filed</dt><dd>${o.filed ? fmtDate(o.filed) : 'Not shown on the record'}</dd></div>
-<div><dt>Registration</dt><dd>${esc(o.registration)}</dd></div></dl>
+<dl class="facts"><div><dt>${t('ordinances_date_issued')}</dt><dd>${o.issued ? fmtDate(o.issued) : t('ordinances_not_shown')}</dd></div>
+<div><dt>${t('ordinances_date_filed')}</dt><dd>${o.filed ? fmtDate(o.filed) : t('ordinances_not_shown')}</dd></div>
+<div><dt>${t('ordinances_registration')}</dt><dd>${esc(o.registration)}</dd></div></dl>
 <p class="meta">${t(isResolution ? 'issuance_resolution' : 'issuance_ordinance')} ${badge(o.status)}</p>
 <p class="note">${esc(o.note)}</p>
 <p class="links">${ext(o.url, t('open_record'))}</p>${provenance(o)}</li>`;
@@ -545,13 +561,13 @@ ${provenance(d)}</li>`;
   layout({
     p: 'ordinances/', title: 'Municipal ordinances',
     desc: 'Gumaca municipal ordinances recorded from the National Administrative Register at the UP Law Center, with exact titles, dates and links.',
-    body: `${pageHead(t('nav_ordinances'), 'The Municipality does not publish its ordinances on its website. Local ordinances are filed with the Office of the National Administrative Register at the UP Law Center, and that is where these come from.')}
+    body: `${pageHead(t('nav_ordinances'), t('ordinances_intro'))}
 <div class="wrap">
 <section class="callout"><h2>${t('ordinances_register_heading')}</h2>
 <p>${t('ordinances_register_total')} <time datetime="${registerChecked}">${fmtDate(registerChecked)}</time>. ${t('ordinances_page_shows')} <strong>${ordinances.length}</strong> ${t('records')}. ${t('ordinances_titles_exact')} ${t('ordinances_held_review')}</p>
 <p>${ext('https://naro.law.upd.edu.ph/search?q=Gumaca', t('ordinances_search_register'))} · <a href="${href('tasks/')}">${t('ordinances_backlog_link')}</a></p></section>
 <ul class="cards" data-filter-list>${items}</ul>
-<p class="note">Ordinance numbers can repeat or be reused in source records. Where the register shows something inconsistent, check the official copy before relying on it.</p>
+<p class="note">${t('ordinances_caution')}</p>
 </div>`,
   });
 }
@@ -561,11 +577,11 @@ layout({
   p: 'known-issues/', title: 'Known issues on the official website',
   desc: 'Broken links, missing pages and gaps found on gumaca.gov.ph, recorded so residents can work around them and so the Municipality can fix them.',
   noindex: false,
-  body: `${pageHead('Known issues on the official website', 'Recorded so residents can work around them, and so the findings are useful to the Municipality. These are observations about the website on the date checked, nothing more.')}
+  body: `${pageHead(t('issues_title'), t('issues_intro'))}
 <div class="wrap"><ol class="tasks">${issues.map((i) => `<li id="${i.id}"><strong>${esc(i.title)}</strong>
-<p>${esc(i.what)}</p><p class="small"><strong>Why it matters:</strong> ${esc(i.why)}</p>
-<p class="small"><strong>Where:</strong> ${ext(i.where, esc(hostOf(i.where) + new URL(i.where).pathname))} · checked ${fmtDate(i.retrieved)}</p></li>`).join('')}</ol>
-<p class="note">If you maintain the official site and any of these is wrong or already fixed, please say so and it will be corrected here. See <a href="${href('maintain/#corrections')}">how to report a correction</a>.</p></div>`,
+<p>${esc(i.what)}</p><p class="small"><strong>${t('issues_why')}</strong> ${esc(i.why)}</p>
+<p class="small"><strong>${t('issues_where')}</strong> ${ext(i.where, esc(hostOf(i.where) + new URL(i.where).pathname))} · ${t('issues_checked')} ${fmtDate(i.retrieved)}</p></li>`).join('')}</ol>
+<p class="note">${t('issues_note')} <a href="${href('maintain/#corrections')}">${t('footer_report')}</a>.</p></div>`,
 });
 
 /* ---------- Search ---------- */
@@ -583,36 +599,31 @@ layout({
 layout({
   p: 'about/', title: 'About',
   desc: 'What Better Gumaca is, what it is not, how its information is sourced and verified, and how it relates to the official municipal website and the BetterLGU community.',
-  body: `${pageHead('About Better Gumaca')}<div class="wrap prose">
-<h2>What this is</h2>
-<p>Better Gumaca is a community-maintained guide to public information about the Municipality of Gumaca, Quezon. It collects what the Municipality already publishes — services and their fees, offices and their contact details, emergency numbers, documents — puts it in one searchable place, and shows where public facts came from and when someone last checked them. The tricycle directory is the exception: drivers and TODA dispatchers appear only with signed consent, and each entry shows when it was last confirmed.</p>
-<h2>What this is not</h2>
+  body: `${pageHead(t('nav_about'))}<div class="wrap prose">
+<h2>${t('about_what')}</h2><p>${t('about_intro')}</p>
+<h2>${t('about_is_not')}</h2>
 <ul>
-<li>It is <strong>not</strong> the official website of the Municipality of Gumaca and is not endorsed by it. The official site is ${ext(site.official_site, 'gumaca.gov.ph')}, and it is the authority on everything here.</li>
-<li>It does not provide any government service. Every service listed here is delivered by a municipal office, and this site only describes it and links to the official page.</li>
-<li>It does not use the Municipality's seal, logo or visual identity.</li>
-<li>It is a municipal project. Provincial matters belong to the ${ext('https://quezon.gov.ph/', 'Provincial Government of Quezon')} and national matters to national agencies.</li>
+<li>${t('about_not_official_before')} ${ext(site.official_site, t('home_gumaca_official'))}${t('about_not_official_after')}</li>
+<li>${t('about_no_services')}</li>
+<li>${t('about_no_seal')}</li>
+<li>${t('about_province_before')} ${ext('https://quezon.gov.ph/', t('about_quezon_government'))}${t('about_province_after')}</li>
 </ul>
-<h2>How information is handled</h2>
+<h2>${t('about_handled')}</h2>
 <ul>
-<li>Primary sources first: the official municipal website, then national government sources such as DILG, DBM, COA, PhilGEPS and the UP Law Center.</li>
-<li>Office contact details are published only when the office publishes them as a public channel. Tricycle drivers and TODA dispatchers are the exception: they are listed only with signed consent, and their details live in a separate private file.</li>
-<li>Records copied from published sources carry a source link, issuing organisation, check date, status and editorial trail. Tricycle contacts instead show that the driver or dispatcher signed consent and when the details were last confirmed.</li>
-<li>Nothing is invented. Where a source gives no date, no fee or no file, the record says so.</li>
-<li>“Not found” is kept separate from “does not exist”.</li>
-<li>Where sources disagree or something looks wrong, the record is marked <em>Needs review</em> and the problem is described rather than quietly resolved.</li>
-<li>Facts copied from published sources are checked before they are described as verified. Tricycle contacts are published only with signed consent and a displayed last-confirmed date. Charter PDFs that have not been read are linked, not summarised.</li>
+<li>${t('about_primary_sources')}</li><li>${t('about_office_contact')}</li>
+<li>${t('about_record_sources')}</li><li>${t('about_nothing_invented')}</li>
+<li>${t('about_not_found')}</li><li>${t('about_needs_review')}</li><li>${t('about_verified')}</li>
 </ul>
-<h2>Why it exists</h2>
-<p>The official website publishes a good deal, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, or which office to call, has to open several pages to find out. This site puts those facts in one searchable list, records the <a href="${href('known-issues/')}">broken paths</a> found along the way, and shows plainly what has not been published yet.</p>
-<h2>Relation to BetterGov.ph</h2>
-<p>This follows the ${ext('https://lgu.bettergov.ph/', 'BetterLGU')} model of independent, community-run local portals. On ${fmtDate(site.last_data_update)} the directory had no Gumaca entry. Other Quezon entries were Infanta and Pagbilao (Active) and Atimonan, Lucena City and Lopez (Work in Progress). Those are separate projects by other maintainers.</p>
-<h2>Languages</h2>
-<p>The interface switches between English and Filipino. Record data stays in the language of the source. The Filipino text still needs review by Filipino speakers.</p>
-<h2>Privacy</h2>
-<p>The site does not ask visitors to submit personal information. Tricycle driver and TODA dispatcher contact details are published only with signed consent and are supplied from a separate private file at build time; that file is never stored in this repository. People listed may ask to have their details corrected or removed at any time through the private contact shown on the tricycles page when it is set. Do not send removal requests to public GitHub issues. ${t('no_tracking')}</p>
-<h2>Corrections</h2>
-<p>See <a href="${href('maintain/#corrections')}">how to report a correction</a>. For a problem with the official information itself, contact the office concerned, or the Municipality at <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a>.</p>
+<h2>${t('about_why')}</h2>
+<p>${t('about_why_text_before')} <a href="${href('known-issues/')}">${t('nav_issues')}</a> ${t('about_why_text_after')}</p>
+<h2>${t('about_relation')}</h2>
+<p>${t('about_relation_before')} ${ext('https://lgu.bettergov.ph/', 'BetterLGU')} ${t('about_relation_after')} ${fmtDate(site.last_data_update)} ${t('about_relation_middle')}</p>
+<h2>${t('about_languages')}</h2><p>${t('about_languages_text')}</p>
+<h2>${t('about_privacy')}</h2>
+<p>${t('about_privacy_text')} ${t('no_tracking')}</p>
+${tricycleRemovalContact ? `<p>${t('tricycles_removal_sentence')}</p>` : ''}<p>${t('tricycles_note_no_github')}</p>
+<h2>${t('about_corrections')}</h2>
+<p>${t('about_corrections_before')} <a href="${href('maintain/#corrections')}">${t('footer_report')}</a>. ${t('about_corrections_middle')} <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a>.</p>
 </div>`,
 });
 
@@ -620,32 +631,26 @@ layout({
 layout({
   p: 'maintain/', title: 'Maintaining this site',
   desc: 'How volunteers verify, update, cite and retire records on Better Gumaca, the review cadence for each content area, and how to report a correction.',
-  body: `${pageHead('Help maintain Better Gumaca', 'The rule is simple: copy what a primary source says, cite it, and record when you checked.')}<div class="wrap prose">
-<h2 id="verify">Verifying a record</h2>
-<ol><li>Open the source page itself — not a news article, a social post or a copied directory.</li>
-<li>Check the record against it word for word: spelling, numbers, fees, dates.</li>
-<li>Open the link. Note if it fails, needs a login or lands somewhere unexpected.</li>
-<li>Set <code>retrieved</code> to today and add a line to <code>history</code>.</li></ol>
-<h2 id="status">Status values</h2>
-<ul>${Object.entries(STATUS).map(([k, v]) => `<li><strong>${v[0]}</strong> (<code>${k}</code>): ${esc(v[2])}</li>`).join('')}</ul>
-<h2 id="cadence">Review cadence</h2>
-<p>Different facts go stale at different speeds. A record past its interval shows a “Due for recheck” badge, and <code>npm run validate</code> warns about it.</p>
-<ul class="plain">${Object.entries(site.review_cadence).map(([k, v]) => `<li><strong>${esc(k)}</strong>: every ${v} days</li>`).join('')}</ul>
-<p>Officeholders and active advisories change fastest; charters and documents change slowly.</p>
-<h2 id="update">Updating a record</h2>
-<ol><li>Edit the matching file in <code>data/</code>.</li>
-<li>Change the value, set <code>retrieved</code>, and append to <code>history</code>: <code>{ "date": "YYYY-MM-DD", "by": "your-handle", "change": "what changed and why" }</code>.</li>
-<li>Run <code>npm run build</code>, which validates first.</li>
-<li>Open a pull request naming the source URL.</li></ol>
-<h2 id="retire">Retiring a record</h2>
-<p>When something no longer exists, do not delete it silently. Set the status to <code>outdated</code>, explain in <code>note</code>, and keep the history. Remove a record only when it was wrong to begin with, and say so in the pull request.</p>
-<h2 id="charters">Transcribing a Citizen's Charter</h2>
-<p>This is the most valuable work available. For each service in the PDF, record the name, fee, processing time, requirements and office, with the PDF as <code>source_url</code> and the page number in <code>note</code>. Copy the fee exactly, including “Free” or “None”. If a charter lists a fee range, record the range, not a midpoint. Never estimate a processing time.</p>
-<h2 id="privacy">What not to publish</h2>
-<p>Publish office contact details only when the office itself publishes them as a public channel. The sole exception is contact details for tricycle drivers and TODA dispatchers who signed a consent form; keep that list in a separate private file, never in this repository. Do not publish home addresses, licence numbers, photos or other personal information about residents, and do not copy entire documents when a link will do. Corrections or removals from the tricycle list must use its private contact, not the public GitHub issue tracker.</p>
-<h2 id="corrections">Reporting a correction</h2>
-<p>${site.repo_url ? `${ext(`${site.repo_url.replace(/\/+$/, '')}/issues/new`, t('correction_issue_link'))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
-<h2>Open work</h2><p>See the <a href="${href('tasks/')}">research backlog</a> and the <a href="${href('known-issues/')}">known issues</a>.</p>
+  body: `${pageHead(t('maintain_heading'), t('maintain_intro'))}<div class="wrap prose">
+<h2 id="verify">${t('maintain_verify')}</h2>
+<ol><li>${t('maintain_verify_1')}</li><li>${t('maintain_verify_2')}</li><li>${t('maintain_verify_3')}</li>
+<li>${t('maintain_verify_4')}</li></ol>
+<h2 id="status">${t('maintain_status')}</h2>
+<ul>${Object.entries(STATUS).map(([k, v]) => `<li><strong>${t(v[0])}</strong> (<code>${k}</code>): ${t(v[1])}</li>`).join('')}</ul>
+<h2 id="cadence">${t('maintain_cadence')}</h2>
+<p>${t('maintain_cadence_intro')}</p>
+<ul class="plain">${Object.entries(site.review_cadence).map(([k, v]) => `<li><strong>${t(`cadence_${k}`)}</strong>: ${v} ${t('days')}</li>`).join('')}</ul>
+<p>${t('maintain_cadence_note')}</p>
+<h2 id="update">${t('maintain_update')}</h2>
+<ol><li>${t('maintain_update_1')}</li>
+<li>${t('maintain_update_2')} <code>{ "date": "YYYY-MM-DD", "by": "your-handle", "change": "what changed and why" }</code>.</li>
+<li>${t('maintain_update_3')}</li><li>${t('maintain_update_4')}</li></ol>
+<h2 id="retire">${t('maintain_retire')}</h2><p>${t('maintain_retire_text')}</p>
+<h2 id="charters">${t('maintain_charter')}</h2><p>${t('maintain_charter_text')}</p>
+<h2 id="privacy">${t('maintain_privacy')}</h2><p>${t('maintain_privacy_text')}</p>${tricycleRemovalContact ? `<p>${t('maintain_tricycle_removal')}</p>` : ''}
+<h2 id="corrections">${t('maintain_corrections')}</h2>
+<p>${site.repo_url ? `${ext(`${site.repo_url.replace(/\/+$/, '')}/issues/new`, t('correction_issue_link'))}.` : t('maintain_no_repo')} ${t('maintain_corrections_after')}</p>
+<h2>${t('maintain_open_work')}</h2><p>${t('maintain_open_work_before')} <a href="${href('tasks/')}">${t('footer_tasks')}</a> ${t('maintain_open_work_middle')} <a href="${href('known-issues/')}">${t('nav_issues')}</a>.</p>
 </div>`,
 });
 
@@ -653,15 +658,15 @@ layout({
 layout({
   p: 'tasks/', title: 'Research backlog',
   desc: 'Prioritised list of information Better Gumaca still needs, where to look for it, and how much work each item is.',
-  body: `${pageHead('Research backlog', 'What is missing, where to look and roughly how much work it is. “Not yet searched” means exactly that.')}
+  body: `${pageHead(t('tasks_title'), t('tasks_intro'))}
 <div class="wrap"><ol class="tasks">${tasks.map((k) => `<li><span class="badge ${k.priority === 'P1' ? 'badge-warn' : 'badge-ok'}">${k.priority}</span> <strong>${esc(k.title)}</strong>
-<p>${esc(k.why)}</p><p class="small"><strong>Where to look:</strong> ${esc(k.where)}</p><p class="small"><strong>Effort:</strong> ${esc(k.effort)}</p></li>`).join('')}</ol></div>`,
+<p>${esc(k.why)}</p><p class="small"><strong>${t('tasks_where')}</strong> ${esc(k.where)}</p><p class="small"><strong>${t('tasks_effort')}</strong> ${esc(k.effort)}</p></li>`).join('')}</ol></div>`,
 });
 
 /* ---------- 404 ---------- */
 layout({
   p: '404.html', title: 'Page not found', desc: 'Page not found.', noindex: true,
-  body: `${pageHead('Page not found', 'That page does not exist here.')}<div class="wrap"><p><a href="${href('')}">Go to the home page</a>, or use the menu above.</p></div>`,
+  body: `${pageHead(t('not_found_title'), t('not_found_lead'))}<div class="wrap"><p><a href="${href('')}">${t('not_found_home')}</a>${t('not_found_or')}</p></div>`,
 });
 
 /* ---------- write ---------- */
