@@ -11,15 +11,15 @@ Kept by the Lead. Last updated 2026-12-30.
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
 | D1 | Data | Merged | 8 hotlines, 17 offices. The 2 new hotlines and 3 new offices still need a Checker |
 | D2 | Data | Part merged, part blocked | 17 new services. MCRO (20) and RHU (25) wait for the charter PDFs. Follow-up edits need a Checker |
-| D5 | Data | Merged, not checked | 118 of 122. Add the two cockpit franchises (3394, 3622). Checker was stopped before reporting |
+| D5 | Data | Being checked | 118 of 122. The two cockpit franchises (3394, 3622) are being added on `data-notes-fixes` |
 | O3 | Diane | Waiting | O2 |
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
-| S4 | Site | Stopped | Budget page half-written, not in this repository |
-| D3 | Data | Merged, notes to fix | The Castillo note wrongly says the source page prints only "Member". Reword both seat notes neutrally |
-| D4 | Data | Stopped | Nothing saved |
-| D2b | Data | Stopped | Engineering Office charter, nothing saved. Planning and human resources charters also open |
+| S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
+| D3 | Data | Notes being fixed | On `data-notes-fixes` |
+| D4 | Data | Ready, queued | Next when a session is free |
+| D2b | Data | Assigned | Engineering Office charter, on `data-d2b-engineering`. Planning and human resources charters also open |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | Stopped | See D1, D2, D3 and D5 |
+| C1 | Checker | D5 running | Still to check: 2 new hotlines, 3 new offices, D2 follow-up edits, and everything in progress |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
