@@ -290,20 +290,21 @@ ${provenance(official)}</li>`;
     addIdx(project.title, 'Project', 'budget/', project.id, `${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`);
     const dateValue = (value) => value ? { html: `<time datetime="${esc(value)}">${fmtDate(value)}</time>` } : null;
     const fields = [
-      [EN.budget_record_id, project.id],
-      [EN.budget_location, project.location],
-      [EN.budget_implementing_office, project.implementing_office],
-      [EN.budget_contractor, project.contractor],
-      [EN.budget_contract_amount, project.contract_amount],
-      [EN.budget_fund_source, project.fund_source],
-      [EN.budget_start_date, dateValue(project.start_date)],
-      [EN.budget_target_completion, dateValue(project.target_completion)],
-      [EN.budget_project_status, project.project_status],
+      [t('budget_location'), project.location],
+      [t('budget_implementing_office'), project.implementing_office],
+      [t('budget_contractor'), project.contractor],
+      [t('budget_contract_amount'), project.contract_amount],
+      [project.published_amount_label ? esc(project.published_amount_label) : null, project.published_amount],
+      [t('budget_fund_source'), project.fund_source],
+      [t('budget_start_date'), dateValue(project.start_date)],
+      [t('budget_target_completion'), dateValue(project.target_completion)],
+      [t('budget_project_status'), project.project_status],
     ].filter(([, value]) => value !== null && value !== undefined);
-    const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
+    const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
     const projectLink = project.url ? `<p class="links">${ext(project.url, t('budget_project_link'))}</p>` : '';
     const checkStatus = `<span class="badge badge-${STATUS[project.status][1]}">${t(projectStatusLabels[project.status])}</span>`;
-    return `<li id="${esc(project.id)}" class="card" ${attrs(`${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`)}>
+    const searchText = [project.title, project.location, project.implementing_office, project.contractor, project.contract_amount, project.published_amount_label, project.published_amount, project.fund_source, project.project_status].filter(Boolean).join(' ');
+    return `<li id="${esc(project.id)}" class="card" ${attrs(searchText)}>
 <h3>${esc(project.title)}</h3><p class="meta">${t('budget_record_check_status')} ${checkStatus}${staleFlag(project)}</p>${facts}
 ${project.note ? `<p class="note">${esc(project.note)}</p>` : ''}${projectLink}
 <p class="small">${t('source')}: ${esc(project.source_org)} — ${ext(project.source_url, esc(project.source_label))} · ${t('last_checked')}: <time datetime="${esc(project.retrieved)}">${fmtDate(project.retrieved)}</time></p>
@@ -315,10 +316,11 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
 <p><a href="${href('transparency/')}">${t('budget_transparency_link')}</a> · ${ext(budgetCategories[0]?.source_url || 'https://gumaca.gov.ph/transparency-seal/', t('budget_transparency_source_link'))}</p></section>`;
   const portal = `<section class="callout" aria-labelledby="budget-portal-title"><h2 id="budget-portal-title">${t('budget_portal_heading')}</h2>
 <p>${t('budget_portal_plan')}</p><p>${t('budget_portal_note')}</p></section>`;
+  const list = projects.length ? `<div data-filter-root><h2 class="sr">${t('budget_filter_heading')}</h2>${filterBar('budget')}<ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>` : empty;
   layout({
     p: 'budget/', title: EN.budget_title,
     desc: EN.budget_lead,
-    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${projects.length ? `<ul class="cards cols">${items}</ul>` : empty}${portal}</div>`,
+    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page"><p class="note">${t('budget_amount_note')}</p>${list}${portal}</div>`,
   });
 }
 
