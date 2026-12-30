@@ -6,6 +6,12 @@
     "source_url": "https://gumaca.gov.ph/transparency-seal/"
   },
   {
+    "date": "2026-12-30",
+    "title": "Gumaca submitted to the BetterLGU directory",
+    "text": "A pull request asks the directory to list Gumaca, Quezon as Work in Progress, with a link to this project's public code. On 2026-12-30 it was open and waiting for review.",
+    "source_url": "https://github.com/jmacj/better-lgu-directory/pull/621"
+  },
+  {
     "date": "2026-11-18",
     "title": "First source check of the official municipal website",
     "text": "Fourteen offices, six emergency hotlines, the online services, the published Citizen's Charter PDFs and the 20 mandated transparency categories were recorded from gumaca.gov.ph.",
@@ -16,11 +22,5 @@
     "title": "All 20 disclosure categories were marked \"To be published\" on 2026-11-18",
     "text": "On 2026-11-18, the official Transparency Seal page listed every mandated category as \"To be published\". This has since changed: see the 2026-12-30 update.",
     "source_url": "https://gumaca.gov.ph/transparency-seal/"
-  },
-  {
-    "date": "2026-11-18",
-    "title": "Directory check: Gumaca is not listed",
-    "text": "The BetterLGU directory showed no Gumaca entry. Other Quezon entries are Infanta and Pagbilao (Active) and Atimonan, Lucena City and Lopez (Work in Progress). The directory page was truncated when read, so recheck before registering.",
-    "source_url": "https://lgu.bettergov.ph/"
   }
 ]
