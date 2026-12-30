@@ -88,7 +88,15 @@ for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency',
       if (!r.number || !r.title) err(`${where}: number and title are required`);
       if (/^(an ordinance )?(providing|establishing|requiring)\b.{0,25}$/i.test(r.title)) warn(`${where}: title looks truncated`);
     }
-    if (f === 'transparency' && !r.official_status) err(`${where}: official_status is required`);
+    if (f === 'transparency') {
+      if (!r.official_status) err(`${where}: official_status is required`);
+      if (r.links != null && !Array.isArray(r.links)) err(`${where}: links must be an array`);
+      else (r.links || []).forEach((link, i) => {
+        if (typeof link?.label !== 'string' || !link.label.trim() || !validHttpUrl(link.url)) {
+          err(`${where}: links[${i}] needs a label and an HTTP(S) URL`);
+        }
+      });
+    }
     if (f === 'officials' || f === 'projects') {
       const fields = f === 'officials'
         ? ['id', 'name', 'position', 'body', 'term_start', 'term_end', 'office_id', 'source_org', 'source_label', 'source_url', 'retrieved', 'status', 'note', 'history']
