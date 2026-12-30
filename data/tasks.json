@@ -1,37 +1,37 @@
 [
   {
     "priority": "P1",
-    "title": "Transcribe the five published Citizen's Charter PDFs into structured services",
-    "why": "This is the single most useful thing for residents: requirements, fees and processing times per service, searchable across offices. Only 6 of roughly 50 services are listed individually so far.",
-    "where": "The MCRO, RHU, OMA, MSWDO and MBO Charter PDFs linked on this site.",
-    "effort": "High: one office at a time, about an hour each"
+    "title": "Get working copies of five Citizen's Charter PDFs",
+    "why": "On 2026-12-30 the five PDFs returned \"page not found\" (404), though the office pages still link to them. This site has 53 service entries, but the Civil Registrar and Rural Health Unit services are not listed one by one yet.",
+    "where": "Open the MCRO, RHU, OMA, MSWDO and MBO charter links again, or ask those offices for copies. Then add the missing services, starting with MCRO and RHU.",
+    "effort": "Low to get the copies; high to add the services"
   },
   {
     "priority": "P1",
-    "title": "Test every link and charter PDF",
-    "why": "Links were copied from the official pages but could not be opened from the build environment, so none has been confirmed to work.",
-    "where": "Run npm run check-links on a machine with internet access, then record the results.",
-    "effort": "Low"
+    "title": "Check 83 official website links by hand",
+    "why": "A link check on 2026-12-30 opened 121 of 204 links. The other 83 are on gumaca.gov.ph, which refused the automated requests, so that check could not tell whether they work.",
+    "where": "Run npm run check-links for the list, open each gumaca.gov.ph link in a browser, then record the results.",
+    "effort": "Medium: simple but repetitive"
   },
   {
     "priority": "P1",
     "title": "Find the disclosure records still marked \"To be published\"",
     "why": "Checked on 2026-12-30: the municipal site now links the 2026 budget and several other files. Ten categories are still marked \"To be published\", including the procurement plan, bid results, and the statements of cash flow, debt service, and receipts and expenditures. They may be on national portals.",
-    "where": "DILG Full Disclosure Policy Portal (fdpp.dilg.gov.ph), PhilGEPS for procurement, DBM local budget data.",
+    "where": "DILG Full Disclosure Policy Portal (fdpp.dilg.gov.ph), which did not open on 2026-12-30; PhilGEPS for procurement, searched only in part so far; DBM local budget data.",
     "effort": "Medium: needs searching each portal for Gumaca"
   },
   {
     "priority": "P1",
-    "title": "Complete the Sangguniang Bayan roster",
-    "why": "Six members were captured but the list was cut off, so no roster is published here.",
-    "where": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "title": "Confirm the current holders of two Sangguniang Bayan seats",
+    "why": "The Officials page lists 12 officials from the official website. Two of the seats may have changed after the barangay and Sangguniang Kabataan elections scheduled for November 2026.",
+    "where": "Ask the Sangguniang Bayan office, or check https://gumaca.gov.ph/sangguniang-bayan-gumaca/ for an update.",
     "effort": "Low"
   },
   {
     "priority": "P2",
     "title": "Compare the audit reports with COA's own copies",
     "why": "Checked on 2026-12-30: the municipal site now links the COA audit reports for 2023, 2024 and 2025. We have not compared them with copies on COA's website, or looked there for earlier years.",
-    "where": "coa.gov.ph, local government sector reports, by year.",
+    "where": "coa.gov.ph, local government sector reports, by year. The site did not open on 2026-12-30, so try again.",
     "effort": "Medium"
   },
   {
@@ -44,22 +44,22 @@
   {
     "priority": "P2",
     "title": "Confirm the BFP landline",
-    "why": "The published number has one digit more than the other landlines.",
-    "where": "https://gumaca.gov.ph/emergency-hotlines/",
-    "effort": "Low: one phone call"
+    "why": "The official page now shows 042-317-6210. It showed one more digit on 2026-11-18. Someone still needs to confirm that the number is in use.",
+    "where": "Ask the fire station in person or ask the MDRRMO office. Do not test-call an emergency line. Published at https://gumaca.gov.ph/emergency-hotlines/",
+    "effort": "Low: one question"
   },
   {
     "priority": "P2",
-    "title": "Check whether the four-day work week changed office hours",
-    "why": "A March 2026 news report said the Mayor issued Executive Order No. WDL08-03-2026 for a four-day work week, while office pages still show Monday to Friday. News is not a primary source and the order's current status is unknown.",
-    "where": "Ask the Municipal Hall or find the executive order itself. Do not publish the change until a primary source confirms it.",
+    "title": "Ask the municipality about current office hours",
+    "why": "Is the Municipal Hall on a four-day work week, or are the Monday to Friday hours on the office pages still current? We have no official source that answers this.",
+    "where": "Ask the Municipal Hall. Keep the published hours unless an official source confirms a change.",
     "effort": "Low"
   },
   {
     "priority": "P2",
-    "title": "Add the barangay list",
-    "why": "Residents navigate by barangay. Nothing is published here because the barangay list was not read from a primary source.",
-    "where": "The official Town Profile page, and PSA or PSGC records for the authoritative list.",
+    "title": "Add barangay officials, hall contacts and evacuation centers",
+    "why": "All 59 barangays now have a page, but these details are still missing.",
+    "where": "Ask the Municipal Hall or each barangay hall for an official list. Use official work contacts only.",
     "effort": "Medium"
   },
   {
@@ -81,13 +81,6 @@
     "title": "Report two old page addresses to the Public Information Office",
     "why": "Checked on 2026-12-30: the sitemap links now work, but two old addresses do not lead to the right page. gumaca.gov.ph/town-profile-2/ shows \"Page not found\", and gumaca.gov.ph/transparency/ opens a flag-raising news post. Residents with old links or bookmarks still land there.",
     "where": "Known issues page; contact via helpdesk@gumaca.gov.ph once you decide to get in touch.",
-    "effort": "Low"
-  },
-  {
-    "priority": "P3",
-    "title": "Decide the corrections channel",
-    "why": "The corrections page cannot link to an issue tracker until the repository is published.",
-    "where": "data/site.json repo_url",
     "effort": "Low"
   }
 ]
