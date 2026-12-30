@@ -1472,5 +1472,353 @@
         "change": "Note now starts with the classification and who may avail, as the charter prints them."
       }
     ]
+  },
+  {
+    "id": "svc-mpdc-subdivision-preliminary",
+    "name": "Issuance Of Preliminary Approval For Locational Clearance Subdivision (Under P.D. 957 and BP 220)",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "For Optional Application for Preliminary Subdivision Development Plan: At least 2 sets of Site Development Plan (Schematic Plan) at a scale ranging from 1:200 to 1:2,000 showing the proposed layout of streets, lots, parks and playgrounds and other features in relation to existing conditions in the area prepared, signed and sealed by any licensed and registered architect, environmental planner, civil engineer, or geodetic engineer. (Amended per Board Res. No. 794, Series of 2006) (Environmental Planner/Civil Engineer / Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Vicinity map indicating the adjoining land uses, access, as well as existing facilities and utilities at least within 500 meters from the property boundaries of the project, drawn to any convenient scale. (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (1) Boundary Lines: bearings, distances tie point or reference point, geographic coordinates of the tie point or Bureau of Lands Locational Monument (BLLM); (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (2) Streets, easements, width and elevation of road right-of-way within the project and adjacent subdivisions/areas; (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (3) Utilities within and adjacent to the proposed subdivision project; location, sizes and invert elevations of sanitary and storm or combined sewers; location of gas lines, fire hydrants, electric and telephone poles and street lights, if any. If water mains and sewers are not within or adjacent to the subdivision, indicate the direction and distance to and size of nearest one, showing invert elevations of sewers, if applicable. (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (4) Ground elevation of the subdivision: for ground that slopes less than 2%, indicate spot elevations at all breaks in grade, along all drainage channels and at selected points not more than 25 meters apart in all directions: for ground that slopes more than 2%, either indicate contours with an interval of not more than 0.5 meter if necessary due to irregular land or need for more detailed preparation of plans and construction drawings. (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (5) Water courses, marshes, rock and wooded areas, presence of preservable trees in caliper diameter of 200 millimeters, houses, barns, shacks, and other significant features. (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Topographic Plan to include the following: (6) Proposed public improvements: highways or other major improvements planned by public authorities for future construction within/adjacent to the subdivision. (Geodetic Engineer)",
+      "For Optional Application for Preliminary Subdivision Development Plan: One (1) set of the following documents duly signed and sealed by a licensed geodetic engineer: Survey Plan of the lot(s) as described in TCT(s).",
+      "For Optional Application for Preliminary Subdivision Development Plan: At least 2 copies of Certified True Copy of Title(s) and Current Tax Receipt (Municipal Assesor/Registry of Deeds/LRA)",
+      "For Optional Application for Preliminary Subdivision Development Plan: Right to use or deed of sale of right-of-way for access road and other utilities when applicable, subject to just compensation for private land. (Owner of the Land)",
+      "For Optional Application for Preliminary Subdivision Development Plan: Zoning Certification (MPDC)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 1, PDF pages 1-5. No single fee: the fee schedule, with rates under P.D. 957 and B.P. 220, is on PDF page 4. The charter gives a time for most steps but no total, so no processing time is shown; the longest step is \"15 days\" to evaluate the plans (page 3). The office page lists services by title only, with no fees, times or requirements; its closest title is \"Issuance of Preliminary and Final Approval for Development Permit on Residential Subdivision\", while the charter covers preliminary approval only. To check: how to get final approval, the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-memorial-parks-preliminary",
+    "name": "Issuance Of Preliminary Approval For Locational Clearance For Memorial Parks /Cemeteries /Columbarium",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Site development plan/scheme (Architect/Civil Engineer)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Vicinity map/location map (Geodetic Engineer)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Topographic plan (Architect/Civil Engineer)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Zoning certification issued by the Municipality concerned (MPDC)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Certified true copy (CTC) of Environmental Compliance Certificate (ECC) or Certificate of Non-coverage (CNC) (DENR-EMB)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Zoning certification issued by the HLRUB Regional Officer be submitted indicating that the project site is within the area zoned for urban use (i.e other than agricultural) prior to June 1988. (As Indicated)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): CTC of title and survey plan (Registry of Deeds/Land Registration Authority)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Sangguniang Barangay Resolution/Barangay Clearance (Sangguniang Barangay)",
+      "FOR MEMORIAL PARKS / CEMETERIES (As per HLRUB guidelines): Submit Five (5) sets",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): At least 2 sets of Site Development Plan at a scale ranging from 1:200 to 1:2000 showing the proposed layout, parking, building footprints, etc. duly signed and sealed by a licensed architect. (As indicated)",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): At least 2 sets of vicinity map indicating the adjoining land uses, access, as well as existing facilities and utilities at least within 500 meters from the property boundaries of the project, drawn to any convenient scale and duly signed and sealed by a licensed geodetic engineer. (As indicated)",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): Certified true copy of title(s) free from liens and encumbrances issued not more than one month prior to application.",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): Topographic map duly signed and sealed by a geodetic engineer, if applicable. (As indicated)",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): Sangguniang Barangay Resolution/Barangay Clearance (Sangguniang Barangay)",
+      "FOR COLUMBARIUM (As per HLRUB guidelines): Submit Five (5) sets"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 2, PDF pages 6-8. No single fee: the fee schedule, with processing and inspection rates for each project type, is on PDF page 8. The charter gives a time for most steps but no total, so no processing time is shown; the longest step is \"10 days\" to evaluate the plans (page 7). Page 8 says approval \"will be valid only for a period of 180 days from date of approval\", but names the \"Preliminary Subdivision Development Plan\". The office page lists services by title only, with no fees, times or requirements; its closest title is \"Issuance of Preliminary and Final Approval for Development Permit for Memorial Parks / Cemeteries / Columbarium\", while the charter covers preliminary approval only. To check: how to get final approval, the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-locational-residential-commercial",
+    "name": "Issuance Of Locational Clearance For Residential, Commercial , Institutional",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Vicinity Map, drawn to any scale showing : a. Exact location of proposed site ; b. Contiguous and/or institution and their products and major activities and c. Approximate distance of contiguous firms/ and or institution within a 1,000 meter radius from the proposed site and from the main service road leading to it. d. Hazard map (Architect/Civil Engineer)",
+      "Site development plan, drawn to any scale showing : a. Plan layout; b. Site Areas and boundaries; c. Number of storeys of plan building and site of the area occupied; d. Road system within site premises (Architect/Civil Engineer)",
+      "Proof of Ownership of Land, any of the following: a. Transfer Certificate of Title registered in the name of the applicant b. Tax declaration declared in the name of the applicant plus certification from the Register of deeds/Bureau of Land that the subject parcel of land is not yet registered in the name of any other person. c. Deed of Sale/Contract of lease plus the TCT of the registered owner d. Authorization from the registered owner allowing applicant to use the subject parcel of land plus TCT of registered owner; e. If the public land, authorization from appropriate government agency allowing applicant to use subject public land. (Assessor’s Office/LRA/registry of Deeds)",
+      "Locational Clearance Application Form. ( Notarized )",
+      "Certification from the Municipal Zoning Administrator (MZA) or Mayor that the proposed land use is in accordance with the development zoning plan of the locality. (MPDC OFFICE)",
+      "For representative, authorization/SPA of person allowed to follow-up/claim clearance with the photocopy of VALID I.D of the Applicant / Owner. (Notarized) (Applicant/Owner of the Building/Authorized Representative)",
+      "Bill of materials/Cost estimate (Civil Engineer)",
+      "Locational Clearance fee (Owner /applicant)",
+      "If the land is agricultural, secure convention clearance from DAR/Reclassification from SB. (DAR/SANGGUNIANG BAYAN)",
+      "Environment Compliance Certificate from EMB,DENR or certificate of non coverage. (If applicable) (EMB-DENR)",
+      "Certification from the MGB that the project is not located in no Build Zone Area/Hazard Area (MGB)",
+      "Brgy. Clearance (Simple Project)/Sangguninang Barangay Resolution approving the proposed project. (for complex project if applicable) (SANGGUNIANG BARANGAY)",
+      "Drainage Impact Assessment ( If applicable ) (Environmental Planner)",
+      "If the location is situated in Hazard Prone Area , complied with the Approved Integrated Zoning Ordinance Regulations.",
+      "Traffic Management Plan ( If applicable ) (Environmental Planner)",
+      "If traffic zone area, complied with the Approved Integrated Zoning Ordinance Regulations",
+      "Regulations and Design criteria shall complied with the HLRUB Guidelines and Integrated Zoning Ordinance",
+      "Note : Submit 5 sets (Applicants /Authorize Representative)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 3, PDF pages 9-13. No single fee: the fee schedule, by building type and project cost, is on PDF pages 11-13, with the note \"Latest HLRUB schedule of fees shall be adopted\". The maximum time is on page 13. The office page lists services by title only, with no fees, times or requirements. To check: the requirements, the time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-locational-poultry-piggery",
+    "name": "Issuance Of Locational/Zoning Clearance For Poultry And Piggery",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Vicinity Map: Drawn to the scale of 1:10,000 showing the exact location of proposed site and all existing adjacent land uses/establishments within 500 meter radius from the proposed site and access road leading to it signed by a duly licensed geodetic engineer. (Geodetic Engineer)",
+      "Site Development Plan: Drawn to the scale of 1:200 indicating lot property boundaries, circulation road network, buildable area/building site, parking and future expansion, if any, signed and sealed by a duly licensed environmental planner. (Environmental Planner)",
+      "Certified true copy of TCT/ contract of sale or lease. (LRA/Registry of Deeds)",
+      "Environmental Compliance Certificate (ECC) or Certificate of Non-Coverage (CNC) from Environmental Management Bureau (EMB)-Regional Office(s) as required under PD 1586 \"Philippine Environmental Impact Statement (EIS) System\" and its implementing rules and regulations. (EMR-DENR)",
+      "Conversion Order (CO) or Exemption Clearance (EC) from DAR if agricultural zone. Reclassification from Sangguniang Bayan. (DAR/SB)",
+      "Site clearance from the local health officer or municipal/city veterinarian concerned on the suitability of the location pursuant to Chapter IX of PD 856's IRR on Nuisance and Offensive Trade and Occupation. (MHO/Municipal Veterinarian)",
+      "Barangay Council Resolution endorsing the Construction of Poultry/Piggery (Sangguniang Barangay)",
+      "Certification from the MGB that the project is not located in no Build Zone Area. (Mine and Geo-sciences Bureau (MGB))",
+      "Certification from the Municipal Zoning Administrator (MZA) or Mayor that the proposed land use is in accordance with the development zoning plan of the locality. (MPDC/MZA/Municipal Mayor)",
+      "For representative, authorization/SPA of person allowed to follow-up/claim clearance with the photocopy of VALID I.D of the Applicant / Owner. (Notarized) (Owner)",
+      "Bill of materials/Cost estimate (Civil Engineer)",
+      "Regulation and Design criteria shall complied with the HLRUB Guidelines and Integrated Zoning Ordinance",
+      "Note : Submit 5 sets"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 4, PDF pages 14-17. No single fee: the fee schedule, by project cost, is on PDF page 16; its first row is printed \"Below P100,00 - P1,440\". Page 17 adds \"Latest HLRUB schedule of fees shall be adopted\" and gives the maximum time. The office page lists services by title only, with no fees, times or requirements. To check: the requirements, the time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-locational-base-stations",
+    "name": "Issuance Of Locational/Zoning Clearance For Base Stations Of Cellular Mobile Telephone Service, Paging Service, Trunking Service, Wireless Local Loop Service And Other Wireless Communication Service",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": "Below P2 Million - P7,200; Over P2 Million - P7,200+(1/10 of 1% of cost in excess of 2Million",
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Vicinity Map, drawn to any scale showing : Drawn to a scale of 1:1,000 showing the exact location of the proposed base station and major land marks within a radius of 200 meters. (Architect/Civil Engineer)",
+      "Site Development Plan: Drawn to a minimum scale of 1:500 indicating the following features: layout of proposed project showing all structures; area and boundaries of lot (property line) (Architect/Civil Engineer)",
+      "Certified True Copy of the Original Transfer Certificate of Title (OCT/TCT) in the applicant's name. In the absence of the latter, the Tax Declaration with proof of ownership from the assesor's office; or a Contract to Sell or Lease with the owner; or written and duly notarized owner's consent to the applicant's use of the land/property as site for the project.",
+      "If the applicant is an MNO, Certified True Copy of National Telecommunication Commission's Provisional Authority (PA). In the Absence of foregoing, a Certificate of Public Convenience and Necessity (CPCN) or Certificate of Registration to Provide Telecommunication Services;",
+      "If the applicant is an ITC constructing a PTTI or other passive structures, Certified True Copy of the ITC Certificate of Registration issued by the DICT;",
+      "If the telecommunication infrastructure is proposed to be located on privately-owned land within a residential subdivision, the applicant shall submit: A written certification under oath executed by the responsible officer of the company that there is no available or suitable site within the coverage area except the subject property inside the subdivision project and said location will best serve the purpose of interconnectivity effectively and efficiently; and An Undertaking that they will conduct social preparation among the affected homeowners, households or families.",
+      "Radiofrequency Radiation (RFR) Evaluation Report from the Center for Device Regulation, Radiation, Health and Research of the Food and Drug Administration (FDA-CDRRHR). Passive Infrastructures are not covered by this requirement (Department of Health)",
+      "Barangay Clearance (Barangay)",
+      "Bill of Materials and Estimated Cost",
+      "If the applicant is a judicial entity or cannot personally receive the approved Locational Clearance, a board resolution, duly notarized authorizatrion, or SPA of a person allowed to received the same for the applicant.",
+      "Environment Compliance Certificate from EMB, DENR or Certificate of non-coverage.(if applicable) (EMB/DENR)",
+      "Certification from the MGB ; project is not located in no Build Zone Area. (Mine and Geo-sciences Bureau (MGB))",
+      "Height Clearance Permit or Validated Affidavit of Undertaking (for Cell Sites, Tower) (CAAP)",
+      "Homeowner's Association's Consent of Certification (for Cell Sites, Tower)",
+      "If the location is situated in Hazard Prone Area , complied with the Approved Integrated Zoning Ordinance Regulations.",
+      "Submit 5 sets (Applicant/Owner of the Project/Authorized Representative)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 5, PDF pages 18-21. The fee and maximum time are on page 21; the fee is printed without a closing bracket, with the note \"Latest HLRUB schedule of fees shall be adopted\". The office page lists services by title only, with no fees, times or requirements. To check: the requirements, the fee and the time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-locational-industrial",
+    "name": "Issuance of Locational Clearance for Industrial",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Vicinity Map, drawn to any scale showing : a. Exact location of proposed site ; b. Contiguous and/or institution and their products and major activities and c. Approximate distance of contiguous firms/ and or institution within a 1,000 meter radius from the proposed site and from the main service road leading to it. d. Hazard map (Architect/Civil Engineer)",
+      "Site development plan, drawn to any scale showing : a. Plan layout; b. Site Areas and boundaries; c. Number of storeys of plan building and site of the area occupied; d. Road system within site premises (Architect/Civil Engineer)",
+      "Certificate of Ownership of Land, any of the following: a. Transfer Certificate of Title registered in the name of the applicant b. Tax declaration declared in the name of the applicant plus certification from the Register of deeds/Bureau of Land that the subject parcel of land is not yet registered in the name of any other person. c. Deed of Sale/Contract of lease plus the TCT of the registered owner d. Authorization from the registered owner allowing applicant to use the subject parcel of land plus TCT of registered owner; e. If the public land, authorization from appropriate government agency allowing applicant to use subject public land. (Assessor’s Office/LRA/registry of Deeds)",
+      "Certification from the Municipal Zoning Administrator (MZA) or Mayor that the proposed land use is in accordance with the development zoning plan of the locality. (MPDC OFFICE)",
+      "For representative, authorization/SPA of person allowed to follow-up/claim clearance with the photocopy of VALID I.D of the Applicant / Owner. (Notarized) (Applicant/Owner of the Building/Authorized Representative)",
+      "Bill of materials/Cost estimate (Civil Engineer)",
+      "Locational Clearance Application Form ( Notarized ) (Owner /applicant)",
+      "If the land is agricultural, secure convention clearance from DAR/Reclassification from SB. (DAR/SANGGUNIANG BAYAN)",
+      "Environment Compliance Certificate from EMB,DENR or certificate of non coverage. (If applicable) (EMB-DENR)",
+      "Certification from the MGB that the project is not located in no Build Zone Area/Hazard Area (MGB)",
+      "Brgy. Clearance (Simple Project)/Sangguniang Barangay Resolution approving the proposed project. (for complex project if applicable) (SANGGUNIANG BARANGAY)",
+      "If the location is situated in Hazard Prone Area , complied with the Approved Integrated Zoning Ordinance Regulations.",
+      "Regulations and Design criteria shall complied with the HLRUB Guidelines and Integrated Zoning Ordinance.",
+      "Feasibility Study which includes: A. ALL PROJECTS to be situated in Tenanted Rice and/or Corn Lands: Indorsement/Recommendation from the Ministry of Agrarian Reform for the conversion into other uses; (Environmental Planner)",
+      "Feasibility Study which includes: B. For Manufacturing projects; DESCRIPTION OF INDUSTRY citing among others the following : b.1 Types and volume of raw materials used; b.2 Products manufactured od stored; b.3 Average production output/capacity per day/week/month b.4 Industrial wastes and plans for pollution control b.5 Description and flow of manufacturing processes. (Environmental Planner)",
+      "Note : Submit 5 sets (Applicants /Authorize Representative)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 6, PDF pages 22-26; the charter prints the title in capitals. No single fee: the fee schedule is on PDF pages 24-26, but it lists residential, apartment, dormitory, institutional and commercial rates and no industrial rate. The maximum time is on page 26. The office page lists services by title only, with no fees, times or requirements. To check: which fee applies to industrial projects, and the requirements and time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-zoning-certification",
+    "name": "Issuance Of Zoning Certification With Compatibility With The Land Use Plan",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": "Zoning Certification – Php720.00/ha; Certificate of Town/Zoning Ordinance Php216.00; Zoning Certificate - Php720.00/ha",
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Proof of Ownership: a. Transfer Certificate of Title registered in the name of the applicant b. Tax declaration c. Deed of Sale / Contract of lease plus the TCT of the registered owner d. Authorization from the registered owner allowing applicant to use the subject parcel of land plus TCT of registered owner (Municipal Assessor’s Office/LRA/Registry of Deeds)",
+      "Vicinity Map/Location Map (MPDC Office /Environmental Planner)",
+      "Approved Survey Plan (Geodetic Engineer)",
+      "Approved Subdivision Plan (If Applicable) (Geodetic Engineer)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Seventh service in the charter, where it is numbered 1 again, PDF pages 27-29. The fees are on page 28, with the note \"Latest HLRUB schedule of fees shall be adopted\"; the maximum time is on page 29. The office page lists services by title only, with no fees, times or requirements, and calls this \"Issuance of Zoning Certification\". To check: the fees and the time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-mpdc-zoning-compliance",
+    "name": "Issuance Of Zoning Compliance",
+    "office_id": "office-mpdc",
+    "office": "Office of the Municipal Planning and Development Coordinator",
+    "kind": "Frontline service",
+    "fee": "Zoning Compliance Certificate - Php216.00",
+    "processing_time": "Maximum Processing Time : 15 working Days upon submission of complete required documents",
+    "requirements": [
+      "Case 1. New Business (Old House/Building) without Alteration: Proof of Ownership: Land Title / Tax Decelaration; Lease of Contract (Kapag naupa); Authorization (kapag Pinapagamit ng walang upa) (Owner)",
+      "Case 1. New Business (Old House/Building) without Alteration: Site Development / Vicinity Map (Owner)",
+      "Case 1. New Business (Old House/Building) without Alteration: Floorplan with area (Owner)",
+      "Case 1. New Business (Old House/Building) without Alteration: Picture ng Business (Owner)",
+      "Case 2. New Business ( New House/Building) without Alteration: Proof of Ownership: Land Title / Tax Decelaration; Lease of Contract (Kapag naupa); Authorization (kapag Pinapagamit ng walang upa) (Owner)",
+      "Case 2. New Business ( New House/Building) without Alteration: Site Development / Vicinity Map (Owner)",
+      "Case 2. New Business ( New House/Building) without Alteration: Floorplan with area (Owner)",
+      "Case 2. New Business ( New House/Building) without Alteration: Picture ng Business (Owner)",
+      "Case 2. New Business ( New House/Building) without Alteration: Ocupancy Permit (Owner)",
+      "Case 3. New Business ( New / Old House / Building ) with Alteration: All Requirements in the issuance of Locational Clearance and approved Locational Clearance (As indicated)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Planning Development Coordinator Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-MPDC.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Eighth service in the charter, where it is numbered 2, PDF pages 30-32. The fee is on page 31 and the maximum time on page 32. The office page lists services by title only, with no fees, times or requirements. It calls this \"Issuance of Zoning Compliance (New Business)\" and lists two more services that the charter does not list separately: \"Issuance of Zoning Compliance for Residential, Commercial, Institutional, and Industrial\" and \"Issuance of Zoning Compliance Certificates/Locational Clearances as required for business permits\". To check: the fee, the time, and whether those two services have their own requirements.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-hrmo-barangay-certification",
+    "name": "Issuance of Barangay Certification",
+    "office_id": "office-hrmo",
+    "office": "Office of the Human Resource Management Officer",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": null,
+    "requirements": [
+      "Oath of Office"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-HR.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Human Resource Management Officer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-HR.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter external service 1, PDF page 1. Who may avail: Barangay Officials. The charter gives a time for each step (3, 5, 1, 1 and 1 minutes) but no total, so no processing time is shown. It does not say where to get the Oath of Office. The office page does not list this service; the four services it lists are marked \"Internal\". To check: that the office still offers this service, and the total time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
   }
 ]
