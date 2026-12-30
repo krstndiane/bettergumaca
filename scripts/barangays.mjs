@@ -11,8 +11,8 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
 
   // Keep each credit attached to the source that supplied it, including intermediaries.
   const credits = sources.map(s => `<a href="${esc(s.url)}">${esc(s.org)}</a>`);
-  const sourceLine = r => `<p class="small map-credit">${badge(r.status)}${r.id ? staleFlag(r) : ''}
-    ${t('last_checked')} ${date(r)} · ${t('boundary_credit')} ${credits[0]} · ${t('shape_credit')} ${credits[1]}.
+  const checked = r => `${badge(r.status)}${r.id ? staleFlag(r) : ''} ${t('last_checked')} ${date(r)}`;
+  const sourceLine = `<p class="small map-credit">${checked(data)} · ${t('boundary_credit')} ${credits[0]} · ${t('shape_credit')} ${credits[1]}.
     ${t('map_guide')} ${t('population_credit')} ${credits[2]} · ${t('town_credit')} ${credits[3]} · ${t('fort_credit')} ${credits[4]}.</p>`;
   const tower = `<section class="tower">
     <div><img src="${href('assets/logo-primary.svg')}" width="340" height="340" alt="Kutang San Diego"></div>
@@ -26,9 +26,9 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
 
   // Reuse the actual linked geometry for the raised edge and selected overlay.
   const land = barangays.map(r => `<use href="#shape-${r.psgc}"/>`).join('');
-  const layers = [5, 4, 3, 2, 1].map(n => `<use href="#land" transform="translate(0 ${n})"/>`).join('');
+  const layers = [5, 4, 3, 2, 1].map(n => `<use href="#land" class="layer-${n}"/>`).join('');
   const shapes = barangays.map(r => `<a href="${href(path(r))}" aria-label="${esc(r.name)}" data-code="${r.psgc}"${r.poblacion ? ' class="town"' : ''}>
-    <path id="shape-${r.psgc}" d="${esc(r.path)}"/></a>`).join('');
+    <path vector-effect="non-scaling-stroke" id="shape-${r.psgc}" d="${esc(r.path)}"/></a>`).join('');
   const list = barangays.map(r => `<li ${attrs(`${r.name} ${r.psgc} ${r.id}`)}>${link(r)}</li>`).join('');
 
   function map(selected) {
@@ -75,7 +75,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
         <a class="button" href="${href(path(selected))}">${t('open_barangay')}</a>
       </div>
     </div>
-    ${sourceLine(data)}
+    ${sourceLine}
     </section>`;
   }
 
@@ -85,7 +85,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
     <div class="wrap" data-filter-root>
       <a class="pill" href="${href('#map')}">${t('back_map')}</a>
       ${filterBar('barangay')}<ul class="directory" data-filter-list>${list}</ul>${noMatch}
-      ${sourceLine(data)}
+      ${sourceLine}
     </div>`,
   });
   for (const r of barangays) {
@@ -95,13 +95,16 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
       <a class="pill" href="${href('#map')}">${t('back_map')}</a>
       <div><div class="eyebrow">${t(kind(r))}</div><h1>${esc(r.name)}</h1></div>
       <dl class="tiles">
-        <div><dt>${t('census_2020')}</dt><dd>${population(r.population_2020)}</dd><dd>${t('census_2015')} ${population(r.population_2015)}</dd></div>
+        <div><dt>${t('census_2020')}</dt><dd>${population(r.population_2020)}</dd><dd>${population(r.population_2015)} ${t('census_2015')}</dd></div>
         <div><dt>${t('land_area')}</dt><dd>${r.area_km2} km²</dd><dd>${t('area_note')}</dd></div>
         <div><dt>${t('psgc')}</dt><dd>${r.psgc}</dd><dd>${t('psgc_note')}</dd></div>
       </dl>
       <div><h2>${t('neighbors')}</h2><ul class="neighbors">${neighbors}</ul></div>
       <div class="card"><h2>${t('not_added')}</h2><p>${t('barangay_missing')}</p></div>
-      <div>${sourceLine(r)}<p class="small">${esc(r.note)}</p></div>
+      <div class="small">${checked(r)}
+        <p>${t('population_credit')} ${credits[2]} · ${t('boundary_credit')} ${credits[0]}.</p>
+        <p>${t('barangay_review')}</p>
+      </div>
     </div>`;
     layout({
       p: path(r), title: r.name, desc: `${r.name} · ${EN.barangays_intro}`,

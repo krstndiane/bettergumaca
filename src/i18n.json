@@ -356,7 +356,7 @@
     "open_barangay": "Open the barangay",
     "back_map": "Back to the map",
     "census_2020": "People, 2020 census",
-    "census_2015": "2015 census",
+    "census_2015": "in the 2015 census",
     "land_area": "Land area",
     "area_note": "Measured from the map shape",
     "psgc": "PSGC code",
@@ -373,7 +373,7 @@
     "quick_offices": "Where to go and when.",
     "quick_offices_short": "Where to go and when they open",
     "map_keyboard": "Use the arrow keys to choose a barangay and Enter to reach its link.",
-    "guide_date": "Branding guide checked",
+    "guide_date": "Checked against the branding guide on",
     "hero_lead_with_tricycles": "Gumaca services, offices, public records and tricycle contacts.",
     "footer_about_with_tricycles": "Better Gumaca is maintained by volunteers. Public-source information may be out of date; tricycle contacts are listed with signed consent and may also become outdated. Check official sources before acting on public records.",
     "no_tracking_with_tricycles": "This site has no accounts, ads or analytics and does not ask visitors to submit personal information. The tricycle directory publishes contact details only for drivers or dispatchers who signed consent. Only your language choice is stored in your browser.",
@@ -382,7 +382,8 @@
     "about_record_sources_with_tricycles": "Records copied from published sources carry a source link, issuing organisation, check date, status and editorial trail. Tricycle contacts instead show that the driver or dispatcher signed consent and when the details were last confirmed.",
     "about_verified_with_tricycles": "Facts copied from published sources are checked before they are described as verified. Tricycle contacts are published only with signed consent and a displayed last-confirmed date. Charter PDFs that have not been read are linked, not summarised.",
     "about_privacy_text_with_tricycles": "The site does not ask visitors to submit personal information. Tricycle driver and TODA dispatcher contact details are published only with signed consent and are supplied from a separate private file at build time; that file is never stored in this repository.",
-    "maintain_privacy_text_with_tricycles": "Publish office contact details only when the office itself publishes them as a public channel. The sole exception is contact details for tricycle drivers and TODA dispatchers who signed a consent form; keep that list in a separate private file, never in this repository. Do not publish home addresses, licence numbers, photos or other personal information about residents, and do not copy entire documents when a link will do."
+    "maintain_privacy_text_with_tricycles": "Publish office contact details only when the office itself publishes them as a public channel. The sole exception is contact details for tricycle drivers and TODA dispatchers who signed a consent form; keep that list in a separate private file, never in this repository. Do not publish home addresses, licence numbers, photos or other personal information about residents, and do not copy entire documents when a link will do.",
+    "barangay_review": "Names, codes and census counts still need to be checked against PSA records. Areas measured from map shapes may differ from published figures."
   },
   "fil": {
     "skip": "Lumaktaw sa pangunahing nilalaman",
@@ -740,7 +741,7 @@
     "open_barangay": "Buksan ang barangay",
     "back_map": "Bumalik sa mapa",
     "census_2020": "Populasyon, sensus ng 2020",
-    "census_2015": "Sensus ng 2015",
+    "census_2015": "sa sensus noong 2015",
     "land_area": "Lawak ng lupa",
     "area_note": "Sinukat mula sa hugis sa mapa",
     "psgc": "PSGC code",
@@ -757,7 +758,7 @@
     "quick_offices": "Saan at kailan pupunta.",
     "quick_offices_short": "Saan pupunta at kailan bukas",
     "map_keyboard": "Gamitin ang mga arrow key para pumili ng barangay at ang Enter para pumunta sa link nito.",
-    "guide_date": "Sinuri ang gabay sa tatak noong",
+    "guide_date": "Inihambing sa gabay sa tatak noong",
     "hero_lead_with_tricycles": "Mga serbisyo, tanggapan, pampublikong tala at contact ng mga traysikel sa Gumaca.",
     "footer_about_with_tricycles": "Pinapatakbo ng mga boluntaryo ang Better Gumaca. Maaaring luma na ang impormasyong mula sa pampublikong pinagmulan; inililista lamang ang mga contact ng traysikel nang may nilagdaang pahintulot at maaari ring maluma ang mga ito. Suriin ang opisyal na pinagmulan bago kumilos batay sa pampublikong tala.",
     "no_tracking_with_tricycles": "Walang account, ad o analytics ang site na ito at hindi ito humihingi sa mga bumibisita ng personal na impormasyon. Naglalathala lamang ang talaan ng mga traysikel ng detalye sa pakikipag-ugnayan ng mga drayber o dispatcher na lumagda sa pahintulot. Ang pinili mong wika lang ang itinatabi sa browser mo.",
@@ -766,6 +767,7 @@
     "about_record_sources_with_tricycles": "May link ng pinagmulan, organisasyong naglabas, petsa ng pagsusuri, katayuan at talaan ng pag-edit ang mga kinopyang tala. Ipinapakita naman sa mga contact ng traysikel na lumagda sa pahintulot ang drayber o dispatcher at kung kailan huling kinumpirma ang detalye.",
     "about_verified_with_tricycles": "Sinusuri muna ang mga kinopyang impormasyon bago tawaging beripikado. Inilalathala lamang ang contact ng traysikel kapag may nilagdaang pahintulot at ipinapakita ang petsa ng huling kumpirmasyon. Nilalagyan ng link, at hindi binubuod, ang mga PDF ng charter na hindi pa nababasa.",
     "about_privacy_text_with_tricycles": "Hindi hinihiling ng site sa mga bumibisita na magsumite ng personal na impormasyon. Inilalathala lamang ang detalye sa pakikipag-ugnayan ng drayber ng traysikel at dispatcher ng TODA kapag may nilagdaang pahintulot; galing ang mga ito sa hiwalay na pribadong file tuwing binubuo ang site at hindi iniimbak sa repositoryong ito.",
-    "maintain_privacy_text_with_tricycles": "Ilathala lamang ang detalye sa pakikipag-ugnayan ng tanggapan kapag inilathala mismo ito ng tanggapan bilang pampublikong paraan. Ang natatanging eksepsiyon ay mga drayber ng traysikel at dispatcher ng TODA na lumagda sa form ng pahintulot; itago ang talaan sa hiwalay na pribadong file at huwag kailanman ilagay sa repositoryong ito. Huwag maglathala ng tirahan, numero ng lisensiya, larawan o iba pang personal na impormasyon tungkol sa mga residente, at huwag kopyahin ang buong dokumento kung sapat na ang link."
+    "maintain_privacy_text_with_tricycles": "Ilathala lamang ang detalye sa pakikipag-ugnayan ng tanggapan kapag inilathala mismo ito ng tanggapan bilang pampublikong paraan. Ang natatanging eksepsiyon ay mga drayber ng traysikel at dispatcher ng TODA na lumagda sa form ng pahintulot; itago ang talaan sa hiwalay na pribadong file at huwag kailanman ilagay sa repositoryong ito. Huwag maglathala ng tirahan, numero ng lisensiya, larawan o iba pang personal na impormasyon tungkol sa mga residente, at huwag kopyahin ang buong dokumento kung sapat na ang link.",
+    "barangay_review": "Kailangan pang ihambing ang mga pangalan, code at bilang sa sensus sa mga tala ng PSA. Maaaring iba ang lawak na sinukat sa mapa sa inilathalang sukat."
   }
 }

@@ -231,7 +231,11 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-brand"><img src="${href('assets/logo-reversed.svg')}" width="64" height="64" alt="">${esc(site.name)}</div>
-    <div class="footer-nav">${NAV.map(([label, links]) => `<div><h2>${t(label)}</h2>${links.map(navLink).join('')}</div>`).join('')}</div>
+    <div class="footer-nav">${NAV.map(([label, links]) => {
+      const [first, ...rest] = links;
+      const hasLanding = first[1] === label;
+      return `<div><h2>${hasLanding ? navLink(first) : t(label)}</h2>${(hasLanding ? rest : links).map(navLink).join('')}</div>`;
+    }).join('')}</div>
     <p>${t('footer_about')}</p>
     <div class="links">${navLink(['', 'nav_home'])}${navLink(['search/', 'search_results'])}
     ${hideCorrectionLink ? '' : navLink(['maintain/#corrections', 'footer_report'])}${ext(site.official_site, t('banner_link'))}</div>

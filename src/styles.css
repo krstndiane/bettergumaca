@@ -135,7 +135,8 @@ input, select {
 .site-footer a { color: var(--white); }
 .footer-brand, .footer-nav h2 { color: var(--butter); }
 .footer-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 24px; margin: 32px 0; }
-.footer-nav h2 { font-size: 1.25rem; margin: 0 0 6px; }
+.footer-nav h2 { display: flex; align-items: center; min-height: 44px; font-size: 1.25rem; margin: 0 0 6px; }
+.footer-nav h2 a { color: inherit; }
 .footer-nav a { display: flex; align-items: center; min-height: 44px; width: fit-content; }
 
 /* Home, tower and missing pages */
@@ -160,7 +161,7 @@ input, select {
 .tower { margin-block: 72px 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 40px; }
 .tower > div { display: flex; flex-direction: column; gap: 14px; font-size: 1.0625rem; line-height: 1.6; }
 .tower div:first-child { align-items: center; background: var(--oat); padding: 24px; border-radius: 28px; }
-.tower img { max-width: 100%; height: auto; }
+.tower img { width: min(100%, 340px); height: auto; aspect-ratio: 1; }
 .tower h2 { font-size: 2.375rem; line-height: 1.15; margin: 0; }
 .tower p, .missing p { margin: 0; }
 .missing { justify-content: center; max-width: 840px; min-height: 700px; padding-block: 64px; }
@@ -233,7 +234,7 @@ tbody tr:target { background: var(--oat); }
 }
 @media (max-width: 46rem) {
   .tower { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-block: 40px 32px; }
-  .tower img { width: 260px; }
+  .tower img { width: min(100%, 260px); }
   .tower h2 { font-size: 2rem; }
   .feature { gap: 36px; padding-top: 28px; }
   .missing { min-height: auto; padding-block: 48px; }
@@ -245,6 +246,7 @@ tbody tr:target { background: var(--oat); }
 @media (max-width: 36rem) {
   .site-header { border-bottom: 0; }
   .hero, .quick-links { gap: 14px; }
+  .quick-links a { padding-inline: clamp(20px, 50vw - 160px, 28px); }
   .hero h1 { font-size: min(9.72vw, 2.375rem); line-height: 1.12; }
   .narrow-text { display: block; }
   .wide-text, .hero .search button { display: none; }
@@ -255,6 +257,9 @@ tbody tr:target { background: var(--oat); }
   .quick-links { padding: 0; grid-template-columns: 1fr; }
   .facts { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (scripting: none) {
+  .lang, .filters, .count, #s-q, .search:has(#s-q) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }

@@ -69,6 +69,18 @@
   });
 
   /* ---- site search ---- */
+  var shortSearch = document.querySelector('#s-q, #missing-q');
+  if (shortSearch) {
+    var fullHint = shortSearch.getAttribute('data-i18n-placeholder');
+    var compact = window.matchMedia('(max-width: 36rem)');
+    function sizeHint() {
+      var key = compact.matches ? 'search_label' : fullHint;
+      shortSearch.setAttribute('data-i18n-placeholder', key);
+      if (dict) shortSearch.placeholder = T(key);
+    }
+    compact.addEventListener('change', sizeHint);
+    sizeHint();
+  }
   var results = document.querySelector('[data-search-results]');
   if (results) {
     var input = document.getElementById('s-q');
