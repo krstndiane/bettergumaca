@@ -375,5 +375,264 @@
         "change": "Imported from the MEO page, which is reachable only through the sitemap."
       }
     ]
+  },
+  {
+    "id": "svc-mswdo-aid-crisis",
+    "name": "Aid to Individuals / Families in Crisis Situation",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "~75 minutes",
+    "requirements": [
+      "Financial / Medical Assistance: Updated, original, or certified copy of Medical Certificate / Medical Abstract",
+      "Financial / Medical Assistance: Doctor’s Prescription / Hospital Bill",
+      "Financial / Medical Assistance: Barangay Certificate of Indigency",
+      "Financial / Medical Assistance: Any valid ID of the client & the claimant",
+      "Burial Assistance: Funeral contract",
+      "Burial Assistance: Registered Death Certificate",
+      "Burial Assistance: Barangay Certificate of Indigency",
+      "Burial Assistance: Any valid ID of the client & the claimant",
+      "Transportation Assistance: Barangay Certificate of Indigency",
+      "Transportation Assistance: Proof of need to travel",
+      "Transportation Assistance: Any valid ID of the client"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints \"None\" as the fee for every step. Requirements differ for financial/medical, burial and transportation assistance. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-scsr-referral",
+    "name": "Issuance of Social Case Study Report (SCSR) for Referral",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "~30 minutes",
+    "requirements": [
+      "Updated Medical / Clinical Abstract",
+      "Hospital Bill / Promissory Note",
+      "Updated Doctor’s Prescription",
+      "Request for procedures + quotation (CT Scan, MRI, 2D Echo, etc.)",
+      "Treatment Protocol (for chemotherapy and dialysis)",
+      "Barangay Certificate of Indigency",
+      "Any valid ID of the client and the claimant"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints \"None\" as the fee for every step. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-senior-id",
+    "name": "Issuance of Senior Citizen’s ID & Purchase Booklets",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "ID: ₱30 (Federation); Booklet for Medicines: ₱35 (Federation); DTI Purchase Booklet: ₱35 (Federation)",
+    "processing_time": "~33 minutes",
+    "requirements": [
+      "Senior Citizen’s Application Form",
+      "Birth Certificate",
+      "Barangay Residency",
+      "1×1 picture — 2 copies"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints the total as \"Up to ₱100 (Federation dues)\". It gives no fee for the step where the application form is issued; the other steps are printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-pwd-id",
+    "name": "Issuance of Person with Disability (PWD) ID",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": null,
+    "requirements": [
+      "Philippine Registry for Persons with Disabilities (PRPWD) Form",
+      "Latest Medical Certificate",
+      "Birth Certificate and any government-issued ID",
+      "Barangay Residency",
+      "2 copies of 1×1 picture (for the form and ID) + 1 copy of 2×2 picture"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page gives no processing time; it says: \"Processing time was not specified on the office’s ARTA Citizen’s Charter for this transaction — flagged for confirmation.\" It also gives no fee for the step where the application form is issued; the other steps are printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-solo-parent-id",
+    "name": "Issuance of Solo Parent Identification Card",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "~45 minutes (plus scheduled home visit)",
+    "requirements": [
+      "Barangay Residency Certificate",
+      "Affidavit of two disinterested persons (for unwed, abandoned, separated, widow/widower for more than a year)",
+      "Photocopy of birth certificates for minor children (bring originals)",
+      "Certificate of Legal Separation (original), if applicable",
+      "Certificate of Finality of Marriage (original), if applicable",
+      "Certificate from jail, for applicants whose spouse has been jailed for one year",
+      "Death Certificate (bring original), if applicable",
+      "Birth Certificates of the children",
+      "1×1 picture — 2 copies"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints \"None\" as the fee for every step. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-wedc-cedc",
+    "name": "Assistance to Women & Children in Especially Difficult Circumstances (WEDC/CEDC)",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "duration depends on case complexity (up to 1 week)",
+    "requirements": [
+      "Barangay Endorsement / Referral",
+      "PNP Endorsement / Referral (if applicable)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints \"None\" as the fee for every step. It gives no time for the first step. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-cicl",
+    "name": "Assistance to Children in Conflict with the Law (CICL)",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "~4–5 hours",
+    "requirements": [
+      "Barangay Endorsement / Referral",
+      "PNP Endorsement / Referral (if applicable)",
+      "Birth Certificate"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints \"None\" as the fee for every step. It gives no time for the document review and home visitation steps. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-pmoc",
+    "name": "Pre-Marriage Orientation and Counseling (PMOC)",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Frontline service",
+    "fee": "₱320",
+    "processing_time": "~4–5 hours",
+    "requirements": [
+      "Photocopy of couple’s Birth Certificates",
+      "2 long folders and 2 brown long envelopes"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints ₱320 at the \"Payment of fee\" step, no fee for the inquiry step, and \"None\" for the others. The Municipal Agriculture page lists \"Pre-Marriage Orientation / Counseling\" with fee \"None\" and time \"1–2 hours\"; confirm which applies. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
   }
 ]
