@@ -22,10 +22,11 @@ Kept by the Lead. Last updated 2026-12-30.
 | S5 | Site | Part done | Tricycle fixes, Filipino text, and layout, keyboard and contrast checks (S7) done. Link check 2026-12-30: 121 of 204 links opened; 83 returned 403, all on gumaca.gov.ph, which refuses automated requests, so check those by hand. Left: real phones, Safari, screen reader |
 | C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
 | S7 | Brand (Codex, GPT-6.3 Astra) | Merged | Approved by Diane 2026-12-30: new look, homepage, zoomable barangay map with cards, 59 barangay pages. Tested in Chrome; not on real phones |
-| D6 | Data | Merged, waiting for Diane | All 59 codes and all 2015 and 2020 counts match PSA (2026-12-30). Five names are written differently: PSA has San Diego Poblacion, San Diego, Marcelo H. Del Pilar, Mataas Na Bundok, San Juan De Jesus. PSA's 2015 and 2020 files support 8 poblacion barangays; the municipal town profile says nine without naming them. No official source found for the fort watching over Lamon Bay. PSA has 2024 counts by barangay (total 72,454), not added |
+| D6 | Data | Merged, names decided by Diane | All 59 codes and all 2015 and 2020 counts match PSA (2026-12-30). Five names are written differently: PSA has San Diego Poblacion, San Diego, Marcelo H. Del Pilar, Mataas Na Bundok, San Juan De Jesus. PSA's 2015 and 2020 files support 8 poblacion barangays; the municipal town profile says nine without naming them. No official source found for the fort watching over Lamon Bay. |
 | P1 | Diane | Live | Public preview at <https://krstndiane.github.io/bettergumaca/>, published at Diane's request 2026-12-30, before the O4 review. Run the manual "Deploy to GitHub Pages" workflow to update it, when Diane asks |
-| D8, S8 | Data, Brand | Assigned | Approved by Diane 2026-12-30: add 2024 census counts, PSA capitals for three names, drop Lamon Bay from the tower text, change the 38 imported `verified` records to `needs-review`. Then republish the preview |
-| D7 | Data | Part of D8 | Recheck `issue-meo-missing` in `site-issues.json`: does the official directory still leave out the Engineering Office? |
+| D8, S8, D9, S9 | Data, Brand | Merged and live | 2024 census counts, names, review labels, tower text. The municipality now marks 9 of 20 disclosure categories Published (2026-12-30); shown with links. The cash advances file lists named people, so only the official page is linked |
+| D10 | Data | Assigned | Refresh the public to-do list and hotline notes |
+| D7 | Data | Merged | The Engineering Office is now in the official directory and both sitemap links work |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | T1 | Diane | On hold | Tentative, Diane 2026-12-30. Consent form is ready if it goes ahead |
 | T2 | Site | On hold | Built and tested with made-up records. S7 hides the page and its wording unless a private list is supplied |
