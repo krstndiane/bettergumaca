@@ -236,13 +236,18 @@
     "source_label": "Gumaca Rural Health Unit page",
     "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual fees, requirements and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, though the office page still links to it. Individual fees, requirements and processing times have not been transcribed yet. To check: whether the PDF opens again or has moved.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing. Individual services not yet transcribed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Set to needs-review: the charter PDF link returned a 404. Link kept. Other details not rechecked."
       }
     ]
   },
@@ -324,13 +329,18 @@
     "source_label": "Municipal Civil Registrar page",
     "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual fees and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, though the office page still links to it. Individual fees and processing times have not been transcribed yet. To check: whether the PDF opens again or has moved.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Set to needs-review: the charter PDF link returned a 404. Link kept. Other details not rechecked."
       }
     ]
   },
@@ -382,7 +392,7 @@
     "source_url": "https://gumaca.gov.ph/gumaca-engineering-office/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The office page lists 18 forms. It also describes 12 services with requirements, processing times and fees, which are not yet listed individually on this site; see the office page or the Citizen's Charter. To check: that the 18 forms are the current versions.",
+    "note": "The office page lists 18 forms. The office's services are now listed individually on this site, from the Citizen's Charter. To check: that the 18 forms are the current versions.",
     "history": [
       {
         "date": "2026-11-18",
@@ -393,6 +403,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked against the office's current page; the old address (https://gumaca.gov.ph/meo/) returned a 404. Updated the source link and note, and added the charter link."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Updated the note: the office's services are now listed individually from the Citizen's Charter PDF."
       }
     ]
   },
@@ -958,6 +973,473 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-building-permit",
+    "name": "Issuance of Building Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "5-7 days",
+    "requirements": [
+      "Four (4) copies of filled up Unified Application Form for Building Permit (MUNICIPAL ENGINEERING OFFICE)",
+      "Filled-up Application Form for Locational Clearance and Zoning Permit (Office of the Building Official/MPDC)",
+      "Fire Safety Evaluation Sheet & Fire Safety Clearances Certificate (Bureau of Fire Protection (BFP))",
+      "Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT), or Deed of Absolute Sale or Lot Locational Plan from LRA (if lessee, Contract of Lease) (Register of Deeds/LRA)",
+      "Barangay Clearance (BLGU of the building or structure location)",
+      "Four (4) sets of Survey Plans, design plans and other documents (Licensed Engineers/Architect)",
+      "Three (3) Photocopies each of valid PRC IDs & current PTRs with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "DPWH Road Right of Way Clearance (if along National Highway) (DPWH District Office)",
+      "Construction Safety and Health Program (Approved by DOLE) (Department of Labor and Employment (DOLE))",
+      "Notarized estimated value of the building / structure to be erected as declared by the owner (3 copies) (Licensed Engineer/Architect; Notary Public)",
+      "Project Specification (3 copies) (Licensed Engineer/Architect)",
+      "Structural Analysis and Design Computation (Licensed Engineer)",
+      "Soil Test (for 3-Storey & above) (Geotechnical Company/Firm)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Affidavit of Undertaking (if needed) (Notary Public)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 1, PDF pages 1-13. No single fee: the fee schedule, \"As per Revised IRR of National Building Code of the Philippines (PD 1096)\", is on PDF pages 3-13. In several tables there the amounts do not line up with their rows and some rows have no amount. The time comes from the claim stub step on page 2, \"5-7 days processing\"; the office page says \"5–7 working days\". To check: the requirements, the time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-occupancy-permit",
+    "name": "Issuance of Occupancy Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Three (3) copies of filled up Unified Application Form for Occupancy Permit (Office of the Building Official (OBO))",
+      "Three (3) copies of Filled-up and Notarized Application Form for Certificate of Completion (Office of the Building Official & Notary Public)",
+      "One (1) copy of the issued Building Permit and the issued Ancillary Permits (Applicant)",
+      "Fire Safety Inspection Certificate (Bureau of Fire Protection (BFP))",
+      "Sanitary and Health Permit (Municipal Health Office(MHO))",
+      "Three (3) sets off As-Built Plans and Specifications, duly signed and sealed by respective professional discipline (Licensed Engineer/Architect/Contractor)",
+      "Three (3) Photocopies each of valid PRC IDs & current PTRs with seal and 3 specimen signatures of the professional (Licensed Engineer/Architect)",
+      "Daily Construction Works Logbook (Licensed Engineer/Architect/Contractor)",
+      "Picture of Building Updated (front, sides and rear view) (Applicant)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 2, PDF pages 14-19. No single fee: the fee schedule is on PDF pages 15-18. Its amounts do not all line up with their rows, some rows have no amount, and it stops at \"Up to 1/2kW\" on page 18. The charter gives a time for each step but no total, so no processing time is shown; the longest step is \"1day\" for assessment and inspection (page 14). The office page says \"About 1 working day\". To check: the requirements, the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-annual-inspection",
+    "name": "Issuance of Annual Inspection Certificate",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Filled up Application Form for Business Permit (BPLO)",
+      "Picture of Business Establishment (Applicant)",
+      "Fire Safety Inspection Certificate (Bureau of Fire Protection (BFP))",
+      "Sanitary and Health Permit (Municipal Health Office (MHO))",
+      "Locational/Zoning Permit (Municipal Planning and Development Coordinator (MPDC))"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 3, PDF pages 20-21. No single fee: the fee schedule is on PDF pages 20-21. The charter gives a time for each step but no total, so no processing time is shown; the steps are 3, 10 and 15 minutes. The office page says \"About 30 minutes\". To check: the requirements, the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-electrical-permit",
+    "name": "Issuance of Electrical Permit for Electrification",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Filled up Application Form of Electrical Permit. Note : Copy of Electrical Permit (if any) (Office of the Building Official)",
+      "Certificate of Occupancy (if any) (Applicant)",
+      "Service Requirements and Installation Report (SRIR Form) (Quezelco)",
+      "Barangay Clearance (BLGU of the building/structure location)",
+      "Schedule of Load (Professional Electrical Engineer/Master Electrician)",
+      "Certification of Final Electrical Inspection (CFEI) Form (Office of the Building Official)",
+      "Fire Safety Clearance/Electrical Clearance (Bureau of Fire Protection (BFP))",
+      "Picture of the building/structure to be energized (Applicant)",
+      "Proof of Lot Ownership: Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT), or Deed of Absolute Sale or Lot Locational Plan from LRA (if lessee, Contract of Lease) (Register of Deeds/LRA)",
+      "Affidavit of Undertaking (if the lot the building or structure stands is Government owned) or Notarized Consent (if the owner of the building/structure is not the lot owner) (Notary Public)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 4, PDF pages 22-24. No single fee: the fee schedule and formula are on PDF pages 23-24. The charter prints two versions of the connected load table: for over 50kVA to 300kVA, page 23 has \"P 1,000.00 + P10.00kVA\" and page 5 has \"P 1,100.00\" and \"P 5.00/kVA\". The charter gives a time for each step but no total, so no processing time is shown; inspection alone is \"30 minutes (Pob. area)\" or \"3-4 hours (5-10km. away from Poblacion)\". The office page says \"Same day\", and \"Certificate of Final Electrical Inspection\" where the charter has \"Certification\". To check: the total time, and which fee table applies.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-demolition-permit",
+    "name": "Issuance of Demolition Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "1-3 days",
+    "requirements": [
+      "Transfer Certificate of Title (TCT), certified true copy (Register of Deeds/LRA)",
+      "Tax Declarations of the Property (Land & Building) (Assessor’s Office)",
+      "Barangay Clearance (BLGU of the building or structure location)",
+      "Fire Safety Clearance for Hotworks from the BFP (per D.O. No.6, 08/25/2015) (if Hotworks is needed in Demolition) (Bureau of Fire Protection (BFP))",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Corporate Secretary's Certification of a Board Resolution Authorizing the Signatory (if corporation) (Applicant)",
+      "Demolition Permit application form, duly filled-out, signed and notarized (3 copies) (Office of the Building Official / Notary Public)",
+      "Three (3) Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Demolition Procedure (Licensed Engineers/Architect)",
+      "Demolition Cost (Licensed Engineers/Architect)",
+      "Construction Safety and Health Program (Approved by DOLE) (Department of Labor and Employment (DOLE))",
+      "Picture of the building or structure to be demolished (front, rear, left, & right view) (Applicant)",
+      "Affidavit of Undertaking (if necessary) (Notary Public)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 5, PDF pages 25-27. No single fee: the fee schedule is on PDF page 27, where some amounts do not line up with their rows. The time comes from page 26, \"inform applicant of 1-3 days processing\"; the office page says \"1–3 working days\". Page 26 calls the site inspection step \"Inspection of the installed Rides\", which looks copied from another service; the office page says \"The office inspects the site\". To check: the time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-fencing-permit",
+    "name": "Issuance of Fencing Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Proof of Lot Ownership: Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT) (Register of Deeds/LRA)",
+      "Proof of Lot Ownership, if lot is not in the name of the applicant: Deed of Absolute Sale; Award Notice and/or Lease Contract; Deed of Assignment or Donation (Applicant)",
+      "Tax Declarations of the Property (Land & Building) (Assessor’s Office)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Corporate Secretary's Certification of a Board Resolution Authorizing the Signatory (if corporation) (Applicant)",
+      "Barangay Clearance (BLGU of the lot location)",
+      "Fencing Permit application form, duly filled-out, signed and notarized (3 copies) (Office of the Building Official / Notary Public)",
+      "Three (3) Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Building Plans (signed by the owner, signed & sealed by the professionals) (3 copies): Lot Plan (signed & sealed by a Geodetic Engineer); Architectural Plan (if fence height is more than 1.00 meter); Structural Plan (if fence height is more than 1.80 meters) (Licensed Engineers/Architect)",
+      "Project Specifications (signed & sealed by the professional) (Licensed Engineers/Architect)",
+      "Cost Estimate / Bill of Materials (signed & sealed by the professionals) (Licensed Engineers/Architect)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 6, PDF pages 28-29. No single fee: the fee schedule, with a rate for each type and height of fence, is on PDF page 29. The charter gives a time for each step but no total, so no processing time is shown; the longest step is \"1 hour\" for assessment. The office page says \"About 2 hours\". To check: the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-excavation-permit",
+    "name": "Issuance of Ground Preparation and Excavation Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Proof of Lot Ownership: Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT) (Register of Deeds/LRA)",
+      "Proof of Lot Ownership, if lot is not in the name of the applicant: Deed of Absolute Sale; Award Notice and/or Lease Contract; Deed of Assignment or Donation (Applicant)",
+      "Proof of Lot Ownership, if lot is not in the name of the applicant: Notarized consent of the lot owner (Notary Public)",
+      "Tax Declarations of the Property (Land & Building) (Assessor’s Office)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Corporate Secretary's Certification of a Board Resolution Authorizing the Signatory (if corporation) (Applicant)",
+      "Barangay Clearance (BLGU of the lot location)",
+      "Locational Clearance (Municipal Planning and Development Coordinator Office)",
+      "Excavation & Ground Preparation Permit Form, duly filled-out, signed and notarized (3 copies) (Office of the Building Official)",
+      "Building Permit application form, duly filled-out, signed and notarized - 3 copies (if necessary) (Office of the Building Official / Notary Public)",
+      "Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Building Plans (signed by the owner, signed & sealed by the professionals) (3 copies): Lot Plan (signed & sealed by a Geodetic Engineer); Architectural - with perspective, site development plan, location plan and excavation plan (Licensed Engineers/Architect)",
+      "Geotechnical Report/Soil Boring Test Report w/ photocopy of valid PRC Id & current PTR of Engineer (for 3 storey and above) (Geotechnical Company/Firm)",
+      "Project Specifications, (including methodology, anchorages and safety measures) (signed & sealed by the professional) (Licensed Engineers/Architect)",
+      "Excavation Cost (signed & sealed by the professionals) (Licensed Engineers/Architect)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 7, PDF pages 30-32; the charter prints the title in capitals. No single fee: the fee schedule and cash bond rule are on PDF page 32. The charter gives a time for each step but no total, so no processing time is shown; the longest step is \"1day\" for assessment and inspection. The office page says \"About 1 working day\". On the cash bond, the charter says \"Fifty Thousand (P 50,000.00) Pesos or the first 50 cu.m.\" and the office page says \"₱50,000.00 for the first 50 cu. m.\" To check: the total time, the cash bond wording, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-scaffolding-permit",
+    "name": "Issuance of Scaffolding Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": "Erection of Scaffoldings Occupying Public Areas, per calendar month: Up to 10.00 meters in length P 150.00; Every lineal meter or fraction thereof in excess of 10.00 meters P 12.00",
+    "processing_time": null,
+    "requirements": [
+      "Proof of Lot Ownership: Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT) (Register of Deeds/LRA)",
+      "Proof of Lot Ownership, if lot is not in the name of the applicant: Deed of Absolute Sale; Award Notice and/or Lease Contract; Deed of Assignment or Donation (Applicant)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Corporate Secretary's Certification of a Board Resolution Authorizing the Signatory (if corporation) (Applicant)",
+      "Barangay Clearance (BLGU of the lot location)",
+      "Scaffolding Permit application form, duly filled-out, signed and notarized (3 copies) (Office of the Building Official / Notary Public)",
+      "Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Picture of Structure to be installed with scaffolding (Applicant)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 8, PDF pages 33-34; the fee is on page 34. The charter gives a time for each step but no total, so no processing time is shown; the longest step is \"1 hr.\" for assessment. The office page says \"About 2 hours\". To check: the fee and the total time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-sign-permit",
+    "name": "Issuance of Sign Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [
+      "Proof of Lot Ownership: Certified True Copy of Certificate of Title (OCT) / Transfer Certificate of Title (TCT) (Register of Deeds/LRA)",
+      "Proof of Lot Ownership, if lot is not in the name of the applicant: Deed of Absolute Sale; Award Notice and/or Lease Contract; Deed of Assignment or Donation (Applicant)",
+      "Tax Declarations of the Property (Land & Building) (Assessor’s Office)",
+      "Notarized Authorization Letter of person allowed to process/follow-up/claim permit in behalf on the owner & valid photocopy of ID (if the applicant is not the owner) (Notary Public)",
+      "Corporate Secretary's Certification of a Board Resolution Authorizing the Signatory (if corporation) (Applicant)",
+      "Barangay Clearance (BLGU of the lot location)",
+      "DPWH Clearance (for National Roads/highway) (DPWH District Office)",
+      "Electrical Permit application form, duly filled-out (3 copies), if there is electrical Connection (Office of the Building Official)",
+      "Sign Permit application form, duly filled-out (3 copies) (Office of the Building Official)",
+      "Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Signage Plans (signed by the owner, signed & sealed by the professionals) (3 copies) (Licensed Engineers/Architect)",
+      "Structural Plan (signed by the owner, signed & sealed by the professionals) (3 copies) (Licensed Engineers/Architect)",
+      "Electrical Plan (signed by the owner, signed & sealed by the professionals) (3 copies),if there is electrical Connection (Licensed Engineers/Architect)",
+      "Project Specifications (signed & sealed by the professional) (Licensed Engineers/Architect)",
+      "Cost Estimate / Bill of Materials (signed & sealed by the professionals) (Licensed Engineers/Architect)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 9, PDF pages 35-36. No single fee: the fee schedule, with rates by sign type and use, is on PDF page 36. The charter gives a time for each step but no total, so no processing time is shown; the longest step is \"1 hour\" for assessment. The office page says \"About 2 hours\". To check: the total time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-sidewalk-permit",
+    "name": "Issuance of Temporary Sidewalk Enclosure & Occupancy Permit",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": "Use of Streets and Sidewalks, Enclosures and Occupancy of Sidewalks up to 20.00 sq. meters, per calendar month P 240.00; Every sq. meter or fraction thereof in excess of 20.00 sq. meters P 12.00",
+    "processing_time": null,
+    "requirements": [
+      "Barangay Clearance (BLGU of the lot location)",
+      "Issuance of Temporary Sidewalk Enclosure & Occupancy Permit application form, duly filled-out, signed and notarized (3 copies) (Office of the Building Official)",
+      "Sketch Plan of Street to be occupied (3 copies) (Applicant)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 10, PDF page 37. The charter gives a time for each step but no total, so no processing time is shown. The office page says \"About 40 minutes\". To check: the fee and the total time.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-mechanical-permit-rides",
+    "name": "Issuance of Mechanical Permit (Mechanical Rides)",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": null,
+    "processing_time": "1-2 days",
+    "requirements": [
+      "Barangay Clearance (BLGU of the lot location)",
+      "Fire Safety Clearance for Mechanical Equipment Installation (Bureau of Fire Protection (BFP))",
+      "Contract Agreement with LGU (Applicant)",
+      "Mechanical Permit application form, duly filled-out, signed and sealed notarized (3 copies) (Office of the Building Official)",
+      "Photocopies of valid PRC ID & current PTR with seal and 3 specimen signatures of the professional (Licensed Engineers/Architect)",
+      "Mechanical Plans (signed by the owner, signed & sealed by the professionals) (3 copies) (Licensed Engineers/Architect)",
+      "Electrical Plan (signed by the owner, signed & sealed by the professionals) (3 copies) (Licensed Engineers/Architect)",
+      "Project Specifications (signed & sealed by the professional) (Licensed Engineers/Architect)",
+      "Cost Estimate / Bill of Materials (signed & sealed by the professionals) (Licensed Engineers/Architect)"
+    ],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter items 11 and 12, PDF pages 38-39 and 40-42. The charter prints this service twice with the same title, requirements, fees and times, so it is one entry here, as on the office page. No single fee: the fee schedule is on PDF page 39, and again on pages 41-42. The time comes from page 38, \"inform client of processing time of 1-2 days\"; the office page says \"1–2 working days\". To check: the time, and the current fee schedule with the office.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-program-of-works-simple",
+    "name": "Issuance of Program of Works (POW)",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": null,
+    "requirements": [
+      "Written request address to the Municipal Mayor (Applicant)"
+    ],
+    "summary": "Classification: Simple. Who may avail: Barangay Local Government Unit & Schools.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 13, PDF page 43. The charter lists two services with this title (items 13 and 14); the office page combines them as \"Simple / Complex\", \"30 minutes to 3 days\". The charter gives a time for each step but no total, so no processing time is shown. The office page says \"Simple requests: about 30 minutes\". To check: the total time, and which requests count as simple.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
+      }
+    ]
+  },
+  {
+    "id": "svc-meo-program-of-works-complex",
+    "name": "Issuance of Program of Works (POW)",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Frontline service",
+    "fee": "NONE",
+    "processing_time": null,
+    "requirements": [
+      "Written request address to the Municipal Mayor (Applicant)"
+    ],
+    "summary": "Classification: Complex/Highly Technical. Who may avail: Barangay Local Government Unit.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Engineer Citizen's Charter (PDF)",
+    "source_url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/ARTA-Office-of-the-Municipal-Engineer.pdf",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Charter item 14, PDF page 44. The charter lists two services with this title (items 13 and 14); the office page combines them as \"Simple / Complex\", \"30 minutes to 3 days\". The charter gives a time for each step but no total, so no processing time is shown; site inspection is \"1-4 hours (within Poblacion to 5 km away to Poblacion)\" or \"1 day (15 km away to Poblacion)\", and preparing the plans is \"1 – 2 days\". The office page says \"about 1–3 days\" for barangay projects needing a site inspection. To check: the total time, and which requests count as complex.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the Citizen's Charter PDF, read in a browser, and compared with the office page."
       }
     ]
   }
