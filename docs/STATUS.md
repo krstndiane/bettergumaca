@@ -9,7 +9,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | L1 | Lead | Done locally | Goes out with Diane's first push |
 | S1 | Site | Done | Merged to local `main` 2026-12-30 with Diane's approval |
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
-| D1 | Data | Being checked | On `data-d1-contacts`. Approved by Diane 2026-12-30, to do after the check: remove the second PESO number, add QUEZELCO I and Gumaca Water District |
+| D1 | Data | Checked, fixes in progress | On `data-d1-contacts`. All 11 hotline numbers matched. Approved by Diane 2026-12-30 and now being applied: remove the second PESO number, add QUEZELCO I and Gumaca Water District. Also adding HRMO, BAC and MPDC |
 | D2 | Data | Part checked, part blocked | On `data-d2-charters`. Checker matched all 17 records' facts; note fixes and dead links in progress. MCRO (20) and RHU (25) wait for the PDFs |
 | D5 | Data | Lead reviewed, being checked | On `data-d5-ordinances`: 118 of 122 recorded. Diane decides on 4 entries whose titles name individuals |
 | O3 | Diane | Waiting | O2 |
@@ -18,7 +18,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Ready, queued | Start when a data session is free |
 | D2b | Data | Assigned | Engineering Office charter, 12 services, on `data-d2-charters`. Added by the Lead; not one of the plan's 5 |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | D2 done; D1, D3, D5 running | One fresh session per data branch |
+| C1 | Checker | D1 and D2 done; D3, D5 running | Records added or changed after a check need another one: D1 additions, D2 follow-ups, D2b |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5 |
 | B1 | Budget | Waiting | O5 |
 
