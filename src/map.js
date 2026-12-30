@@ -152,7 +152,7 @@
     else openLink.removeAttribute('href');
     select(shape);
     status.replaceChildren(shape.getAttribute('aria-label'), ', ', card.querySelector('[data-people]').textContent,
-      ' ', card.querySelector('[data-i18n="people_2020"]').cloneNode(true));
+      ' ', card.querySelector('[data-i18n="people_2024"]').cloneNode(true));
     if (focus) (openLink.hidden ? closeButton : openLink).focus({ preventScroll: true });
   }
 

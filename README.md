@@ -18,7 +18,7 @@ The official website publishes a lot, but it is organised office by office. A re
 | --- | --- | --- |
 | Services | 53 | From office pages and Citizen's Charters. Civil Registrar and Rural Health Unit services are grouped by office because their Charter PDF links returned 404s |
 | Offices | 17 | Heads, locations, hours, phones, emails |
-| Barangays | 59 | All `needs-review`. Interactive map and individual pages with [sources and credits](data/barangays.json). Population figures come from the 2015 and 2020 PSA censuses via PhilAtlas, the town proper list from Wikipedia and the fort location from Wikidata |
+| Barangays | 59 | All `needs-review`. The map and barangay pages use Philippine Statistics Authority (PSA) population counts for 2024, 2020 and 2015, the PSA’s 2020 census file for the town proper list and Wikidata for the fort location. See [sources and credits](data/barangays.json) |
 | Officials | 12 | Mayor, vice mayor and Sangguniang Bayan |
 | Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
 | Transparency | 20 | Every mandated disclosure category, with the status the Municipality itself reports |
@@ -77,7 +77,7 @@ dist/        Build output (not committed)
 ## Content rules
 
 - **Primary sources first:** the official municipal website, then DILG, DBM, COA, PhilGEPS and the UP Law Center. News articles and social posts are not recorded as data.
-- Most public records carry `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`. Barangay records share a source list in [data/barangays.json](data/barangays.json). Their names, codes and population figures still need a direct check against PSA records.
+- Most public records carry `source_org`, `source_label`, `source_url`, `retrieved`, `status` and an editorial `history`. Barangay records share a source list in [data/barangays.json](data/barangays.json). On December 30, 2026, an automated check compared barangay names, codes and census counts with PSA records. A person still needs to confirm them.
 - **Nothing is invented.** Official facts are copied from cited sources. Unread Charter PDFs are linked without a summary.
 - **"Not found" is not "does not exist."** The Assessor's Charter is marked `not-found` with a note saying the page states it is pending upload.
 - Conflicts are shown, not resolved silently. The two offices that list pre-marriage counseling give different fees, and both records say so.
