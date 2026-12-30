@@ -61,7 +61,7 @@ function provenance(r) {
 }
 
 /* ---------- layout ---------- */
-const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
+const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['budget/', 'nav_budget'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
 const favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23145a52'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 2 9.6A5 5 0 0 1 17 24H9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E";
 const pages = [];
 
@@ -138,12 +138,13 @@ const topics = [
   ['services/', 'nav_services', services.length, 'Fees, requirements and processing times, with the office that handles each'],
   ['offices/', 'nav_offices', offices.length, 'Heads, locations, phone numbers and emails in one list'],
   ['officials/', 'nav_officials', officials.length, null, 'topic_officials'],
+  ['budget/', 'nav_budget', projects.length, null, 'topic_budget'],
   ['hotlines/', 'nav_hotlines', hotlines.length, 'Disaster, police, fire, health, coast guard and hospital numbers'],
   ['transparency/', 'nav_transparency', transparency.length, 'What the Municipality must publish, and what is published so far'],
   ['documents/', 'nav_documents', documents.length, "Citizen's Charters and downloadable forms"],
   ['ordinances/', 'nav_ordinances', ordinances.length, 'Municipal ordinances filed with the UP Law Center'],
 ];
-const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t('no_records') : `${n} ${t('records')}`}</p></li>`).join('');
+const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee);
 layout({
   p: '', title: site.name,
@@ -270,6 +271,54 @@ ${provenance(official)}</li>`;
     p: 'officials/', title: EN.nav_officials,
     desc: EN.officials_lead,
     body: `${pageHead(t('nav_officials'), t('officials_lead'))}<div class="wrap" id="officials-page">${officials.length ? sections : empty}</div>`,
+  });
+}
+
+/* ---------- Budget and projects ---------- */
+{
+  addIdx(EN.budget_title, 'Page', 'budget/', 'budget-page', EN.budget_lead);
+  const budgetCategories = transparency.filter((entry) => /budget/i.test(entry.document || ''));
+  const budgetStatuses = [...new Set(budgetCategories.map((entry) => entry.official_status).filter(Boolean))];
+  const budgetChecked = budgetCategories.map((entry) => entry.retrieved).filter(Boolean).sort().at(-1);
+  const projectStatusLabels = {
+    verified: 'budget_status_verified',
+    'needs-review': 'budget_status_needs_review',
+    outdated: 'budget_status_outdated',
+    'not-found': 'budget_status_not_found',
+  };
+  const items = projects.map((project) => {
+    addIdx(project.title, 'Project', 'budget/', project.id, `${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`);
+    const dateValue = (value) => value ? { html: `<time datetime="${esc(value)}">${fmtDate(value)}</time>` } : null;
+    const fields = [
+      [EN.budget_record_id, project.id],
+      [EN.budget_location, project.location],
+      [EN.budget_implementing_office, project.implementing_office],
+      [EN.budget_contractor, project.contractor],
+      [EN.budget_contract_amount, project.contract_amount],
+      [EN.budget_fund_source, project.fund_source],
+      [EN.budget_start_date, dateValue(project.start_date)],
+      [EN.budget_target_completion, dateValue(project.target_completion)],
+      [EN.budget_project_status, project.project_status],
+    ].filter(([, value]) => value !== null && value !== undefined);
+    const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
+    const projectLink = project.url ? `<p class="links">${ext(project.url, t('budget_project_link'))}</p>` : '';
+    const checkStatus = `<span class="badge badge-${STATUS[project.status][1]}">${t(projectStatusLabels[project.status])}</span>`;
+    return `<li id="${esc(project.id)}" class="card" ${attrs(`${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`)}>
+<h3>${esc(project.title)}</h3><p class="meta">${t('budget_record_check_status')} ${checkStatus}${staleFlag(project)}</p>${facts}
+${project.note ? `<p class="note">${esc(project.note)}</p>` : ''}${projectLink}
+<p class="small">${t('source')}: ${esc(project.source_org)} — ${ext(project.source_url, esc(project.source_label))} · ${t('last_checked')}: <time datetime="${esc(project.retrieved)}">${fmtDate(project.retrieved)}</time></p>
+${provenance(project)}</li>`;
+  }).join('');
+  const statusText = budgetStatuses.length ? budgetStatuses.map((status) => `“${esc(status)}”`).join(', ') : null;
+  const empty = `<section class="empty-state" aria-labelledby="budget-empty-title"><h2 id="budget-empty-title">${t('budget_empty_title')}</h2>
+${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusText}.</p><p>${t('budget_empty_checked')} <time datetime="${esc(budgetChecked)}">${fmtDate(budgetChecked)}</time>.</p>` : `<p>${t('budget_no_transparency_status')}</p>`}
+<p><a href="${href('transparency/')}">${t('budget_transparency_link')}</a> · ${ext(budgetCategories[0]?.source_url || 'https://gumaca.gov.ph/transparency-seal/', t('budget_transparency_source_link'))}</p></section>`;
+  const portal = `<section class="callout" aria-labelledby="budget-portal-title"><h2 id="budget-portal-title">${t('budget_portal_heading')}</h2>
+<p>${t('budget_portal_plan')}</p><p>${t('budget_portal_note')}</p></section>`;
+  layout({
+    p: 'budget/', title: EN.budget_title,
+    desc: EN.budget_lead,
+    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${projects.length ? `<ul class="cards cols">${items}</ul>` : empty}${portal}</div>`,
   });
 }
 
