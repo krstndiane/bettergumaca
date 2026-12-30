@@ -8,7 +8,7 @@ An independent, community-maintained civic information portal for the **Municipa
 
 The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows sources and last-checked dates for public records, and says plainly what has not been published yet.
 
-**Status: work in progress, not deployed.** Most records are marked `needs-review` and still need a person to compare them with their sources.
+**Status: work in progress. A public preview is at <https://krstndiane.github.io/bettergumaca/>.** Most records are marked `needs-review` and still need a person to compare them with their sources.
 
 **The tricycle directory is on hold and is not built by default.** The build includes it only when `TRICYCLE_LIST_FILE` points to a private file outside the repository. Each driver or TODA dispatcher must sign a consent form, and each listing must show when the contact details were last confirmed.
 

@@ -23,6 +23,8 @@ Kept by the Lead. Last updated 2026-12-30.
 | C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
 | S7 | Brand (Codex, GPT-6.3 Astra) | Merged | Approved by Diane 2026-12-30: new look, homepage, zoomable barangay map with cards, 59 barangay pages. Tested in Chrome; not on real phones |
 | D6 | Data | Assigned | Compare barangay names, codes and populations with PSA itself; the kit took populations from PhilAtlas, the town proper list from Wikipedia and the fort location from Wikidata |
+| P1 | Diane | Live | Public preview at <https://krstndiane.github.io/bettergumaca/>, published at Diane's request 2026-12-30, before the O4 review. Run the manual "Deploy to GitHub Pages" workflow to update it, when Diane asks |
+| D7 | Data | Waiting | Recheck `issue-meo-missing` in `site-issues.json`: does the official directory still leave out the Engineering Office? |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | T1 | Diane | On hold | Tentative, Diane 2026-12-30. Consent form is ready if it goes ahead |
 | T2 | Site | On hold | Built and tested with made-up records. S7 hides the page and its wording unless a private list is supplied |
