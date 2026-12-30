@@ -1,1 +1,1322 @@
-[]
+[
+  {
+    "id": "project-dilg-falgu-26-04-56-19-000-2",
+    "title": "Concreting of Local Road in Barangay Progreso, Gumaca, Quezon",
+    "location": "Barangay Progreso, Gumaca, Quezon",
+    "implementing_office": null,
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "Php 5,000,000.00",
+    "published_amount_label": "Total Project Cost",
+    "fund_source": "Financial Assistance to Local Government Unit Program",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Not Yet Started",
+    "url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=39832&source=RBME",
+    "source_org": "Department of the Interior and Local Government (SubayBAYAN)",
+    "source_label": "SubayBAYAN Locally Funded Projects, project code FALGU-26-04-56-19-000-2",
+    "source_url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=39832&source=RBME",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Funding year 2026. The page gives a Date of NADAI of 29 July 2026 and names no barangay, implementing office or contractor. The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public SubayBAYAN project page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-dilg-falgu-26-04-56-19-000-1",
+    "title": "Assistance to Indigent Individuals or Families - Food assistance/rice distribution project",
+    "location": "GUMACA, QUEZON",
+    "implementing_office": null,
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "Php 5,000,000.00",
+    "published_amount_label": "Total Project Cost",
+    "fund_source": "Financial Assistance to Local Government Unit Program",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Not Yet Started",
+    "url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=26067&source=RBME",
+    "source_org": "Department of the Interior and Local Government (SubayBAYAN)",
+    "source_label": "SubayBAYAN Locally Funded Projects, project code FALGU-26-04-56-19-000-1",
+    "source_url": "https://subaybayan.dilg.gov.ph/lfp-projects/view?id=26067&source=RBME",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Funding year 2026. The page gives a Date of NADAI of 18 March 2026 and names no barangay, implementing office or contractor. The fund source is the page's Program field, and the status is its Physical Status. A person must check: the title, cost, program and physical status against the page.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public SubayBAYAN project page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13242708",
+    "title": "Improvement of NCDC Kitchen at Brgy.Tabing Dagat Gumaca,Quezon",
+    "location": "Brgy.Tabing Dagat Gumaca,Quezon",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 300,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242708",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13242708",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242708",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 16 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13242575",
+    "title": "COMPLETION OF GUMACA SUPER HEALTH CENTER BRGY. PANIKIHAN GUMACA, QUEZON",
+    "location": "BRGY. PANIKIHAN GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 5,940,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "TRUST FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242575",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13242575",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13242575",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 15 September 2026, with a delivery period of 180 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13239058",
+    "title": "CONSTRUCTION OF MATERIALS RECOVERY FACILITY",
+    "location": "BARANGAY BAGONG BUHAY GUMACA,QUEZON",
+    "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 260,939.57",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239058",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13239058",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239058",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 12 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13239039",
+    "title": "INSTALLATION OF SOLAR STREET LIGHTING SYSTEM",
+    "location": "BARANGAY VILLA TAÑADA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY VILLA TAÑADA, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 152,470.14",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239039",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13239039",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239039",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 12 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13239013",
+    "title": "CONSTRUCTION OF PATHWAY ( SITIO BALUNGAY & SUBAAN)",
+    "location": "BARANGAY VILLA TAÑADA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY VILLA TAÑADA, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 299,852.14",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239013",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13239013",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13239013",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 12 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13238173",
+    "title": "REHABILITATION OF MULTI - PURPOSE HALL",
+    "location": "BARANGAY SAN DIEGO POBLACION GUMACA,QUEZON",
+    "implementing_office": "BARANGAY SAN DIEGO POBLACION, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 149,792.28",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238173",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13238173",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238173",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 11 September 2026, with a delivery period of 14 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13238148",
+    "title": "REHABILITATION OF CHILD DEVELOPMENT CENTER",
+    "location": "BARANGAY MAUNLAD GUMACA,QUEZON",
+    "implementing_office": "BARANGAY MAUNLAD, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 124,986.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238148",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13238148",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13238148",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 11 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13231127",
+    "title": "REHABILITATION OF MULTI-PURPOSE HALL",
+    "location": "Brgy. MATAAS NA BUNDOK , Gumaca Quezon",
+    "implementing_office": "BARANGAY MATAAS NA BUNDOK, GUMACA",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 210,258.63",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Closed",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13231127",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13231127",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13231127",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 8 September 2026, with a delivery period of 30 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13230872",
+    "title": "REHABILITATION OF LINE CANAL",
+    "location": "Brgy. TABING DAGAT, Gumaca Quezon",
+    "implementing_office": "BARANGAY TABING DAGAT, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 340,381.05",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13230872",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13230872",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13230872",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 8 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13228205",
+    "title": "Improvement of San Diego Bukid Elementary School, Gumaca,Quezon",
+    "location": "San Diego Bukid Elementary School, Gumaca,Quezon",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 399,979.24",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13228205",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13228205",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13228205",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 September 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. An earlier notice, reference 13217645, has the same solicitation number (2026-788); check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13226216",
+    "title": "COMPLETION OF COVERED COURT AT GUMACA WEST ELEMENTARY SCHOOL, BRGY. VILLA NAVA GUMACA, QUEZON",
+    "location": "GUMACA WEST ELEMENTARY SCHOOL, BRGY. VILLA NAVA GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 2,000,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% MDF - CURRENT APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226216",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13226216",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226216",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 4 September 2026, with a delivery period of 21 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13226181",
+    "title": "IMPROVEMENT OF MULTI-PURPOSE COVERED COURT AT BRGY. BAMBAN GUMACA, QUEZON",
+    "location": "BRGY. BAMBAN, GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 500,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% MDF - CURRENT APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226181",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13226181",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13226181",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 4 September 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13223211",
+    "title": "INSTALLATION OF STREET LIGHTING SYSTEM",
+    "location": "Brgy. TABING DAGAT, Gumaca Quezon",
+    "implementing_office": "BARANGAY TABING DAGAT, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 199,948.62",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Closed",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223211",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13223211",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223211",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 3 September 2026, with a delivery period of 15 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209307, has a nearly identical title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13223163",
+    "title": "PURCHASE OF REHABILITATION & UPGRADING OF CCTV SYSTEM PUROK 1 TO PUROK 6",
+    "location": "Brgy. PROGRESO, Gumaca Quezon",
+    "implementing_office": "BARANGAY PROGRESO, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 349,700.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223163",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13223163",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13223163",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 3 September 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13209388, has the same title and barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13208918",
+    "title": "REHABILITATION OF DRAINAGE SYSTEM AT BRGY. BAGONG BUHAY GUMACA, QUEZON",
+    "location": "BRGY. BAGONG BUHAY GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 1,500,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% MDF - CURRENT APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13208918",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13208918",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13208918",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 25 August 2026, with a delivery period of 45 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13204862",
+    "title": "CONTRUCTION OF HANGING BRIDGE (PUROK 3)",
+    "location": "BARANGAY TUMAYAN GUMACA,QUEZON",
+    "implementing_office": "BARANGAY TUMAYAN, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 1,748,742.07",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20%MDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204862",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13204862",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204862",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 21 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. An earlier notice, reference 13092527, has a similar title and the same barangay; check that both are the same project. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13204749",
+    "title": "INSTALLATION OF SOLAR STREETLIGHTING SYSTEM (ZONE 3 TO ZONE 7)",
+    "location": "BARANGAY BAGONG BUHAY GUMACA,QUEZON",
+    "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 148,558.62",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20%BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204749",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13204749",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13204749",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 21 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13195304",
+    "title": "Construction of Lorenzo TaÑada Memorial Area at Nava Boulevard, Brgy. San Diego Pob. Gumaca Quezon",
+    "location": "Nava Boulevard, Brgy. San Diego Pob. Gumaca Quezon",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 279,998.78",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195304",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13195304",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195304",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 17 August 2026, with a delivery period of 7 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13195089",
+    "title": "REHABILITATION OF GENDER RESPONSIVE, CLIMATE CHANGE ADADPTIVE AND DISASTER DISASTER RESILIENT COVERED COURT AT BRGY. ANONANGIN GUMACA, QUEZON",
+    "location": "BRGY. ANONANGIN GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 1,999,952.37",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% MDF - CURRENT APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195089",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13195089",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13195089",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 17 August 2026, with a delivery period of 120 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13194398",
+    "title": "REHABILITATION OF LINE CANAL AT BRGY. MAUNLAD GUMACA, QUEZON",
+    "location": "BRGY. MAUNLAD GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 1,350,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "5% MDRRMF 2026",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194398",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13194398",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194398",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 14 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13194382",
+    "title": "LAND DEVELOPMENT FOR THE PROPOSED CONSTRUCTION OF CCA-DRR MULTI-PURPOSE BUILDING AT BRGY. PANIKIHAN GUMACA, QUEZON",
+    "location": "BRGY. PANIKIHAN GUMACA, QUEZON",
+    "implementing_office": "MUNICIPALITY OF GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 10,000,000.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% MDF - CURRENT APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194382",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13194382",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13194382",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 14 August 2026, with a delivery period of 120 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13193491",
+    "title": "REHABILITATION OF FARM TO MARKET ROAD",
+    "location": "BARANGAY ANONANGIN GUMACA,QUEZON",
+    "implementing_office": "BARANGAY ANONANGIN, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 605,350.16",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193491",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13193491",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193491",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 14 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13193421",
+    "title": "DECLOGGING OF LINE CANAL",
+    "location": "BARANGAY PEÑAFRANCIA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY PENAFRANCIA, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 149,940.00",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193421",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13193421",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13193421",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 14 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13190877",
+    "title": "CONSTRUCTION OF PATHWAYS",
+    "location": "BARANGAY CASASAHAN ILAYA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY CASASAHAN ILAYA. GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 399,987.45",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13190877",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13190877",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13190877",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 13 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13184025",
+    "title": "REHABILITATION OF MULTI PURPOSE HALL",
+    "location": "Brgy. GITNANG BARRIO, Gumaca Quezon",
+    "implementing_office": "BARANGAY GITNANG BARRIO, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 1,039,996.90",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13184025",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13184025",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13184025",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 8 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13183989",
+    "title": "CONSTRUCTION OF WATER SUPPLY SYSTEM (PUROK 5)",
+    "location": "Brgy. SASTRE, Gumaca Quezon",
+    "implementing_office": "BARANGAY SASTRE - GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 261,612.54",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13183989",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13183989",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13183989",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 8 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13182047",
+    "title": "CONSTRUCTION OF PATHWAY",
+    "location": "BARANGAY CALUMANGUIN GUMACA,QUEZON",
+    "implementing_office": "BARANGAY CALUMANGUIN, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 399,981.70",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182047",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13182047",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182047",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13182011",
+    "title": "CONSTRUCTION OF OPEN LINE CANAL(PUROK 5)",
+    "location": "BARANGAY CALUMANGUIN GUMACA,QUEZON",
+    "implementing_office": "BARANGAY CALUMANGUIN, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 199,994.10",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182011",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13182011",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13182011",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13181970",
+    "title": "REHABILITATION OF PATHWALK",
+    "location": "BARANGAY VILLA PADUA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY VILLA PADUA, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 257,462.52",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND - CONTINUING APPROPRIATION",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181970",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13181970",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181970",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13181899",
+    "title": "CONTINUATION OF MULTI - PURPOSE HALL",
+    "location": "BARANGAY CAWAYAN GUMACA,QUEZON",
+    "implementing_office": "BARANGAY CAWAYAN - GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 770,495.20",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181899",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13181899",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181899",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 90 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13181770",
+    "title": "REHABILITATION OF STREET LIGHTING SYSTEM - ALL PUROK",
+    "location": "BARANGAY VILLA BOTA GUMACA,QUEZON",
+    "implementing_office": "BARANGAY VILLA BOTA, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 129,955.98",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181770",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13181770",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181770",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13181709",
+    "title": "INSTALLATION OF SOLAR STREETLIGHTING SYSTEM ( PUROK 3 ZONE 1)",
+    "location": "BARANGAY LABNIG GUMACA,QUEZON",
+    "implementing_office": "BARANGAY LABNIG, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 199,981.18",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BDF",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181709",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13181709",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13181709",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 7 August 2026, with a delivery period of 15 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13179202",
+    "title": "REHABILITATION OF MPH (BAHAY NAYON 2ND FLOOR)",
+    "location": "Brgy. ROSARIO, Gumaca Quezon",
+    "implementing_office": "BARANGAY ROSARIO, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 299,996.34",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13179202",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13179202",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13179202",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 6 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13178689",
+    "title": "REHABILITATION OF FARM TO MARKET ROAD (PUROK 1A SITIO ABUYOG)",
+    "location": "Brgy. BUTAGUIN, Gumaca Quezon",
+    "implementing_office": "BARANGAY BUTAGUIN, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 216,669.74",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13178689",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13178689",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13178689",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 6 August 2026, with a delivery period of 60 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13161767",
+    "title": "2026-07-3746 Repair of Southern Quezon Auditorium, Gumaca, Quezon - PEO",
+    "location": "Gumaca, Quezon",
+    "implementing_office": "PROVINCE OF QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 6,999,890.75",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": null,
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Closed",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13161767",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13161767",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13161767",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 2 August 2026, with a delivery period of 210 days. \"Closed\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. The location is taken from the title. A person must check: the title, procuring entity, published amount and status against the page, and whether the status has changed.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13171219",
+    "title": "REHABILITATION OF LINE CANAL PRK ABUYOG",
+    "location": "Brgy. ROSARIO, Gumaca Quezon",
+    "implementing_office": "BARANGAY ROSARIO, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 149,968.32",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171219",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13171219",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171219",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13171167",
+    "title": "CONSTRUCTION OF MRF (SECTION 1)",
+    "location": "Brgy. PIPISIK, Gumaca Quezon",
+    "implementing_office": "BARANGAY PIPISIK, GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 249,996.18",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171167",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13171167",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171167",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  },
+  {
+    "id": "project-philgeps-13171121",
+    "title": "REHABILTATION OF LINE CANAL",
+    "location": "Brgy. BAGONG BUHAY, Gumaca Quezon",
+    "implementing_office": "BARANGAY BAGONG BUHAY - GUMACA, QUEZON",
+    "contractor": null,
+    "contract_amount": null,
+    "published_amount": "PHP 149,811.16",
+    "published_amount_label": "Approved Budget for the Contract",
+    "fund_source": "20% BARANGAY DEVELOPMENT FUND",
+    "start_date": null,
+    "target_completion": null,
+    "project_status": "Awarded",
+    "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171121",
+    "source_org": "Philippine Government Electronic Procurement System (PhilGEPS)",
+    "source_label": "PhilGEPS Bid Notice Abstract, reference number 13171121",
+    "source_url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=13171121",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "Published 1 August 2026, with a delivery period of 30 days. \"Awarded\" is the status of the notice, not the progress of the works. The office shown is the procuring entity, and the page names no winning contractor. A person must check: the title, procuring entity, published amount and status against the page, and look for the award notice.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the public PhilGEPS bid notice."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added published_amount and published_amount_label, moved from the note. Note shortened. Other facts unchanged."
+      }
+    ]
+  }
+]
