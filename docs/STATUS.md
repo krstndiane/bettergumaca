@@ -11,13 +11,13 @@ Kept by the Lead. Last updated 2026-12-30.
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
 | D1 | Data | Being checked | On `data-d1-contacts`. Approved by Diane 2026-12-30, to do after the check: remove the second PESO number, add QUEZELCO I and Gumaca Water District |
 | D2 | Data | Part checked, part blocked | On `data-d2-charters`. Checker matched all 17 records' facts; note fixes and dead links in progress. MCRO (20) and RHU (25) wait for the PDFs |
-| D5 | Data | Assigned | Not needed for launch |
+| D5 | Data | Lead reviewed, repairs in progress | On `data-d5-ordinances`: 118 of 122 recorded. Then C1. Diane decides on 4 entries whose titles name individuals |
 | O3 | Diane | Waiting | O2 |
 | S3, S4 | Site | Assigned | Continues on `site-s1-s2` |
 | D3 | Data | Assigned | On `data-d3-officials`, based on `site-s1-s2` |
 | D4 | Data | Ready, queued | Start when a data session is free |
 | D2b | Data | Assigned | Engineering Office charter, 12 services, on `data-d2-charters`. Added by the Lead; not one of the plan's 5 |
-| S5 | Site | Waiting | S3, S4 |
+| S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
 | C1 | Checker | D2 done, D1 assigned | One fresh session per data branch |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5 |
 | B1 | Budget | Waiting | O5 |
@@ -28,6 +28,7 @@ Kept by the Lead. Last updated 2026-12-30.
 - **Deploy workflow.** The November build deploys to GitHub Pages on every push to `main`; the plan uses Vercel. S2 made that workflow manual-only.
 - **Existing `verified` records.** The November import marked records `verified` without a person's check. Diane's O4 pass should cover them too, hotlines first.
 - **Two data sessions.** D1 (`hotlines.json`, `offices.json`) and D2 (`services.json`) run together because they share no files.
+- **Ordinance count.** The plan says 129. That is a keyword search total: 122 issuances of the Sangguniang Bayan of Gumaca plus 7 of other bodies, checked 2026-12-30.
 
 ## Empty searches
 
