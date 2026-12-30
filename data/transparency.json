@@ -1,7 +1,7 @@
 [
   {
     "id": "ts-agency-profile",
-    "document": "Agency Profile: mandate, functions, and names, positions and contact information of municipal officials",
+    "document": "Agency Profile: Mandate, functions, and the names, positions, and contact information of Municipal officials",
     "frequency": "One-off, kept current",
     "mandate": "Transparency Seal",
     "official_status": "Published",
@@ -16,7 +16,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"Mandates, functions and contact details of each office\". A person must check that the link opens the right page.",
+    "note": "The official page says: \"Mandates, functions and contact details of each office\". The link opens the Offices and Departments page. A person must check that every office is covered.",
     "history": [
       {
         "date": "2026-11-18",
@@ -32,12 +32,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked page; note updated."
       }
     ]
   },
   {
     "id": "ts-annual-reports",
-    "document": "Annual Reports covering at least the last three years",
+    "document": "Annual Reports: Reports covering at least the last three (3) years",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
     "official_status": "Published",
@@ -60,7 +65,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"Annual Audit Reports (Commission on Audit) for CY 2023, 2024 and 2025\". A person must check that each link opens the right document.",
+    "note": "The official page says: \"Annual Audit Reports (Commission on Audit) for CY 2023, 2024 and 2025\". All three files opened: each is a Commission on Audit report on Gumaca for the year on its label. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -76,12 +81,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-approved-budget",
-    "document": "Approved Budget and corresponding targets",
+    "document": "Approved Budget: The Municipality’s approved annual budget and corresponding targets",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
     "official_status": "Published",
@@ -96,7 +106,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". The file opened: its first page is a provincial board resolution on Gumaca's Ordinance No. 49-2025, the 2026 annual budget. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -112,12 +122,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-major-programs",
-    "document": "Major Programs and Projects, categorised by the five Key Result Areas",
+    "document": "Major Programs and Projects: Categorized according to the five Key Result Areas",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
     "official_status": "Published",
@@ -132,7 +147,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"Annual Investment Program (AIP) CY 2026, SB Resolution No. 773-2025\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"Annual Investment Program (AIP) CY 2026, SB Resolution No. 773-2025\". The file opened: its first page is about Gumaca's Annual Investment Program for 2026 and Resolution No. 773-2025. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -148,12 +163,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-beneficiaries",
-    "document": "Program or Project Beneficiaries, where applicable",
+    "document": "Program/Project Beneficiaries: Where applicable, per program or project",
     "frequency": "Per program",
     "mandate": "Transparency Seal",
     "official_status": "Published",
@@ -168,7 +188,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"Target outputs per project are listed in the AIP CY 2026\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"Target outputs per project are listed in the AIP CY 2026\". The file opened: it is Gumaca's Annual Investment Program for 2026. A person must check that it lists target outputs per project.",
     "history": [
       {
         "date": "2026-11-18",
@@ -184,12 +204,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-status-implementation",
-    "document": "Status of Implementation: program and project evaluation or assessment reports",
+    "document": "Status of Implementation: Program and project evaluation and/or assessment reports",
     "frequency": "Periodic",
     "mandate": "Transparency Seal",
     "official_status": "To be published",
@@ -214,12 +239,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words."
       }
     ]
   },
   {
     "id": "ts-app-contracts",
-    "document": "Annual Procurement Plan: contracts awarded and names of contractors, suppliers and consultants",
+    "document": "Annual Procurement Plan: Contracts awarded and the names of contractors, suppliers, and consultants",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
     "official_status": "To be published",
@@ -244,6 +274,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words."
       }
     ]
   },
@@ -264,7 +299,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". The file opened: its first page is a provincial board resolution on Gumaca's Ordinance No. 49-2025, the 2026 annual budget. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -280,13 +315,18 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-app",
-    "document": "Annual Procurement Plan (goods and services, infrastructure, health), with supplemental plans",
-    "frequency": "Annual",
+    "document": "Annual Procurement Plan (Goods & Services, Infrastructure, Health)",
+    "frequency": "Annual, with supplemental plans as needed",
     "mandate": "Full Disclosure Policy",
     "official_status": "To be published",
     "source_org": "Municipality of Gumaca (official website)",
@@ -310,6 +350,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Frequency changed from \"Annual\" to the page's \"Annual, with supplemental plans as needed\"."
       }
     ]
   },
@@ -334,7 +379,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"FY 2025 Accomplishment Report (approved January 14, 2026); CY 2026 GAD Plan (SB Resolution No. 773 B-2025)\". A person must check that each link opens the right document.",
+    "note": "The official page says: \"FY 2025 Accomplishment Report (approved January 14, 2026); CY 2026 GAD Plan (SB Resolution No. 773 B-2025)\". Both files opened: Gumaca's 2025 GAD Accomplishment Report and its 2026 GAD plan with the council resolution. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -350,12 +395,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-trust-fund",
-    "document": "Trust Fund Utilisation",
+    "document": "Trust Fund Utilization",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
     "official_status": "Published",
@@ -370,7 +420,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"FDP Form 6: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"FDP Form 6: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". The file opened: it has Gumaca reports for all four quarters listed. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -386,12 +436,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-dev-fund",
-    "document": "20% Development Fund Utilisation (National Tax Allotment component)",
+    "document": "20% Development Fund Utilization (National Tax Allotment/IRA component)",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
     "official_status": "Utilization reports to be published",
@@ -406,7 +461,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"Approved CY 2026 PPAs: PHP 71,822,630.00 (SB Resolution No. 773 D-2025)\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"Approved CY 2026 PPAs: PHP 71,822,630.00 (SB Resolution No. 773 D-2025)\". The file opened: it is Gumaca's Resolution No. 773 D-2025 on the 20% development fund for 2026. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -422,12 +477,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Utilization reports to be published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words. Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
   {
     "id": "ts-ldrrmf",
-    "document": "Local Disaster Risk Reduction and Management Fund Utilisation",
+    "document": "Local Disaster Risk Reduction & Management Fund Utilization",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
     "official_status": "To be published",
@@ -452,6 +512,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words."
       }
     ]
   },
@@ -487,7 +552,7 @@
   },
   {
     "id": "ts-bid-results",
-    "document": "Bid Results (civil works, goods and services, consulting services)",
+    "document": "Bid Results (Civil Works, Goods & Services, Consulting Services)",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
     "official_status": "To be published",
@@ -512,12 +577,17 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words."
       }
     ]
   },
   {
     "id": "ts-sef",
-    "document": "Special Education Fund (SEF) Utilisation",
+    "document": "Special Education Fund (SEF) Utilization",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
     "official_status": "To be published",
@@ -542,6 +612,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Document wording changed to the official page's exact words."
       }
     ]
   },
@@ -562,7 +637,7 @@
       }
     ],
     "status": "needs-review",
-    "note": "The official page says: \"FDP Form 12: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". A person must check that the link opens the right document.",
+    "note": "The official page says: \"FDP Form 12: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". The file opened: it has Gumaca reports for all four quarters listed. A person must check the contents.",
     "history": [
       {
         "date": "2026-11-18",
@@ -578,6 +653,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Opened the linked file or files in a browser; Gumaca, title and year match the label. Figures inside were not checked. Note updated."
       }
     ]
   },
