@@ -188,14 +188,19 @@
     "source_label": "Municipal Civil Registrar page",
     "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
+    "status": "needs-review",
     "link_status": "not-tested",
-    "note": null,
+    "note": "A person must check that the forms open and are still the ones the office uses.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -213,14 +218,19 @@
     "source_label": "PESO page",
     "source_url": "https://gumaca.gov.ph/peso-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
+    "status": "needs-review",
     "link_status": "not-tested",
-    "note": null,
+    "note": "A person must check that the forms open and are still the ones the office uses.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -238,14 +248,19 @@
     "source_label": "MSWDO page",
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
+    "status": "needs-review",
     "link_status": "not-tested",
-    "note": null,
+    "note": "A person must check that the form opens and is still the one the office uses.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },

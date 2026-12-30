@@ -52,8 +52,8 @@
     "source_label": "Office of the Vice Mayor page",
     "source_url": "https://gumaca.gov.ph/vice-mayor-gumaca/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": "The official page states that office staff and service listings will be published as they become available, and gives no direct phone or email.",
+    "status": "needs-review",
+    "note": "The official page states that office staff and service listings will be published as they become available, and gives no direct phone or email. A person must check the Vice Mayor's name and the office location.",
     "history": [
       {
         "date": "2026-11-18",
@@ -64,6 +64,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -384,8 +389,8 @@
     "source_label": "Municipal Disaster Risk Reduction and Management Office (KALASAG) page",
     "source_url": "https://gumaca.gov.ph/kalasag-mdrrmo-gumaca/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": "Works with the national Office of Civil Defense and the Quezon Provincial DRRMO, per the official page.",
+    "status": "needs-review",
+    "note": "Works with the national Office of Civil Defense and the Quezon Provincial DRRMO, per the official page. A person must check that each phone number still reaches this office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -396,6 +401,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },

@@ -7,7 +7,7 @@
   ],
   "retrieved": "2026-12-30",
   "status": "needs-review",
-  "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+  "note": "An agent compared names, codes and census counts with the PSA on 2026-12-30; a person must still confirm them. PSA pages used: codes https://psa.gov.ph/classification/psgc/barangays/0405619000, 2024 census https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. PSA's 2020 file marks the same 8 town proper (poblacion) barangays as this list. The municipal town profile says nine but does not name them: https://gumaca.gov.ph/town-profile/. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
   "sources": [
     {
       "what": "boundaries and codes",
@@ -20,14 +20,14 @@
       "url": "https://github.com/faeldon/philippines-json-maps"
     },
     {
-      "what": "2015 and 2020 population",
-      "org": "PSA census, via PhilAtlas",
-      "url": "https://www.philatlas.com/luzon/r04a/quezon/gumaca.html"
+      "what": "2015, 2020 and 2024 population",
+      "org": "Philippine Statistics Authority (PSA)",
+      "url": "https://psa.gov.ph/statistics/population-and-housing"
     },
     {
       "what": "town proper list",
-      "org": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gumaca"
+      "org": "PSA 2020 census file for CALABARZON",
+      "url": "https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president"
     },
     {
       "what": "fort location",
@@ -41,6 +41,7 @@
       "psgc": "0405619001",
       "name": "Adia Bitaog",
       "poblacion": false,
+      "population_2024": 307,
       "population_2020": 289,
       "population_2015": 398,
       "area_km2": 0.63,
@@ -55,7 +56,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -66,6 +67,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -74,6 +80,7 @@
       "psgc": "0405619002",
       "name": "Anonangin",
       "poblacion": false,
+      "population_2024": 563,
       "population_2020": 513,
       "population_2015": 654,
       "area_km2": 6.23,
@@ -87,7 +94,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -98,6 +105,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -106,6 +118,7 @@
       "psgc": "0405619003",
       "name": "Bagong Buhay",
       "poblacion": true,
+      "population_2024": 959,
       "population_2020": 1140,
       "population_2015": 1226,
       "area_km2": 0.05,
@@ -121,7 +134,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -132,6 +145,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -140,6 +158,7 @@
       "psgc": "0405619004",
       "name": "Bamban",
       "poblacion": false,
+      "population_2024": 2166,
       "population_2020": 2146,
       "population_2015": 2277,
       "area_km2": 4.03,
@@ -157,7 +176,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -168,6 +187,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -176,6 +200,7 @@
       "psgc": "0405619006",
       "name": "Bantad",
       "poblacion": false,
+      "population_2024": 432,
       "population_2020": 418,
       "population_2015": 528,
       "area_km2": 5.02,
@@ -192,7 +217,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -203,6 +228,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -211,6 +241,7 @@
       "psgc": "0405619007",
       "name": "Batong Dalig",
       "poblacion": false,
+      "population_2024": 296,
       "population_2020": 302,
       "population_2015": 277,
       "area_km2": 4.07,
@@ -229,7 +260,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -240,6 +271,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -248,6 +284,7 @@
       "psgc": "0405619008",
       "name": "Biga",
       "poblacion": false,
+      "population_2024": 952,
       "population_2020": 952,
       "population_2015": 911,
       "area_km2": 9.73,
@@ -266,7 +303,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -277,6 +314,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -285,6 +327,7 @@
       "psgc": "0405619009",
       "name": "Binambang",
       "poblacion": false,
+      "population_2024": 1150,
       "population_2020": 1042,
       "population_2015": 1056,
       "area_km2": 1.56,
@@ -298,7 +341,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -309,6 +352,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -317,6 +365,7 @@
       "psgc": "0405619010",
       "name": "Buensuceso",
       "poblacion": false,
+      "population_2024": 4419,
       "population_2020": 4507,
       "population_2015": 4622,
       "area_km2": 2.12,
@@ -334,7 +383,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -345,6 +394,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -353,6 +407,7 @@
       "psgc": "0405619011",
       "name": "Bungahan",
       "poblacion": false,
+      "population_2024": 238,
       "population_2020": 247,
       "population_2015": 242,
       "area_km2": 2.58,
@@ -367,7 +422,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -378,6 +433,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -386,6 +446,7 @@
       "psgc": "0405619012",
       "name": "Butaguin",
       "poblacion": false,
+      "population_2024": 842,
       "population_2020": 832,
       "population_2015": 766,
       "area_km2": 4.02,
@@ -405,7 +466,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -416,6 +477,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -424,6 +490,7 @@
       "psgc": "0405619013",
       "name": "Calumangin",
       "poblacion": false,
+      "population_2024": 2118,
       "population_2020": 2172,
       "population_2015": 2275,
       "area_km2": 1.57,
@@ -436,7 +503,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -447,6 +514,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -455,6 +527,7 @@
       "psgc": "0405619014",
       "name": "Camohaguin",
       "poblacion": false,
+      "population_2024": 4467,
       "population_2020": 4249,
       "population_2015": 4130,
       "area_km2": 5.04,
@@ -469,7 +542,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -480,6 +553,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -488,6 +566,7 @@
       "psgc": "0405619015",
       "name": "Casasahan Ibaba",
       "poblacion": false,
+      "population_2024": 477,
       "population_2020": 442,
       "population_2015": 538,
       "area_km2": 1.73,
@@ -500,7 +579,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -511,6 +590,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -519,6 +603,7 @@
       "psgc": "0405619016",
       "name": "Casasahan Ilaya",
       "poblacion": false,
+      "population_2024": 400,
       "population_2020": 285,
       "population_2015": 443,
       "area_km2": 0.81,
@@ -532,7 +617,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -543,6 +628,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -551,6 +641,7 @@
       "psgc": "0405619017",
       "name": "Cawayan",
       "poblacion": false,
+      "population_2024": 202,
       "population_2020": 227,
       "population_2015": 260,
       "area_km2": 3.61,
@@ -566,7 +657,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -577,6 +668,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -585,6 +681,7 @@
       "psgc": "0405619018",
       "name": "Gayagayaan",
       "poblacion": false,
+      "population_2024": 421,
       "population_2020": 423,
       "population_2015": 476,
       "area_km2": 8.68,
@@ -600,7 +697,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -611,6 +708,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -619,6 +721,7 @@
       "psgc": "0405619019",
       "name": "Gitnang Barrio",
       "poblacion": false,
+      "population_2024": 718,
       "population_2020": 703,
       "population_2015": 816,
       "area_km2": 3.58,
@@ -633,7 +736,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -644,6 +747,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -652,6 +760,7 @@
       "psgc": "0405619023",
       "name": "Hagakhakin",
       "poblacion": false,
+      "population_2024": 1880,
       "population_2020": 1776,
       "population_2015": 1785,
       "area_km2": 3.02,
@@ -667,7 +776,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -678,6 +787,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -686,6 +800,7 @@
       "psgc": "0405619020",
       "name": "Hardinan",
       "poblacion": false,
+      "population_2024": 174,
       "population_2020": 177,
       "population_2015": 303,
       "area_km2": 2.31,
@@ -701,7 +816,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -712,6 +827,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -720,6 +840,7 @@
       "psgc": "0405619021",
       "name": "Inaclagan",
       "poblacion": false,
+      "population_2024": 1931,
       "population_2020": 1959,
       "population_2015": 1942,
       "area_km2": 4.9,
@@ -734,7 +855,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -745,6 +866,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -753,6 +879,7 @@
       "psgc": "0405619022",
       "name": "Inagbuhan Ilaya",
       "poblacion": false,
+      "population_2024": 343,
       "population_2020": 175,
       "population_2015": 251,
       "area_km2": 2.86,
@@ -768,7 +895,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -779,6 +906,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -787,6 +919,7 @@
       "psgc": "0405619024",
       "name": "Labnig",
       "poblacion": false,
+      "population_2024": 760,
       "population_2020": 745,
       "population_2015": 729,
       "area_km2": 5.1,
@@ -803,7 +936,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -814,6 +947,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -822,6 +960,7 @@
       "psgc": "0405619025",
       "name": "Laguna",
       "poblacion": false,
+      "population_2024": 429,
       "population_2020": 550,
       "population_2015": 483,
       "area_km2": 1.29,
@@ -837,7 +976,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -848,6 +987,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -856,6 +1000,7 @@
       "psgc": "0405619060",
       "name": "Lagyo",
       "poblacion": false,
+      "population_2024": 1946,
       "population_2020": 2079,
       "population_2015": 2025,
       "area_km2": 1.12,
@@ -869,7 +1014,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -880,6 +1025,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -888,6 +1038,7 @@
       "psgc": "0405619026",
       "name": "Mabini",
       "poblacion": true,
+      "population_2024": 2181,
       "population_2020": 2227,
       "population_2015": 2224,
       "area_km2": 0.35,
@@ -904,7 +1055,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -915,6 +1066,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -923,6 +1079,7 @@
       "psgc": "0405619027",
       "name": "Mabunga",
       "poblacion": false,
+      "population_2024": 419,
       "population_2020": 406,
       "population_2015": 468,
       "area_km2": 3.61,
@@ -938,7 +1095,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -949,6 +1106,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -957,6 +1119,7 @@
       "psgc": "0405619028",
       "name": "Malabtog",
       "poblacion": false,
+      "population_2024": 401,
       "population_2020": 308,
       "population_2015": 305,
       "area_km2": 5.47,
@@ -973,7 +1136,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -984,6 +1147,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -992,6 +1160,7 @@
       "psgc": "0405619029",
       "name": "Manlayaan",
       "poblacion": false,
+      "population_2024": 1029,
       "population_2020": 853,
       "population_2015": 717,
       "area_km2": 2.06,
@@ -1009,7 +1178,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1020,14 +1189,20 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
     {
       "id": "barangay-marcelo-h-del-pilar",
       "psgc": "0405619030",
-      "name": "Marcelo H. del Pilar",
+      "name": "Marcelo H. Del Pilar",
       "poblacion": false,
+      "population_2024": 213,
       "population_2020": 198,
       "population_2015": 211,
       "area_km2": 2.77,
@@ -1041,20 +1216,26 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the PSGC code and 2015 and 2020 counts matched the PSA, and the name was changed to PSA's capitals: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
           "by": "brand-agent",
           "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table. Name changed from \"Marcelo H. del Pilar\" to PSA's \"Marcelo H. Del Pilar\". PSGC code and 2015 and 2020 counts matched PSA; links added to the note."
         }
       ]
     },
     {
       "id": "barangay-mataas-na-bundok",
       "psgc": "0405619031",
-      "name": "Mataas na Bundok",
+      "name": "Mataas Na Bundok",
       "poblacion": false,
+      "population_2024": 195,
       "population_2020": 190,
       "population_2015": 227,
       "area_km2": 3.98,
@@ -1072,12 +1253,17 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the PSGC code and 2015 and 2020 counts matched the PSA, and the name was changed to PSA's capitals: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
           "by": "brand-agent",
           "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table. Name changed from \"Mataas na Bundok\" to PSA's \"Mataas Na Bundok\". PSGC code and 2015 and 2020 counts matched PSA; links added to the note."
         }
       ]
     },
@@ -1086,6 +1272,7 @@
       "psgc": "0405619032",
       "name": "Maunlad",
       "poblacion": true,
+      "population_2024": 641,
       "population_2020": 689,
       "population_2015": 785,
       "area_km2": 0.05,
@@ -1102,7 +1289,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1113,6 +1300,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1121,6 +1313,7 @@
       "psgc": "0405619033",
       "name": "Pagsabangan",
       "poblacion": false,
+      "population_2024": 516,
       "population_2020": 536,
       "population_2015": 628,
       "area_km2": 5.84,
@@ -1136,7 +1329,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1147,6 +1340,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1155,6 +1353,7 @@
       "psgc": "0405619034",
       "name": "Panikihan",
       "poblacion": false,
+      "population_2024": 2440,
       "population_2020": 2328,
       "population_2015": 2294,
       "area_km2": 4.61,
@@ -1170,7 +1369,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1181,6 +1380,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1189,6 +1393,7 @@
       "psgc": "0405619035",
       "name": "Peñafrancia",
       "poblacion": true,
+      "population_2024": 1094,
       "population_2020": 1277,
       "population_2015": 1272,
       "area_km2": 0.06,
@@ -1204,7 +1409,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1215,6 +1420,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1223,6 +1433,7 @@
       "psgc": "0405619036",
       "name": "Pipisik",
       "poblacion": true,
+      "population_2024": 729,
       "population_2020": 742,
       "population_2015": 811,
       "area_km2": 0.04,
@@ -1238,7 +1449,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1249,6 +1460,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1257,6 +1473,7 @@
       "psgc": "0405619037",
       "name": "Progreso",
       "poblacion": false,
+      "population_2024": 3508,
       "population_2020": 3535,
       "population_2015": 3465,
       "area_km2": 3.22,
@@ -1275,7 +1492,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1286,6 +1503,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1294,6 +1516,7 @@
       "psgc": "0405619038",
       "name": "Rizal",
       "poblacion": true,
+      "population_2024": 873,
       "population_2020": 943,
       "population_2015": 1186,
       "area_km2": 0.04,
@@ -1309,7 +1532,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1320,6 +1543,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1328,6 +1556,7 @@
       "psgc": "0405619039",
       "name": "Rosario",
       "poblacion": false,
+      "population_2024": 6503,
       "population_2020": 6477,
       "population_2015": 6208,
       "area_km2": 2.17,
@@ -1342,7 +1571,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1353,6 +1582,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1361,6 +1595,7 @@
       "psgc": "0405619040",
       "name": "San Agustin",
       "poblacion": false,
+      "population_2024": 166,
       "population_2020": 196,
       "population_2015": 179,
       "area_km2": 1.48,
@@ -1377,7 +1612,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1388,6 +1623,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1396,6 +1636,7 @@
       "psgc": "0405619058",
       "name": "San Diego (Bukid)",
       "poblacion": false,
+      "population_2024": 363,
       "population_2020": 373,
       "population_2015": 463,
       "area_km2": 6.01,
@@ -1413,12 +1654,17 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. PSA writes this name as \"San Diego\"; the brackets are ours, to tell the two San Diego barangays apart. On 2026-12-30 the PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
           "by": "brand-agent",
           "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table. Name kept; the note explains our brackets. PSGC code and 2015 and 2020 counts matched PSA; links added to the note."
         }
       ]
     },
@@ -1427,6 +1673,7 @@
       "psgc": "0405619041",
       "name": "San Diego (Poblacion)",
       "poblacion": true,
+      "population_2024": 899,
       "population_2020": 877,
       "population_2015": 1136,
       "area_km2": 0.07,
@@ -1443,12 +1690,17 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. PSA writes this name as \"San Diego Poblacion\"; the brackets are ours, to tell the two San Diego barangays apart. On 2026-12-30 the PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
           "by": "brand-agent",
           "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table. Name kept; the note explains our brackets. PSGC code and 2015 and 2020 counts matched PSA; links added to the note."
         }
       ]
     },
@@ -1457,6 +1709,7 @@
       "psgc": "0405619042",
       "name": "San Isidro Kanluran",
       "poblacion": false,
+      "population_2024": 240,
       "population_2020": 215,
       "population_2015": 206,
       "area_km2": 3.91,
@@ -1473,7 +1726,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1484,6 +1737,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1492,6 +1750,7 @@
       "psgc": "0405619043",
       "name": "San Isidro Silangan",
       "poblacion": false,
+      "population_2024": 82,
       "population_2020": 102,
       "population_2015": 252,
       "area_km2": 3.83,
@@ -1508,7 +1767,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1519,14 +1778,20 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
     {
       "id": "barangay-san-juan-de-jesus",
       "psgc": "0405619044",
-      "name": "San Juan de Jesus",
+      "name": "San Juan De Jesus",
       "poblacion": false,
+      "population_2024": 350,
       "population_2020": 328,
       "population_2015": 293,
       "area_km2": 0.87,
@@ -1542,12 +1807,17 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the PSGC code and 2015 and 2020 counts matched the PSA, and the name was changed to PSA's capitals: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
           "by": "brand-agent",
           "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table. Name changed from \"San Juan de Jesus\" to PSA's \"San Juan De Jesus\". PSGC code and 2015 and 2020 counts matched PSA; links added to the note."
         }
       ]
     },
@@ -1556,6 +1826,7 @@
       "psgc": "0405619045",
       "name": "San Vicente",
       "poblacion": false,
+      "population_2024": 2982,
       "population_2020": 2651,
       "population_2015": 2900,
       "area_km2": 8.82,
@@ -1573,7 +1844,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1584,6 +1855,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1592,6 +1868,7 @@
       "psgc": "0405619046",
       "name": "Sastre",
       "poblacion": false,
+      "population_2024": 1159,
       "population_2020": 1103,
       "population_2015": 930,
       "area_km2": 2.58,
@@ -1609,7 +1886,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1620,6 +1897,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1628,6 +1910,7 @@
       "psgc": "0405619047",
       "name": "Tabing Dagat",
       "poblacion": true,
+      "population_2024": 2818,
       "population_2020": 2867,
       "population_2015": 2924,
       "area_km2": 0.1,
@@ -1642,7 +1925,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1653,6 +1936,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1661,6 +1949,7 @@
       "psgc": "0405619048",
       "name": "Tumayan",
       "poblacion": false,
+      "population_2024": 240,
       "population_2020": 272,
       "population_2015": 456,
       "area_km2": 3.32,
@@ -1677,7 +1966,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1688,6 +1977,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1696,6 +1990,7 @@
       "psgc": "0405619049",
       "name": "Villa Arcaya",
       "poblacion": false,
+      "population_2024": 2170,
       "population_2020": 2091,
       "population_2015": 2137,
       "area_km2": 2.3,
@@ -1710,7 +2005,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1721,6 +2016,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1729,6 +2029,7 @@
       "psgc": "0405619050",
       "name": "Villa Bota",
       "poblacion": false,
+      "population_2024": 3163,
       "population_2020": 3093,
       "population_2015": 2835,
       "area_km2": 4.16,
@@ -1745,7 +2046,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1756,6 +2057,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1764,6 +2070,7 @@
       "psgc": "0405619051",
       "name": "Villa Fuerte",
       "poblacion": false,
+      "population_2024": 654,
       "population_2020": 664,
       "population_2015": 815,
       "area_km2": 6.52,
@@ -1779,7 +2086,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1790,6 +2097,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1798,6 +2110,7 @@
       "psgc": "0405619055",
       "name": "Villa M. Principe",
       "poblacion": false,
+      "population_2024": 736,
       "population_2020": 757,
       "population_2015": 720,
       "area_km2": 2.78,
@@ -1815,7 +2128,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1826,6 +2139,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1834,6 +2152,7 @@
       "psgc": "0405619052",
       "name": "Villa Mendoza",
       "poblacion": false,
+      "population_2024": 290,
       "population_2020": 222,
       "population_2015": 209,
       "area_km2": 1.42,
@@ -1847,7 +2166,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1858,6 +2177,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1866,6 +2190,7 @@
       "psgc": "0405619059",
       "name": "Villa Nava",
       "poblacion": false,
+      "population_2024": 3235,
       "population_2020": 3462,
       "population_2015": 3503,
       "area_km2": 0.85,
@@ -1883,7 +2208,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1894,6 +2219,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1902,6 +2232,7 @@
       "psgc": "0405619053",
       "name": "Villa Padua",
       "poblacion": false,
+      "population_2024": 2335,
       "population_2020": 2399,
       "population_2015": 2341,
       "area_km2": 7.15,
@@ -1920,7 +2251,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1931,6 +2262,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1939,6 +2275,7 @@
       "psgc": "0405619054",
       "name": "Villa Perez",
       "poblacion": false,
+      "population_2024": 743,
       "population_2020": 703,
       "population_2015": 819,
       "area_km2": 2.33,
@@ -1955,7 +2292,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -1966,6 +2303,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -1974,6 +2316,7 @@
       "psgc": "0405619056",
       "name": "Villa Tañada",
       "poblacion": false,
+      "population_2024": 121,
       "population_2020": 151,
       "population_2015": 194,
       "area_km2": 3.53,
@@ -1989,7 +2332,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -2000,6 +2343,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     },
@@ -2008,6 +2356,7 @@
       "psgc": "0405619057",
       "name": "Villa Victoria",
       "poblacion": false,
+      "population_2024": 376,
       "population_2020": 357,
       "population_2015": 351,
       "area_km2": 3.21,
@@ -2023,7 +2372,7 @@
       "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
       "retrieved": "2026-12-30",
       "status": "needs-review",
-      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. A person must still confirm them.",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town. On 2026-12-30 the name, PSGC code and 2015 and 2020 counts matched the PSA: PSGC https://psa.gov.ph/classification/psgc/barangays/0405619000, 2020 census https://psa.gov.ph/content/2020-census-population-and-housing-2020-cph-population-counts-declared-official-president, 2015 census https://psa.gov.ph/content/highlights-philippine-population-2015-census-population. The 2024 count was copied on 2026-12-30 from PSA's 2024 census (POPCEN) table by barangay: https://psa.gov.ph/content/2024-census-population-popcen-population-counts-declared-official-president. A person must still confirm them.",
       "history": [
         {
           "date": "2026-12-30",
@@ -2034,6 +2383,11 @@
           "date": "2026-12-30",
           "by": "data-agent",
           "change": "Compared name, PSGC code and 2015 and 2020 population with PSA pages and files; all matched. PSA links added to the note. No facts changed."
+        },
+        {
+          "date": "2026-12-30",
+          "by": "data-agent",
+          "change": "Added the 2024 population, joined by PSGC code from PSA's 2024 census table."
         }
       ]
     }

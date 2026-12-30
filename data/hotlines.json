@@ -11,8 +11,8 @@
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": "The same mobile number is listed for Gumaca MDRRMO on the Quezon Provincial Government hotlines page.",
+    "status": "needs-review",
+    "note": "The same mobile number is listed for Gumaca MDRRMO on the Quezon Provincial Government hotlines page. A person must call to check that each number still reaches this office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -23,6 +23,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -38,8 +43,8 @@
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must call to check that each number still reaches this office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -50,6 +55,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -93,8 +103,8 @@
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must call to check that this number still reaches the office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -105,6 +115,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -119,8 +134,8 @@
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must call to check that this number still reaches the office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -131,6 +146,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -145,8 +165,8 @@
     "source_label": "Emergency Hotlines page",
     "source_url": "https://gumaca.gov.ph/emergency-hotlines/",
     "retrieved": "2026-12-30",
-    "status": "verified",
-    "note": "A provincial hospital, not a municipal office.",
+    "status": "needs-review",
+    "note": "A provincial hospital, not a municipal office. A person must call to check that this number still reaches the office.",
     "history": [
       {
         "date": "2026-11-18",
@@ -157,6 +177,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Rechecked, no change"
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
