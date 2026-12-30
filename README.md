@@ -8,18 +8,19 @@ An independent, community-maintained civic information portal for the **Municipa
 
 The official website publishes a lot, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, what to bring, or which number to call has to open several pages. Better Gumaca puts those facts in one searchable place, shows the source and last-checked date for each one, and says plainly what has not been published yet.
 
-**Status: Phase 1 complete, not deployed.** Nothing has been published, no domain registered, no pull request opened, and nobody contacted.
+**Status: work in progress, not deployed.** Most records are marked `needs-review`: they were copied from official pages and still need a person to compare them with the source.
 
-## What is in it (checked 2026-11-18)
+## What is in it (updated 2026-12-30)
 
 | Section | Records | Notes |
 | --- | --- | --- |
-| Services | 14 | 6 with exact fees, processing times and requirements; 5 charter-level entries linking to PDFs not yet transcribed |
-| Offices | 14 | Heads, locations, hours, phones, emails. Includes two offices missing from the official directory page |
-| Hotlines | 6 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital |
+| Services | 31 | Copied from office pages. Civil Registrar and Rural Health Unit services are not listed individually yet, because their Citizen's Charter links do not open |
+| Offices | 17 | Heads, locations, hours, phones, emails |
+| Officials | 12 | Mayor, vice mayor and Sangguniang Bayan |
+| Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
 | Transparency | 20 | Every mandated disclosure category, with the status the Municipality itself reports |
 | Documents | 10 | Citizen's Charters and downloadable forms |
-| Ordinances | 4 | From the UP Law Center register, which lists 129 Gumaca issuances in total |
+| Ordinances | 118 | Ordinances and resolutions, from the 122 Gumaca issuances in the UP Law Center register |
 | Known issues | 7 | Broken links and gaps found on the official site |
 
 ### Two findings worth knowing
@@ -73,8 +74,8 @@ dist/        Build output (not committed)
 - **Nothing is invented.** No official, fee, processing time, date, contact detail or barangay detail appears unless a cited source states it.
 - Only verified fields are published. Charter PDFs that have not been read are linked, never summarised from guesswork.
 - **"Not found" is not "does not exist."** The Assessor's Charter is marked `not-found` with a note saying the page states it is pending upload.
-- Conflicts are shown, not resolved silently. The BFP landline is published exactly as the official page prints it, flagged `needs-review` because it has one digit more than the other landlines.
-- Paraphrased titles are never published as if exact: 125 of the 129 register ordinances were left out for this reason.
+- Conflicts are shown, not resolved silently. The two offices that list pre-marriage counseling give different fees, and both records say so.
+- Paraphrased titles are never published as if exact.
 
 Statuses are `verified`, `needs-review`, `outdated` and `not-found`. `npm run validate` enforces that every `needs-review` and `not-found` record explains itself.
 
