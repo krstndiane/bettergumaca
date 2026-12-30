@@ -45,7 +45,16 @@
       var shown = 0;
       items.forEach(function (li) {
         var ok = tokens.every(function (t) { return (li.getAttribute('data-search') || '').indexOf(t) > -1; });
-        selects.forEach(function (s) { if (ok && s.value) ok = (li.getAttribute('data-' + s.getAttribute('data-filter-select')) || '') === s.value; });
+        selects.forEach(function (s) {
+          if (!ok || !s.value) return;
+          var raw = li.getAttribute('data-' + s.getAttribute('data-filter-select')) || '';
+          if (s.hasAttribute('data-filter-array')) {
+            try {
+              var values = JSON.parse(raw);
+              ok = Array.isArray(values) && values.indexOf(s.value) > -1;
+            } catch (e) { ok = false; }
+          } else ok = raw === s.value;
+        });
         li.hidden = !ok;
         if (ok) shown++;
       });

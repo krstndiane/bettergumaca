@@ -10,6 +10,94 @@ const BASE = ('/' + (process.env.BASE_PATH || '/').replace(/^\/+|\/+$/g, '') + '
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/+$/, '');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
 
+function loadTricycleList() {
+  if (process.env.TRICYCLE_LIST_FILE === undefined) return [];
+  const configured = process.env.TRICYCLE_LIST_FILE;
+  if (!configured.trim()) throw new Error('TRICYCLE_LIST_FILE.path: must not be empty');
+  const repoRoots = [path.resolve(ROOT), fs.realpathSync(ROOT)];
+  const insideRepo = (candidate) => {
+    return repoRoots.some((repoRoot) => {
+      const relative = path.relative(repoRoot, candidate);
+      return relative === '' || (relative !== '..' && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative));
+    });
+  };
+  const realpathForCheck = (candidate) => {
+    let ancestor = candidate;
+    const suffix = [];
+    while (!fs.existsSync(ancestor)) {
+      const parent = path.dirname(ancestor);
+      if (parent === ancestor) return candidate;
+      suffix.unshift(path.basename(ancestor));
+      ancestor = parent;
+    }
+    try { return path.join(fs.realpathSync(ancestor), ...suffix); } catch { return candidate; }
+  };
+  const file = path.resolve(ROOT, configured);
+  if (insideRepo(file) || insideRepo(realpathForCheck(file))) throw new Error('TRICYCLE_LIST_FILE.path: must be outside the repository');
+  let realFile;
+  let contents;
+  try {
+    realFile = fs.realpathSync(file);
+    if (insideRepo(realFile)) throw new Error('TRICYCLE_LIST_FILE.path: must be outside the repository');
+    if (!fs.statSync(realFile).isFile()) throw new Error('TRICYCLE_LIST_FILE.path: must name a file');
+    contents = fs.readFileSync(realFile, 'utf8');
+  } catch (error) {
+    if (error.message.startsWith('TRICYCLE_LIST_FILE.')) throw error;
+    throw new Error('TRICYCLE_LIST_FILE.path: file is missing or unreadable');
+  }
+  let rows;
+  try {
+    rows = JSON.parse(contents);
+  } catch {
+    throw new Error('TRICYCLE_LIST_FILE.json: invalid JSON');
+  }
+  if (!Array.isArray(rows)) throw new Error('TRICYCLE_LIST_FILE.root: expected an array');
+
+  const allowed = new Set(['id', 'role', 'display_name', 'phone', 'toda', 'body_number', 'parking_spot', 'barangays', 'days', 'hours_from', 'hours_to', 'night_trips', 'contact_by', 'consent_date', 'last_confirmed']);
+  const required = ['id', 'role', 'display_name', 'phone', 'toda', 'parking_spot', 'barangays', 'days', 'hours_from', 'hours_to', 'night_trips', 'contact_by', 'consent_date', 'last_confirmed'];
+  const errors = [];
+  const seenIds = new Set();
+  const addError = (position, field, reason) => errors.push(`tricycles[${position}].${field}: ${reason}`);
+  const nonEmptyString = (value) => typeof value === 'string' && value.trim().length > 0;
+  const validDate = (value) => nonEmptyString(value) && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T00:00:00Z`)) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
+  rows.forEach((row, index) => {
+    const position = index + 1;
+    if (!row || typeof row !== 'object' || Array.isArray(row)) {
+      addError(position, 'record', 'must be an object');
+      return;
+    }
+    if (Object.keys(row).some((field) => !allowed.has(field))) addError(position, 'unknown field', 'is not allowed');
+    for (const field of required) {
+      if (!Object.hasOwn(row, field)) addError(position, field, 'is required');
+    }
+    if (!nonEmptyString(row.id) || !/^tricycle-\d{3,}$/.test(row.id)) addError(position, 'id', 'must be a non-identifying tricycle-NNN id');
+    else if (seenIds.has(row.id)) addError(position, 'id', 'must be unique');
+    else seenIds.add(row.id);
+    if (!['driver', 'dispatcher'].includes(row.role)) addError(position, 'role', 'must be driver or dispatcher');
+    for (const field of ['display_name', 'toda', 'parking_spot']) {
+      if (!nonEmptyString(row[field])) addError(position, field, 'must be a non-empty string');
+    }
+    const digits = typeof row.phone === 'string' ? row.phone.replace(/\D/g, '') : '';
+    if (!nonEmptyString(row.phone) || !/^[+()\d .-]+$/.test(row.phone) || digits.length < 7 || digits.length > 15) addError(position, 'phone', 'must be a phone number');
+    if (row.role === 'driver') {
+      if (!nonEmptyString(row.body_number)) addError(position, 'body_number', 'is required for drivers');
+    } else if (row.role === 'dispatcher' && Object.hasOwn(row, 'body_number')) addError(position, 'body_number', 'is allowed for drivers only');
+    for (const field of ['barangays', 'days']) {
+      if (!Array.isArray(row[field]) || row[field].length === 0 || row[field].some((value) => !nonEmptyString(value))) addError(position, field, 'must be a non-empty list of strings');
+    }
+    for (const field of ['hours_from', 'hours_to']) {
+      if (!nonEmptyString(row[field]) || !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(row[field])) addError(position, field, 'must use HH:MM');
+    }
+    if (typeof row.night_trips !== 'boolean') addError(position, 'night_trips', 'must be true or false');
+    if (!['call', 'text', 'both'].includes(row.contact_by)) addError(position, 'contact_by', 'must be call, text or both');
+    for (const field of ['consent_date', 'last_confirmed']) {
+      if (!validDate(row[field])) addError(position, field, 'must be a real date in YYYY-MM-DD format');
+    }
+  });
+  if (errors.length) throw new Error(errors.join('\n'));
+  return rows;
+}
+
 const site = read('data/site.json');
 const i18n = read('src/i18n.json');
 const EN = i18n.en;
@@ -21,6 +109,7 @@ const transparency = read('data/transparency.json');
 const ordinances = read('data/ordinances.json');
 const officials = read('data/officials.json');
 const projects = read('data/projects.json');
+const tricycles = loadTricycleList();
 const issues = read('data/site-issues.json');
 const updates = read('data/updates.json');
 const tasks = read('data/tasks.json');
@@ -34,6 +123,7 @@ const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-PH', { 
 const today = new Date();
 const daysSince = (d) => Math.floor((today - new Date(d + 'T00:00:00Z')) / 86400000);
 const tel = (n) => { const d = n.replace(/\D/g, ''); return 'tel:+63' + (d.startsWith('63') ? d.slice(2) : d.replace(/^0/, '')); };
+const sms = (n) => { const d = n.replace(/\D/g, ''); return 'sms:+63' + (d.startsWith('63') ? d.slice(2) : d.replace(/^0/, '')); };
 const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ''; } };
 const ext = (url, label) => `<a class="ext" href="${esc(url)}" rel="noopener noreferrer">${label}</a>`;
 
@@ -61,11 +151,11 @@ function provenance(r) {
 }
 
 /* ---------- layout ---------- */
-const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['budget/', 'nav_budget'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
+const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['budget/', 'nav_budget'], ['hotlines/', 'nav_hotlines'], ['tricycles/', 'nav_tricycles'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
 const favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23145a52'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 2 9.6A5 5 0 0 1 17 24H9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E";
 const pages = [];
 
-function layout({ p, title, desc, body, noindex }) {
+function layout({ p, title, desc, body, noindex, hideCorrectionLink = false }) {
   const full = p === '' ? `${site.name} — ${site.tagline}` : `${title} · ${site.name}`;
   const url = SITE_URL ? `${SITE_URL}/${p}` : '';
   const nav = NAV.map(([np, k]) => `<li><a href="${href(np)}"${np === p ? ' aria-current="page"' : ''}>${t(k)}</a></li>`).join('');
@@ -108,7 +198,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap">
     <p>${t('footer_about')}</p>
-    <p><a href="${href('maintain/')}">${t('footer_maintain')}</a> · <a href="${href('maintain/#corrections')}">${t('footer_report')}</a> · <a href="${href('tasks/')}">${t('footer_tasks')}</a> · <a href="${href('known-issues/')}">${t('nav_issues')}</a> · ${ext(site.official_site, 'gumaca.gov.ph')}</p>
+    <p><a href="${href('maintain/')}">${t('footer_maintain')}</a>${hideCorrectionLink ? '' : ` · <a href="${href('maintain/#corrections')}">${t('footer_report')}</a>`} · <a href="${href('tasks/')}">${t('footer_tasks')}</a> · <a href="${href('known-issues/')}">${t('nav_issues')}</a> · ${ext(site.official_site, 'gumaca.gov.ph')}</p>
     <p class="small">${t('no_tracking')}</p>
   </div>
 </footer>
@@ -119,8 +209,8 @@ ${body}
 
 /* ---------- filters ---------- */
 function filterBar(id, selects = []) {
-  const sel = selects.map((s) => `<div class="field"><label for="${id}-${s.attr}">${esc(s.label)}</label>
-<select id="${id}-${s.attr}" data-filter-select="${s.attr}"><option value="">${EN.filter_all}</option>${[...new Set(s.options)].filter(Boolean).sort().map((o) => `<option>${esc(o)}</option>`).join('')}</select></div>`).join('');
+  const sel = selects.map((s) => `<div class="field"><label for="${id}-${s.attr}">${s.labelKey ? t(s.labelKey) : esc(s.label)}</label>
+<select id="${id}-${s.attr}" data-filter-select="${s.attr}"${s.multiple ? ' data-filter-array' : ''}><option value="" data-i18n="filter_all">${esc(EN.filter_all)}</option>${[...new Set(s.options)].filter(Boolean).sort().map((o) => `<option>${esc(o)}</option>`).join('')}</select></div>`).join('');
   return `<div class="filters"><div class="field grow"><label for="${id}-q">${t('filter_search')}</label>
 <input id="${id}-q" type="search" data-filter-input autocomplete="off"></div>${sel}</div>
 <p class="count" role="status" aria-live="polite" data-filter-count></p>`;
@@ -140,15 +230,16 @@ const topics = [
   ['officials/', 'nav_officials', officials.length, null, 'topic_officials'],
   ['budget/', 'nav_budget', projects.length, null, 'topic_budget'],
   ['hotlines/', 'nav_hotlines', hotlines.length, 'Disaster, police, fire, health, coast guard and hospital numbers'],
+  ['tricycles/', 'nav_tricycles', tricycles.length, null, 'topic_tricycles'],
   ['transparency/', 'nav_transparency', transparency.length, 'What the Municipality must publish, and what is published so far'],
   ['documents/', 'nav_documents', documents.length, "Citizen's Charters and downloadable forms"],
   ['ordinances/', 'nav_ordinances', ordinances.length, 'Municipal ordinances filed with the UP Law Center'],
 ];
-const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
+const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : k === 'nav_tricycles' ? 'tricycles_empty_title' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee);
 layout({
   p: '', title: site.name,
-  desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents and transparency records, each with its source and the date it was checked.`,
+  desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents, transparency records and consent-based tricycle contacts.`,
   body: `<section class="hero"><div class="wrap">
 <h1>${t('hero_title')}</h1><p class="lead">${t('hero_lead')}</p>
 <form class="search" action="${href('search/')}" method="get" role="search"><label for="home-q">${t('search_label')}</label>
@@ -298,7 +389,7 @@ ${provenance(official)}</li>`;
       [t('budget_fund_source'), project.fund_source],
       [t('budget_start_date'), dateValue(project.start_date)],
       [t('budget_target_completion'), dateValue(project.target_completion)],
-      [t('budget_project_status'), project.project_status],
+      [t(/philgeps/i.test(`${project.source_org || ''} ${project.source_label || ''} ${project.source_url || ''}`) ? 'budget_notice_status' : 'budget_project_status'), project.project_status],
     ].filter(([, value]) => value !== null && value !== undefined);
     const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
     const projectLink = project.url ? `<p class="links">${ext(project.url, t('budget_project_link'))}</p>` : '';
@@ -320,7 +411,45 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
   layout({
     p: 'budget/', title: EN.budget_title,
     desc: EN.budget_lead,
-    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page"><p class="note">${t('budget_amount_note')}</p>${list}${portal}</div>`,
+    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${projects.length ? `<p class="note">${t('budget_amount_note')}</p>` : ''}${list}${portal}</div>`,
+  });
+}
+
+/* ---------- Tricycle contacts ---------- */
+{
+  addIdx(EN.tricycles_title, 'Page', 'tricycles/', 'tricycles-page', EN.tricycles_lead);
+  const roleLabels = { driver: 'tricycles_role_driver', dispatcher: 'tricycles_role_dispatcher' };
+  const contactLabels = { call: 'tricycles_contact_call', text: 'tricycles_contact_text', both: 'tricycles_contact_both' };
+  const items = tricycles.map((record) => {
+    const fields = [
+      [t('tricycles_toda'), { html: esc(record.toda) }],
+      [record.role === 'driver' ? t('tricycles_body_number') : null, record.role === 'driver' ? { html: esc(record.body_number) } : null],
+      [t('tricycles_parking_spot'), { html: esc(record.parking_spot) }],
+      [t('tricycles_barangays'), { html: esc(record.barangays.join(', ')) }],
+      [t('tricycles_days'), { html: esc(record.days.join(', ')) }],
+      [t('tricycles_hours'), { html: esc(`${record.hours_from}–${record.hours_to}`) }],
+      [t('tricycles_night_trips'), { html: t(record.night_trips ? 'tricycles_yes' : 'tricycles_no') }],
+      [t('tricycles_contact_by'), { html: t(contactLabels[record.contact_by]) }],
+    ].filter(([, value]) => value !== null && value !== undefined);
+    const facts = `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>`;
+    const links = [
+      ...(['call', 'both'].includes(record.contact_by) ? [`<a class="call" href="${tel(record.phone)}">${t('tricycles_call')}&nbsp;${esc(record.phone)}</a>`] : []),
+      ...(['text', 'both'].includes(record.contact_by) ? [`<a class="call" href="${sms(record.phone)}">${t('tricycles_text')}&nbsp;${esc(record.phone)}</a>`] : []),
+    ].join(' ');
+    const stale = daysSince(record.last_confirmed) > 90 ? `<span class="badge badge-warn">${t('due_recheck')}</span>` : '';
+    const searchText = [record.display_name, record.role, record.phone, record.toda, record.body_number, record.parking_spot, record.barangays.join(' '), record.days.join(' '), record.hours_from, record.hours_to, record.night_trips ? EN.tricycles_yes : EN.tricycles_no, record.contact_by].filter(Boolean).join(' ');
+    return `<li id="${esc(record.id)}" class="card" ${attrs(searchText, { barangays: JSON.stringify(record.barangays) })}>
+<h3>${esc(record.display_name)}</h3><p class="meta">${t(roleLabels[record.role])} ${stale}</p><p class="phones">${links}</p>${facts}
+<p class="small">${t('tricycles_consent_source')} · ${t('tricycles_last_confirmed')}: <time datetime="${esc(record.last_confirmed)}">${fmtDate(record.last_confirmed)}</time></p></li>`;
+  }).join('');
+  const empty = `<section class="empty-state" aria-labelledby="tricycles-empty-title"><h2 id="tricycles-empty-title">${t('tricycles_empty_title')}</h2><p>${t('tricycles_empty_body')}</p></section>`;
+  const list = tricycles.length ? `<div data-filter-root><h2 class="sr">${t('tricycles_list_heading')}</h2>${filterBar('tc', [{ attr: 'barangays', labelKey: 'tricycles_barangay_filter', options: tricycles.flatMap((record) => record.barangays), multiple: true }])}<ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>` : empty;
+  const removalContact = typeof site.tricycle_removal_contact === 'string' && site.tricycle_removal_contact.trim()
+    ? `<section class="callout" aria-labelledby="tricycles-removal-contact"><h2 id="tricycles-removal-contact">${t('tricycles_removal_contact_heading')}</h2><p>${esc(site.tricycle_removal_contact)}</p></section>`
+    : '';
+  layout({
+    p: 'tricycles/', title: EN.tricycles_title, desc: EN.tricycles_lead, noindex: true, hideCorrectionLink: true,
+    body: `${pageHead(t('tricycles_title'), t('tricycles_lead'))}<div class="wrap" id="tricycles-page"><p class="note">${t('tricycles_note')}</p>${list}${removalContact}</div>`,
   });
 }
 
@@ -456,7 +585,7 @@ layout({
   desc: 'What Better Gumaca is, what it is not, how its information is sourced and verified, and how it relates to the official municipal website and the BetterLGU community.',
   body: `${pageHead('About Better Gumaca')}<div class="wrap prose">
 <h2>What this is</h2>
-<p>Better Gumaca is a community-maintained guide to public information about the Municipality of Gumaca, Quezon. It collects what the Municipality already publishes — services and their fees, offices and their contact details, emergency numbers, documents — puts it in one searchable place, and shows where each fact came from and when someone last checked it.</p>
+<p>Better Gumaca is a community-maintained guide to public information about the Municipality of Gumaca, Quezon. It collects what the Municipality already publishes — services and their fees, offices and their contact details, emergency numbers, documents — puts it in one searchable place, and shows where public facts came from and when someone last checked them. The tricycle directory is the exception: drivers and TODA dispatchers appear only with signed consent, and each entry shows when it was last confirmed.</p>
 <h2>What this is not</h2>
 <ul>
 <li>It is <strong>not</strong> the official website of the Municipality of Gumaca and is not endorsed by it. The official site is ${ext(site.official_site, 'gumaca.gov.ph')}, and it is the authority on everything here.</li>
@@ -467,11 +596,12 @@ layout({
 <h2>How information is handled</h2>
 <ul>
 <li>Primary sources first: the official municipal website, then national government sources such as DILG, DBM, COA, PhilGEPS and the UP Law Center.</li>
-<li>Every record carries a source link, the issuing organisation, the date it was checked, a status and an editorial trail.</li>
+<li>Office contact details are published only when the office publishes them as a public channel. Tricycle drivers and TODA dispatchers are the exception: they are listed only with signed consent, and their details live in a separate private file.</li>
+<li>Records copied from published sources carry a source link, issuing organisation, check date, status and editorial trail. Tricycle contacts instead show that the driver or dispatcher signed consent and when the details were last confirmed.</li>
 <li>Nothing is invented. Where a source gives no date, no fee or no file, the record says so.</li>
 <li>“Not found” is kept separate from “does not exist”.</li>
 <li>Where sources disagree or something looks wrong, the record is marked <em>Needs review</em> and the problem is described rather than quietly resolved.</li>
-<li>Only verified fields are published. Charter PDFs that have not been read are linked, not summarised.</li>
+<li>Facts copied from published sources are checked before they are described as verified. Tricycle contacts are published only with signed consent and a displayed last-confirmed date. Charter PDFs that have not been read are linked, not summarised.</li>
 </ul>
 <h2>Why it exists</h2>
 <p>The official website publishes a good deal, but it is organised office by office. A resident who wants to know what a Mayor's Clearance costs, or which office to call, has to open several pages to find out. This site puts those facts in one searchable list, records the <a href="${href('known-issues/')}">broken paths</a> found along the way, and shows plainly what has not been published yet.</p>
@@ -480,7 +610,7 @@ layout({
 <h2>Languages</h2>
 <p>The interface switches between English and Filipino. Record data stays in the language of the source. The Filipino text still needs review by Filipino speakers.</p>
 <h2>Privacy</h2>
-<p>No accounts, no cookies, no ads, no analytics, and no personal data is collected. Your language choice is kept in your own browser. ${t('no_tracking')}</p>
+<p>The site does not ask visitors to submit personal information. Tricycle driver and TODA dispatcher contact details are published only with signed consent and are supplied from a separate private file at build time; that file is never stored in this repository. People listed may ask to have their details corrected or removed at any time through the private contact shown on the tricycles page when it is set. Do not send removal requests to public GitHub issues. ${t('no_tracking')}</p>
 <h2>Corrections</h2>
 <p>See <a href="${href('maintain/#corrections')}">how to report a correction</a>. For a problem with the official information itself, contact the office concerned, or the Municipality at <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a>.</p>
 </div>`,
@@ -512,7 +642,7 @@ layout({
 <h2 id="charters">Transcribing a Citizen's Charter</h2>
 <p>This is the most valuable work available. For each service in the PDF, record the name, fee, processing time, requirements and office, with the PDF as <code>source_url</code> and the page number in <code>note</code>. Copy the fee exactly, including “Free” or “None”. If a charter lists a fee range, record the range, not a midpoint. Never estimate a processing time.</p>
 <h2 id="privacy">What not to publish</h2>
-<p>Only publish contact details an office has published itself as a public channel. Do not collect or republish personal information about residents, and do not copy entire documents when a link will do.</p>
+<p>Publish office contact details only when the office itself publishes them as a public channel. The sole exception is contact details for tricycle drivers and TODA dispatchers who signed a consent form; keep that list in a separate private file, never in this repository. Do not publish home addresses, licence numbers, photos or other personal information about residents, and do not copy entire documents when a link will do. Corrections or removals from the tricycle list must use its private contact, not the public GitHub issue tracker.</p>
 <h2 id="corrections">Reporting a correction</h2>
 <p>${site.repo_url ? `${ext(`${site.repo_url.replace(/\/+$/, '')}/issues/new`, t('correction_issue_link'))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
 <h2>Open work</h2><p>See the <a href="${href('tasks/')}">research backlog</a> and the <a href="${href('known-issues/')}">known issues</a>.</p>
@@ -549,7 +679,7 @@ fs.writeFileSync(path.join(DIST, 'search-index.json'), JSON.stringify(index));
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ''}`);
 if (SITE_URL) {
-  const urls = pages.filter((x) => !x.p.endsWith('.html') && x.p !== 'search/').map((x) => `<url><loc>${SITE_URL}/${x.p}</loc><lastmod>${site.last_data_update}</lastmod></url>`).join('');
+  const urls = pages.filter((x) => !x.p.endsWith('.html') && x.p !== 'search/' && x.p !== 'tricycles/').map((x) => `<url><loc>${SITE_URL}/${x.p}</loc><lastmod>${site.last_data_update}</lastmod></url>`).join('');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
 }
 fs.writeFileSync(path.join(ROOT, 'docs/RESEARCH-BACKLOG.md'),
