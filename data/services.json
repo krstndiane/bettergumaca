@@ -634,5 +634,187 @@
         "change": "Added from the office page. The charter PDF could not be opened (404)."
       }
     ]
+  },
+  {
+    "id": "svc-oma-insurance",
+    "name": "Insurance for Crop, Animals, Boat, Farmers & Other Stakeholders (PCIC)",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "Free insurance · farmer premium Php50–Php375",
+    "processing_time": "10–15 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-boat-registration",
+    "name": "Registration of Municipal Fisherfolk / Fishing Boat",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "Php100–Php400 (by boat type)",
+    "processing_time": "5–10 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. It gives no fee for each boat type. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-artificial-insemination",
+    "name": "Artificial Insemination Services of Large Ruminant",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "2–10 minutes per step",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. The time is per step; the page gives no total time. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-animal-treatment",
+    "name": "Animal Treatment Services (Walk-In / Farm Visit)",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "20 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-anti-rabies",
+    "name": "Anti-Rabies Vaccination / Barangay Mass Vaccination",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "2–5 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-certification",
+    "name": "Issuance of Certification",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "≈ 31 minutes total",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-pre-marriage",
+    "name": "Pre-Marriage Orientation / Counseling",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "1–2 hours",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-12-30",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. The MSWDO page lists \"Pre-Marriage Orientation and Counseling (PMOC)\" with fee \"₱320\" and time \"~4–5 hours\"; confirm which applies. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added from the office page. The charter PDF could not be opened (404)."
+      }
+    ]
   }
 ]
