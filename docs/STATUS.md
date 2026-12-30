@@ -9,14 +9,14 @@ Kept by the Lead. Last updated 2026-12-30.
 | L1 | Lead | Done locally | Goes out with Diane's first push |
 | S1 | Site | Done | Merged to local `main` 2026-12-30 with Diane's approval |
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
-| D1 | Data | Checked, fixes in progress | On `data-d1-contacts`. All 11 hotline numbers matched. Approved by Diane 2026-12-30 and now being applied: remove the second PESO number, add QUEZELCO I and Gumaca Water District. Also adding HRMO, BAC and MPDC |
+| D1 | Data | Fixes done, additions to be checked | On `data-d1-contacts`: 8 hotlines, 17 offices. Merge with or after the Officials page, which a note points to |
 | D2 | Data | Part checked, part blocked | On `data-d2-charters`. Checker matched all 17 records' facts; note fixes and dead links in progress. MCRO (20) and RHU (25) wait for the PDFs |
 | D5 | Data | Lead reviewed, being checked | On `data-d5-ordinances`: 118 of 122 recorded. Diane decides on 4 entries whose titles name individuals |
 | O3 | Diane | Waiting | O2 |
 | S3, S4 | Site | Assigned | Continues on `site-s1-s2` |
 | D3 | Data | Checked, note fixes in progress | On `data-d3-officials`. All 12 names and positions matched. Whether the Castillo and Marquez seats changed after the November 2026 elections cannot be confirmed online; for Diane's reviewers |
-| D4 | Data | Ready, queued | Start when a data session is free |
-| D2b | Data | Assigned | Engineering Office charter, 12 services, on `data-d2-charters`. Added by the Lead; not one of the plan's 5 |
+| D4 | Data | Assigned | On `data-d4-national`. Search log goes under Empty searches below |
+| D2b | Data | Assigned | Engineering Office charter, 12 services, on `data-d2-charters`. Added by the Lead. The planning (32 pages) and human resources (7 pages) charters also open and are not transcribed yet |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
 | C1 | Checker | D1, D2, D3 done; D5 running | Records added or changed after a check need another one: D1 additions, D2 follow-ups, D2b, D3 notes |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
