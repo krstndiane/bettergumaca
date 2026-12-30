@@ -36,7 +36,7 @@ Each section is one JSON file. The validator stops the build when a record break
 | `services.json` | Fees, processing time, requirements | 14, of which 6 are complete | 90 days |
 | `hotlines.json` | Emergency numbers | 6 | 30 days |
 | `documents.json` | Files with a working link | 10 | 90–120 days |
-| `transparency.json` | The 20 mandated disclosure categories | 20, all "To be published" | 90–120 days |
+| `transparency.json` | The 20 mandated disclosure categories | 20; 9 published, 1 partly, 10 "To be published" on 2026-12-30 | 90–120 days |
 | `ordinances.json` | Number, exact title, dates | 4 of 129 in the UP Law Center register | To set |
 | `officials.json` (new) | Mayor, vice mayor, Sangguniang Bayan | 0 | 90 days, and after each election |
 | `projects.json` (new) | Local projects, cost, status, contractor | 0 | 90 days |
