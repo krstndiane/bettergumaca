@@ -1,6 +1,7 @@
 // Static site generator for Better Gumaca. No dependencies: Node 18+.
 // Usage: node scripts/build.mjs   (env: BASE_PATH=/repo-name/  SITE_URL=https://example.org)
 import fs from 'node:fs';
+import { buildBarangays } from './barangays.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -146,7 +147,8 @@ const staleFlag = (r) => (cadence(r) ? `<span class="badge badge-warn">${t('due_
 
 function provenance(r) {
   const trail = r.history.map((h) => `<li><time datetime="${h.date}">${h.date}</time>, ${esc(h.by)}: ${esc(h.change)}</li>`).join('');
-  return `<details class="prov"><summary>${t('source_details')}</summary><dl>
+  const citation = `<p class="small citation">${ext(r.source_url, esc(r.source_label))} · ${t('last_checked')} ${fmtDate(r.retrieved)}</p>`;
+  return `${r.id.startsWith('official-') || r.id.startsWith('project-') ? '' : citation}<details class="prov"><summary>${t('source_details')}</summary><dl>
 <dt>${t('source')}</dt><dd>${esc(r.source_org || '')}${r.source_org ? ' — ' : ''}${ext(r.source_url, esc(r.source_label))}</dd>
 <dt>${t('last_checked')}</dt><dd><time datetime="${r.retrieved}">${fmtDate(r.retrieved)}</time></dd>
 <dt>${t('status')}</dt><dd>${badge(r.status)}</dd>
@@ -154,14 +156,22 @@ function provenance(r) {
 }
 
 /* ---------- layout ---------- */
-const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['budget/', 'nav_budget'], ['hotlines/', 'nav_hotlines'], ['tricycles/', 'nav_tricycles'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
-const favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23145a52'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 2 9.6A5 5 0 0 1 17 24H9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E";
+const NAV = [
+  ['nav_services', [['services/', 'nav_services'], ['tricycles/', 'nav_tricycles']]],
+  ['nav_barangays', [['barangays/', 'nav_barangays']]],
+  ['nav_government', [['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['hotlines/', 'nav_hotlines']]],
+  ['nav_transparency', [['transparency/', 'nav_transparency'], ['budget/', 'budget_title'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances']]],
+  ['nav_about', [['about/', 'nav_about'], ['known-issues/', 'nav_issues'], ['maintain/', 'footer_maintain'], ['tasks/', 'footer_tasks']]],
+];
 const pages = [];
 
 function layout({ p, title, desc, body, noindex, hideCorrectionLink = false }) {
   const full = p === '' ? `${site.name} — ${site.tagline}` : `${title} · ${site.name}`;
   const url = SITE_URL ? `${SITE_URL}/${p}` : '';
-  const nav = NAV.map(([np, k]) => `<li><a href="${href(np)}"${np === p ? ' aria-current="page"' : ''}>${t(k)}</a></li>`).join('');
+  const navLink = ([np, k]) => `<a href="${href(np)}"${np === p ? ' aria-current="page"' : ''}>${t(k)}</a>`;
+  const nav = NAV.map(([label, links]) => links.length === 1 ? navLink(links[0]) :
+    `<details name="sections"><summary>${t(label)}</summary><div>${links.map(navLink).join('')}</div></details>`).join('');
+  const hasMap = p === '' || p.startsWith('barangays/');
   pages.push({
     p, html: `<!doctype html>
 <html lang="en">
@@ -170,7 +180,7 @@ function layout({ p, title, desc, body, noindex, hideCorrectionLink = false }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#145a52">
+<meta name="theme-color" content="#76070D">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(full)}">
@@ -180,28 +190,39 @@ ${url ? `<meta property="og:url" content="${esc(url)}">\n<link rel="canonical" h
 <meta name="twitter:title" content="${esc(full)}">
 <meta name="twitter:description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
-<link rel="icon" href="${favicon}">
+<link rel="icon" href="${href('assets/logo-icon.svg')}">
 <link rel="stylesheet" href="${href('assets/styles.css')}">
+${hasMap ? `<link rel="stylesheet" href="${href('assets/map.css')}">
+<script src="${href('assets/map.js')}" defer></script>` : ''}
 <script>window.BQ_BASE=${JSON.stringify(BASE)};</script>
+<script src="${href('assets/menu.js')}" defer></script>
 <script src="${href('assets/app.js')}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">${t('skip')}</a>
-<div class="banner" role="note"><p>${t('banner')} <a href="${esc(site.official_site)}" rel="noopener noreferrer">${t('banner_link')}</a></p></div>
+<div class="banner" role="note">${t('banner')}</div>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="${href('')}"><span class="mark" aria-hidden="true">BG</span><span>${esc(site.name)}</span></a>
-    <button class="lang" type="button" data-lang-toggle ${ta('lang_label', 'aria-label')}><span data-i18n="lang_toggle">${esc(EN.lang_toggle)}</span></button>
+    <a class="brand" href="${href('')}"><img src="${href('assets/logo-small.svg')}" alt="" width="52" height="52">${esc(site.name)}</a>
+    <details class="menu"><summary aria-controls="navigation" ${ta('menu', 'aria-label')}>
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7H20M4 12H20M4 17H20"/></svg>
+    </summary></details>
+    <nav id="navigation" class="nav" ${ta('menu', 'aria-label')}>
+      ${nav}
+      <button class="lang" type="button" data-lang-toggle ${ta('lang_label', 'aria-label')}>${t('lang_toggle')}</button>
+    </nav>
   </div>
-  <nav class="wrap" ${ta('menu', 'aria-label')}><ul class="nav">${nav}</ul></nav>
 </header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
 <footer class="site-footer">
   <div class="wrap">
+    <div class="footer-brand"><img src="${href('assets/logo-reversed.svg')}" width="64" height="64" alt="">${esc(site.name)}</div>
+    <div class="footer-nav">${NAV.map(([label, links]) => `<div><h2>${t(label)}</h2>${links.map(navLink).join('')}</div>`).join('')}</div>
     <p>${t('footer_about')}</p>
-    <p><a href="${href('maintain/')}">${t('footer_maintain')}</a>${hideCorrectionLink ? '' : ` · <a href="${href('maintain/#corrections')}">${t('footer_report')}</a>`} · <a href="${href('tasks/')}">${t('footer_tasks')}</a> · <a href="${href('known-issues/')}">${t('nav_issues')}</a> · ${ext(site.official_site, 'gumaca.gov.ph')}</p>
+    <div class="links">${navLink(['', 'nav_home'])}${navLink(['search/', 'search_results'])}
+    ${hideCorrectionLink ? '' : navLink(['maintain/#corrections', 'footer_report'])}${ext(site.official_site, t('banner_link'))}</div>
     <p class="small">${t('no_tracking')}</p>
   </div>
 </footer>
@@ -226,7 +247,21 @@ const index = [];
 // The kind word goes into the searchable text too, so "hotline" or "ordinance" finds the right records.
 const addIdx = (title, kind, p, id, text) => index.push({ t: title, k: kind, u: `${p}#${id}`, x: `${text} ${kind} ${title}`.toLowerCase() });
 
+const { homeMap, tower } = buildBarangays(read('data/barangays.json'), {
+  layout, pageHead, filterBar, noMatch, attrs, addIdx, esc, t, ta, href, fmtDate, badge, staleFlag, EN,
+});
+
 /* ---------- Home ---------- */
+function searchBox(id, placeholder = 'search_placeholder') {
+  return `<form class="search" action="${href('search/')}" method="get" role="search">
+    <label class="sr" for="${id}">${t('search_label')}</label>
+    <input id="${id}" name="q" type="search" ${ta(placeholder, 'placeholder')} autocomplete="off" enterkeyhint="search">
+    <button type="submit">${t('search_button')}</button>
+  </form>`;
+}
+const quickLink = (p, label) => `<a href="${href(p + '/')}"><h2>${t(label)}</h2>
+  <span class="wide-text">${t('quick_' + p)}</span><span class="narrow-text">${t('quick_' + p + '_short')}</span></a>`;
+
 const topics = [
   ['services/', 'nav_services', services.length, 'home_services_desc'],
   ['offices/', 'nav_offices', offices.length, 'home_offices_desc'],
@@ -239,18 +274,24 @@ const topics = [
   ['ordinances/', 'nav_ordinances', ordinances.length, 'home_ordinances_desc'],
 ];
 const cards = topics.map(([p, k, n, descriptionKey]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${t(descriptionKey)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : k === 'nav_tricycles' ? 'tricycles_empty_title' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
-const feeServices = services.filter((s) => s.fee);
+const feeServices = services.filter((s) => s.fee && s.processing_time);
 layout({
   p: '', title: site.name,
   desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents, transparency records and consent-based tricycle contacts.`,
-  body: `<section class="hero"><div class="wrap">
-<h1>${t('hero_title')}</h1><p class="lead">${t('hero_lead')}</p>
-<form class="search" action="${href('search/')}" method="get" role="search"><label for="home-q">${t('search_label')}</label>
-<div class="row"><input id="home-q" name="q" type="search" ${ta('search_placeholder', 'placeholder')} autocomplete="off"><button type="submit">${t('search_button')}</button></div></form>
-</div></section>
+  body: `<div class="wrap feature">
+  <div class="hero">
+    <h1>${t('hero_title')}</h1>
+    <p class="wide-text">${t('hero_lead')}</p><label class="narrow-text" for="home-q">${t('quick_search')}</label>
+    ${searchBox('home-q')}
+    <div class="quick-links">${quickLink('hotlines', 'emergency')}${quickLink('services', 'nav_services')}${quickLink('offices', 'nav_offices')}</div>
+  </div>
+  ${homeMap}
+</div>
 <div class="wrap">
+${tower}
 <section aria-labelledby="em-h" class="callout urgent"><h2 id="em-h">${t('emergency')}</h2>
-<ul class="hot-inline">${hotlines.slice(0, 3).map((h) => `<li><strong>${esc(h.agency)}</strong> ${h.numbers.map((n) => `<a class="call" href="${tel(n)}">${esc(n)}</a>`).join(' ')}</li>`).join('')}</ul>
+<ul class="hot-inline">${hotlines.slice(0, 3).map((h) => `<li><strong>${esc(h.agency)}</strong> ${h.numbers.map((n) => `<a class="call" href="${tel(n)}">${esc(n)}</a>`).join(' ')} ${badge(h.status)} ${staleFlag(h)}
+<span class="small">${ext(h.source_url, t('source'))} · ${t('last_checked')} ${fmtDate(h.retrieved)}</span></li>`).join('')}</ul>
 <p><a href="${href('hotlines/')}">${t('view_all')}</a></p></section>
 <section aria-labelledby="topics-h"><h2 id="topics-h">${t('topics')}</h2><ul class="cards cols">${cards}</ul></section>
 <div class="two">
@@ -485,14 +526,14 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
 <section class="callout"><h2>${t('general_enquiries')}</h2>
 <p>${esc(site.official_contact.address)} · ${esc(site.official_contact.hours)}</p>
 <p><a class="call" href="${tel(site.official_contact.mobile)}">${esc(site.official_contact.mobile)}</a> <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a></p>
-<p class="small">${t('hotline_contact_source')} ${fmtDate(site.last_data_update)}.</p></section></div>`,
+<p class="small">${ext(site.official_site, t('hotline_contact_source'))} ${fmtDate(site.last_data_update)}.</p></section></div>`,
   });
 }
 
 /* ---------- Transparency ---------- */
 {
   transparency.forEach((x) => addIdx(x.document, 'Transparency category', 'transparency/', x.id, `${x.document} ${x.mandate} ${x.frequency}`));
-  const rows = transparency.map((x) => `<tr id="${x.id}"><td>${esc(x.document)}</td><td>${esc(x.frequency)}</td><td>${esc(x.mandate)}</td><td><span class="badge badge-warn">${esc(x.official_status)}</span></td></tr>`).join('');
+  const rows = transparency.map((x) => `<tr id="${x.id}"><td>${esc(x.document)}</td><td>${esc(x.frequency)}</td><td>${esc(x.mandate)}</td><td><span class="badge badge-warn">${esc(x.official_status)}</span> ${badge(x.status)}${staleFlag(x)}<div class="small">${ext(x.source_url, t('source'))} · ${t('last_checked')} ${fmtDate(x.retrieved)}</div></td></tr>`).join('');
   layout({
     p: 'transparency/', title: 'Transparency and public finance',
     desc: 'What the Municipality of Gumaca is required to publish under the Transparency Seal and the Full Disclosure Policy, the status of each category, and where else to look for the records.',
@@ -588,10 +629,9 @@ layout({
 layout({
   p: 'search/', title: 'Search', noindex: true,
   desc: 'Search services, offices, hotlines, documents and ordinances on Better Gumaca.',
-  body: `${pageHead(t('search_results'))}<div class="wrap"><form class="search" action="${href('search/')}" method="get" role="search"><label for="s-q">${t('search_label')}</label>
-<div class="row"><input id="s-q" name="q" type="search" ${ta('search_placeholder', 'placeholder')} autocomplete="off"><button type="submit">${t('search_button')}</button></div></form>
+  body: `${pageHead(t('search_results'))}<div class="wrap">${searchBox('s-q')}
 <p class="count" role="status" aria-live="polite" data-search-count></p><ul class="results" data-search-results></ul>
-<noscript><p>${t('search_need_js')}</p></noscript>
+<noscript><p>${t('search_need_js')}</p><ul class="results">${index.map(record => `<li><a href="${href(record.u)}">${esc(record.t)}</a></li>`).join('')}</ul></noscript>
 <p class="muted" data-search-none hidden>${t('search_none')}</p></div>`,
 });
 
@@ -659,14 +699,19 @@ layout({
   p: 'tasks/', title: 'Research backlog',
   desc: 'Prioritised list of information Better Gumaca still needs, where to look for it, and how much work each item is.',
   body: `${pageHead(t('tasks_title'), t('tasks_intro'))}
-<div class="wrap"><ol class="tasks">${tasks.map((k) => `<li><span class="badge ${k.priority === 'P1' ? 'badge-warn' : 'badge-ok'}">${k.priority}</span> <strong>${esc(k.title)}</strong>
+<div class="wrap"><ol class="tasks">${tasks.map((k) => `<li><span class="badge ${k.priority === 'P1' ? 'badge-warn' : 'badge-muted'}">${k.priority}</span> <strong>${esc(k.title)}</strong>
 <p>${esc(k.why)}</p><p class="small"><strong>${t('tasks_where')}</strong> ${esc(k.where)}</p><p class="small"><strong>${t('tasks_effort')}</strong> ${esc(k.effort)}</p></li>`).join('')}</ol></div>`,
 });
 
 /* ---------- 404 ---------- */
 layout({
   p: '404.html', title: 'Page not found', desc: 'Page not found.', noindex: true,
-  body: `${pageHead(t('not_found_title'), t('not_found_lead'))}<div class="wrap"><p><a href="${href('')}">${t('not_found_home')}</a>${t('not_found_or')}</p></div>`,
+  body: `<div class="wrap missing">
+    <img src="${href('assets/logo-primary.svg')}" width="130" height="130" alt="">
+    <h1>${t('not_found_title')}</h1>
+    <p>${t('not_found_lead')} <a href="${href('')}">${t('not_found_home')}</a>.</p>
+    ${searchBox('missing-q', 'quick_search')}
+  </div>`,
 });
 
 /* ---------- write ---------- */
@@ -677,8 +722,9 @@ for (const { p, html } of pages) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
 }
-fs.copyFileSync(path.join(ROOT, 'src/styles.css'), path.join(DIST, 'assets/styles.css'));
-fs.copyFileSync(path.join(ROOT, 'src/app.js'), path.join(DIST, 'assets/app.js'));
+for (const asset of ['styles.css', 'app.js', 'menu.js', 'map.css', 'map.js', 'fonts', 'logo-primary.svg', 'logo-small.svg', 'logo-icon.svg', 'logo-reversed.svg']) {
+  fs.cpSync(path.join(ROOT, 'src', asset), path.join(DIST, 'assets', asset), { recursive: true });
+}
 fs.writeFileSync(path.join(DIST, 'assets/i18n.json'), JSON.stringify(i18n));
 fs.writeFileSync(path.join(DIST, 'search-index.json'), JSON.stringify(index));
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');

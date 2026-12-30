@@ -31,7 +31,8 @@
   var toggle = document.querySelector('[data-lang-toggle]');
   if (toggle) toggle.addEventListener('click', function () { setLang(lang === 'en' ? 'fil' : 'en'); });
   var saved = store('bq-lang');
-  if (saved && LANGUAGES.indexOf(saved) > -1 && saved !== 'en') setLang(saved);
+  if (saved && LANGUAGES.indexOf(saved) > -1) lang = saved;
+  loadDict(applyLang);
 
   /* ---- list filtering ---- */
   document.querySelectorAll('[data-filter-root]').forEach(function (root) {
@@ -90,12 +91,12 @@
           score += inT ? 3 : 1;
         }
         return { r: r, score: score };
-      }).filter(Boolean).sort(function (a, b) { return b.score - a.score; }).slice(0, 50);
+      }).filter(Boolean).sort(function (a, b) { return b.score - a.score; });
       hits.forEach(function (h) {
         var li = document.createElement('li');
         var kind = document.createElement('span'); kind.className = 'kind';
-        var kindKeys = { 'Page': 'kind_page', 'Service': 'kind_service', 'Office': 'kind_office', 'Official': 'kind_official', 'Project': 'kind_project', 'Hotline': 'kind_hotline', 'Transparency category': 'kind_transparency', 'Document': 'kind_document', 'Ordinance': 'issuance_ordinance', 'Resolution': 'issuance_resolution' };
-        kind.textContent = T(kindKeys[h.r.k] || h.r.k);
+        var kindKeys = { 'Barangay': 'barangay', 'Page': 'kind_page', 'Service': 'kind_service', 'Office': 'kind_office', 'Official': 'kind_official', 'Project': 'kind_project', 'Hotline': 'kind_hotline', 'Transparency category': 'kind_transparency', 'Document': 'kind_document', 'Ordinance': 'issuance_ordinance', 'Resolution': 'issuance_resolution' };
+        kind.textContent = dict ? T(kindKeys[h.r.k] || h.r.k) : h.r.k;
         var a = document.createElement('a'); a.href = BASE + h.r.u; a.textContent = h.r.t;
         li.appendChild(kind); li.appendChild(a); results.appendChild(li);
       });

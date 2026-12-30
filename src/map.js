@@ -85,6 +85,7 @@
     });
   });
 
+  svg.setAttribute('aria-describedby', 'map-help');
   const initial = byCode.get(picker.querySelector('[selected]').value);
   zoom(isTown(initial));
   select(initial);

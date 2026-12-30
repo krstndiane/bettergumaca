@@ -21,6 +21,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
       <a href="https://gumaca.gov.ph/kutang-san-diego-recognized-as-a-national-cultural-treasure-by-the-national-museum-of-the-philippines/">${t('municipality')}</a>,
       <a href="${esc(sources[4].url)}">${t('wikidata_location')}</a>,
       <a href="https://www.thebackpackadventures.com/2016/05/quezon-san-diego-de-alcala-fortress.html">${t('backpack_history')}</a></p>
+    <p class="small">${badge(data.status)} ${t('guide_date')} ${date(data)}</p>
     </div></section>`;
 
   // Reuse the actual linked geometry for the raised edge and selected overlay.
@@ -42,6 +43,7 @@ export function buildBarangays(data, { layout, pageHead, filterBar, noMatch, att
         </div>
       </div>
       <a class="skip" href="#map-list">${t('map_skip')}</a>
+      <span class="sr" id="map-help" hidden>${t('map_keyboard')}</span>
       <div class="map-canvas">
         <svg class="map-svg" viewBox="${esc(viewBox)}" role="group" ${ta('map_label','aria-label')}>
           <defs><g id="land">${land}</g></defs>
