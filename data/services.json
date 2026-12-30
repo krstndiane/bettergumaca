@@ -236,13 +236,18 @@
     "source_label": "Gumaca Rural Health Unit page",
     "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual fees, requirements and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, though the office page still links to it. Individual fees, requirements and processing times have not been transcribed yet. To check: whether the PDF opens again or has moved.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing. Individual services not yet transcribed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Set to needs-review: the charter PDF link returned a 404. Link kept. Other details not rechecked."
       }
     ]
   },
@@ -324,13 +329,18 @@
     "source_label": "Municipal Civil Registrar page",
     "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Individual fees and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "status": "needs-review",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, though the office page still links to it. Individual fees and processing times have not been transcribed yet. To check: whether the PDF opens again or has moved.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Recorded as a charter listing."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Set to needs-review: the charter PDF link returned a 404. Link kept. Other details not rechecked."
       }
     ]
   },
