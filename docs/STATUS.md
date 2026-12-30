@@ -9,14 +9,16 @@ Kept by the Lead. Last updated 2026-12-30.
 | L1 | Lead | Done locally | Goes out with Diane's first push |
 | S1 | Site | Accepted | On `site-s1-s2`, waiting for Diane's merge. Lead retested good and bad records |
 | S2 | Site | Accepted | On `site-s1-s2`. A failed check on GitHub can only be seen after the first push |
-| D1 | Data | Assigned | |
-| D2 | Data | Part accepted, part blocked | 17 records on `data-d2-charters` (MSWDO 8, OMA 7, MBO 2), from office pages because all 5 charter PDFs returned 404 on 2026-12-30. MCRO (20) and RHU (25) wait for the PDFs |
+| D1 | Data | Lead reviewed, being checked | On `data-d1-contacts`. BFP landline is now printed as 042-317-6210, plus a second one. Diane decides: the second PESO number, adding QUEZELCO I and the Water District |
+| D2 | Data | Part checked, part blocked | On `data-d2-charters`. Checker matched all 17 records' facts; note fixes and dead links in progress. MCRO (20) and RHU (25) wait for the PDFs |
 | D5 | Data | Assigned | Not needed for launch |
 | O3 | Diane | Waiting | O2 |
 | S3, S4 | Site | Assigned | Continues on `site-s1-s2` |
-| D3, D4 | Data | Ready, queued | Start when a data session is free, from `site-s1-s2` |
+| D3 | Data | Assigned | On `data-d3-officials`, based on `site-s1-s2` |
+| D4 | Data | Ready, queued | Start when a data session is free |
+| D2b | Data | Proposed | The Engineering Office's 46-page charter opens; not one of the plan's 5 |
 | S5 | Site | Waiting | S3, S4 |
-| C1 | Checker | Assigned for D2 | One fresh session per data branch |
+| C1 | Checker | D2 done, D1 assigned | One fresh session per data branch |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5 |
 | B1 | Budget | Waiting | O5 |
 
