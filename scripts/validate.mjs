@@ -139,6 +139,39 @@ for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency',
   }
 }
 
+// Shared map metadata stays with the shapes it describes.
+function checkBarangays({ barangays, sources, viewBox, fort_position }) {
+  if (!Array.isArray(barangays) || barangays.length !== 59) return err('barangays: expected 59 records');
+  if (!Array.isArray(sources) || sources.length !== 5 || sources.some(s => !s.org || !s.what || !validHttpUrl(s.url))) {
+    err('barangays: expected five map and census credits with source links');
+  }
+  if (viewBox !== '0 0 620 580' || !Array.isArray(fort_position) || fort_position.length !== 2 || !fort_position.every(Number.isFinite)) {
+    err('barangays: missing or invalid viewBox or fort_position');
+  }
+  const codes = new Set(barangays.map(r => r.psgc));
+  if (codes.size !== barangays.length) err('barangays: duplicate PSGC code');
+  if (barangays.filter(r => r.poblacion).length !== 8) err('barangays: expected 8 town proper records');
+  for (const r of barangays) {
+    const where = `barangays:${r.id}`;
+    if (!/^barangay-[a-z0-9-]+$/.test(r.id) || ids.has(r.id)) err(`${where}: invalid or duplicate id`);
+    ids.add(r.id);
+    common(r, where);
+    if (typeof r.psgc !== 'string' || !/^\d{10}$/.test(r.psgc)) err(`${where}: invalid PSGC code`);
+    if (!r.name || typeof r.poblacion !== 'boolean' || !(r.area_km2 > 0) || !/^M[ML\d. Z]+Z$/.test(r.path)) {
+      err(`${where}: invalid name, poblacion, area or map path`);
+    }
+    if (!Array.isArray(r.neighbors) || !r.neighbors.length || r.neighbors.some(code => !codes.has(code) || code === r.psgc)) {
+      err(`${where}: invalid neighbor codes`);
+    }
+  }
+  for (const [field, total] of [['population_2020', 71942], ['population_2015', 73877]]) {
+    if (barangays.some(r => !Number.isInteger(r[field]) || r[field] < 0) || barangays.reduce((sum, r) => sum + r[field], 0) !== total) {
+      err(`barangays: ${field} must contain whole counts adding up to ${total}`);
+    }
+  }
+}
+checkBarangays(read('barangays.json'));
+
 for (const u of read('updates.json')) if (!u.date || !u.title || !u.source_url) err(`updates: "${u.title}" needs date, title and source_url`);
 for (const k of read('tasks.json')) if (!['P1', 'P2', 'P3'].includes(k.priority) || !k.title || !k.why || !k.where || !k.effort) err(`tasks: "${k.title}" needs priority (P1-P3), title, why, where and effort`);
 for (const i of read('site-issues.json')) if (!i.title || !i.what || !i.why || !i.where || !i.retrieved) err(`site-issues: "${i.title}" needs title, what, why, where and retrieved`);
