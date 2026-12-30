@@ -1,0 +1,1771 @@
+{
+  "about": "Barangays of Gumaca, Quezon, for the Better Gumaca map. A guide only, not for legal boundaries.",
+  "viewBox": "0 0 620 580",
+  "fort_position": [
+    250.88,
+    114.38
+  ],
+  "retrieved": "2026-12-30",
+  "status": "needs-review",
+  "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+  "sources": [
+    {
+      "what": "boundaries and codes",
+      "org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "url": "https://data.humdata.org/dataset/cod-ab-phl"
+    },
+    {
+      "what": "simplified shapes, PSGC 3Q 2026",
+      "org": "faeldon/philippines-json-maps (MIT)",
+      "url": "https://github.com/faeldon/philippines-json-maps"
+    },
+    {
+      "what": "2015 and 2020 population",
+      "org": "PSA census, via PhilAtlas",
+      "url": "https://www.philatlas.com/luzon/r04a/quezon/gumaca.html"
+    },
+    {
+      "what": "town proper list",
+      "org": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gumaca"
+    },
+    {
+      "what": "fort location",
+      "org": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q123424533"
+    }
+  ],
+  "barangays": [
+    {
+      "id": "barangay-adia-bitaog",
+      "psgc": "0405619001",
+      "name": "Adia Bitaog",
+      "poblacion": false,
+      "population_2020": 289,
+      "population_2015": 398,
+      "area_km2": 0.63,
+      "neighbors": [
+        "0405619015",
+        "0405619016",
+        "0405619042"
+      ],
+      "path": "M134.8 361.07L131.16 361.18L127.36 356.54L125.54 361.98L127.88 367.06L134.13 370.54L134.46 375.55L132.32 377.42L137.9 387.39L136.51 388.92L131.08 391.91L129.22 395.1L125.65 398.17L139.75 403.2L150.49 402.96L151.39 400.02L146.63 394.71L147.72 392.16L151.3 393.24L153.87 392.7L153.02 389.41L148.21 382.13L147.25 378.89L142.19 375.31L142.91 369.81L138.9 369.61L139.28 367.74L134.08 364.55Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-anonangin",
+      "psgc": "0405619002",
+      "name": "Anonangin",
+      "poblacion": false,
+      "population_2020": 513,
+      "population_2015": 654,
+      "area_km2": 6.23,
+      "neighbors": [
+        "0405619006",
+        "0405619018"
+      ],
+      "path": "M457.77 491.77L458.53 493.8L448.45 496.4L447.02 489.4L442.2 487.59L431.46 481.04L429.81 479.46L427.51 480.25L425.65 478.22L422.69 479.57L420.28 475.06L418.31 477.99L416.44 475.85L418.96 472.8L414.91 470.54L410.85 465.12L408.44 455.75L403.18 452.03L402.12 444.62L399.45 443.78L395.29 434.3L388.71 435.43L383.12 432.15L380.16 432.83L376.54 435.09L369.97 436.9L371.94 440.85L374.79 442.65L378.41 442.88L380.93 445.14L385.53 452.36L385.2 460.83L384.44 463.2L385.75 469.64L383.34 470.99L381.37 475.28L384.11 479.23L386.41 488.27L385.42 494.36L379.07 497.52L375.78 493.8L370.52 496.85L368.98 500.12L368.87 503.51L365.47 506.11L369.2 512.88L368.65 514.23L371.61 524.73L374.46 530.94L377.64 534.9L383.56 536.93L385.2 536.59L387.29 540.2L390.9 540.54L392.44 541.9L392.99 547.31L395.4 550.14L397.48 550.81L400.98 554.95L399.96 559.06L406.8 555.41L409.32 548.5L407.05 544.77L408.49 543.62L408.53 539.24L412.27 535.62L415.1 535.28L419.04 532.96L425.17 526.56L426.33 524.55L430.34 523.44L433.36 524.17L437.09 527.96L438.87 527.9L458.7 521.23L468.31 511.6L471.9 510.17L465.33 505.2L465.55 502.83L467.96 497.07L461.63 492.35Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-bagong-buhay",
+      "psgc": "0405619003",
+      "name": "Bagong Buhay",
+      "poblacion": true,
+      "population_2020": 1140,
+      "population_2015": 1226,
+      "area_km2": 0.05,
+      "neighbors": [
+        "0405619026",
+        "0405619036",
+        "0405619038",
+        "0405619059"
+      ],
+      "path": "M248.22 130.12L246.46 122.2L241.61 123.37L239.87 125.27L240.55 127.49L243.48 130.19Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-bamban",
+      "psgc": "0405619004",
+      "name": "Bamban",
+      "poblacion": false,
+      "population_2020": 2146,
+      "population_2015": 2277,
+      "area_km2": 4.03,
+      "neighbors": [
+        "0405619008",
+        "0405619014",
+        "0405619024",
+        "0405619028",
+        "0405619034",
+        "0405619048"
+      ],
+      "path": "M423.15 123.35L416.93 123.6L415.24 125.79L411.52 124.58L410.02 127.83L407.27 129.93L402.4 130.4L397.67 134.1L391.91 135.62L389.44 140.27L389.6 144.7L384.15 146.71L379.77 146.65L377.4 148.48L378.16 151.2L382.05 151.17L386.23 155.6L385.34 157.89L380.5 159.63L381.25 161.81L380 165.32L381.4 168.76L379.66 171.68L379.84 177.61L383.22 178L388.17 181.63L389.59 183.79L392.9 185.42L397.02 189.05L396.05 191.6L397.55 196.32L395.93 198.65L401.23 200.88L405.13 204.51L407.08 204.82L410.68 208.76L419.69 206.98L421.56 209.07L420.96 212.24L424.64 216.18L422.84 217.11L421.86 220.28L419.16 220.59L416.76 223.45L413.38 225.46L412.11 230.56L415.18 231.87L415.26 233.96L419.99 236.9L423.21 231.8L428.39 229.32L432.14 225.53L435.97 221.98L436.42 220.05L435.07 215.18L438.52 215.64L440.32 212.32L442.95 211L442.65 207.52L445.2 200.88L442.57 199.25L439.35 195.47L440.55 194.23L438.37 188.28L440.25 184.8L434.47 183.49L434.32 180.86L432.37 179.08L428.54 173.13L426.67 172.74L421.64 168.8L420.21 164.24L422.39 163.16L423.66 158.75L426.97 157.67L429.22 153.57L429.67 150.25L426.74 148.55L426.22 142.36L423.21 139.97L423.81 137.26L422.16 129.76Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-bantad",
+      "psgc": "0405619006",
+      "name": "Bantad",
+      "poblacion": false,
+      "population_2020": 418,
+      "population_2015": 528,
+      "area_km2": 5.02,
+      "neighbors": [
+        "0405619002",
+        "0405619018",
+        "0405619033",
+        "0405619058",
+        "0405619051"
+      ],
+      "path": "M452.66 415.25L451.52 417.14L448.56 417.14L446.26 419.17L445.93 421.77L443.63 423.46L437.6 423.24L435.51 422.45L432.88 425.49L429.49 425.49L427.73 427.19L425.54 426.17L422.03 426.62L421.92 423.01L418.96 421.54L412.39 414.88L407.02 419.17L401.54 417.59L396.82 415.33L394.85 413.19L393.1 405.96L392.11 404.72L387.07 405.4L380.71 408.56L375.87 408.07L374.46 414.2L379.94 419.06L380.27 421.65L359.99 422.11L361.31 425.83L360.32 427.53L369.09 436.56L369.97 436.9L376.54 435.09L380.16 432.83L383.12 432.15L388.71 435.43L395.29 434.3L399.45 443.78L402.12 444.62L403.18 452.03L408.44 455.75L410.85 465.12L414.91 470.54L418.96 472.8L416.44 475.85L418.31 477.99L420.28 475.06L422.69 479.57L425.65 478.22L427.51 480.25L429.81 479.46L431.46 481.04L442.2 487.59L447.02 489.4L448.45 496.4L458.53 493.8L457.77 491.77L455.02 487.93L459.52 486.69L455.46 481.27L458.86 479.69L460.72 476.3L459.19 472.23L463.25 472.57L463.57 467.61L466.75 465.69L469.27 462.19L468.29 460.72L462.59 461.85L464.12 458.46L463.25 456.43L460.18 455.86L462.7 452.82L465.33 444.91L469.49 439.61L474.32 436.45L473.22 434.3L476.73 429.45L473.44 428.2L473.77 425.95L469.6 425.49L465.77 421.43L459.96 421.54L461.16 416.35L454.98 416.53Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-batong-dalig",
+      "psgc": "0405619007",
+      "name": "Batong Dalig",
+      "poblacion": false,
+      "population_2020": 302,
+      "population_2015": 277,
+      "area_km2": 4.07,
+      "neighbors": [
+        "0405619012",
+        "0405619020",
+        "0405619022",
+        "0405619030",
+        "0405619044",
+        "0405619050",
+        "0405619057"
+      ],
+      "path": "M128.18 145.69L127.45 145.47L117.5 157.02L111.53 159.71L108.38 158.31L100.74 162.63L99.38 165.32L92.78 167.91L86.28 168.67L83.67 166.94L78.74 166.51L73.51 169.21L80.31 169.42L81.47 172.98L80.11 177.41L79.79 182.69L80.52 188.63L93.83 197.15L96.34 198.23L97.91 202.22L102.73 202.44L103.04 204.81L106.81 206.32L106.6 212.25L109.22 214.09L114.98 209.99L116.34 210.96L122.32 210.85L123.68 212.47L126.71 211.93L127.24 214.63L130.07 208.15L131.74 206.97L132.16 203.51L134.99 201.36L138.56 202.33L141.17 195.96L135.41 194.78L138.65 190.35L146.09 190.03L157.3 193.81L158.24 188.73L157.51 186.47L154.57 185.17L154.57 183.12L159.08 183.99L160.65 182.05L163.06 182.59L166.31 181.51L170.81 183.12L173.64 179.89L176.67 181.29L181.18 177.19L183.48 177.62L184.11 172.55L188.51 169.42L188.09 164.68L180.24 161.22L176.26 163.81L172.38 164.35L166.72 163.92L164.11 162.63L161.59 163.71L156.77 163.81L151.75 159.17L148.19 160.58L146.2 157.23L140.23 155.51L137.82 151.08L129.86 147.52Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-biga",
+      "psgc": "0405619008",
+      "name": "Biga",
+      "poblacion": false,
+      "population_2020": 952,
+      "population_2015": 911,
+      "area_km2": 9.73,
+      "neighbors": [
+        "0405619004",
+        "0405619028",
+        "0405619058",
+        "0405619045",
+        "0405619048",
+        "0405619051",
+        "0405619056"
+      ],
+      "path": "M517.99 265.57L512.78 265.37L504.85 258.6L500.95 250.62L498.49 247.43L480.02 234.79L471.82 233.04L469.98 227.5L465.03 229.54L460.64 227.21L458.09 226.77L456.4 224.73L453.92 224.45L450.74 227.35L446.49 226.63L442.9 230.06L441.12 230.41L440.27 226.92L438.43 227.21L434.89 229.98L432.14 225.53L428.39 229.32L423.21 231.8L419.99 236.9L415.26 233.96L414.36 238.29L416.46 238.98L417.96 253.44L419.09 257.07L425.24 259.62L424.56 261.79L429.52 263.33L427.57 269.52L431.17 270.75L430.42 278.25L429.89 291.16L422.91 295.33L422.09 303.06L419.24 302.52L414.21 306.46L423.36 309.17L428.47 309.02L426.44 314.97L435.51 314.51L442.2 317.9L446.8 324.67L456.78 326.48L469.27 322.41L493.67 330.05L497.15 332.22L501.19 331.52L503.92 332.58L508.21 337.74L508.76 330.72L514.68 328.94L519.64 326.17L526.53 319.84L530.74 317.51L532.24 312.07L536.23 306.75L539.36 296.2L539.3 293.71L530 283.58L524.9 277.48L522.42 276.63L522.2 274.23L517.77 267.04Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-binambang",
+      "psgc": "0405619009",
+      "name": "Binambang",
+      "poblacion": false,
+      "population_2020": 1042,
+      "population_2015": 1056,
+      "area_km2": 1.56,
+      "neighbors": [
+        "0405619023",
+        "0405619045"
+      ],
+      "path": "M592.6 172.02L593.44 168.41L591.82 164.25L587.56 162.04L586.69 159.76L580.08 156.82L576.95 157.07L572.65 162.41L568.86 162.77L564.83 159.07L560.44 159.03L561.22 156.54L556.16 151.95L554.46 154.19L547.11 159.91L545.38 165.94L548.16 168.18L547.78 171.97L545.91 176.99L547.93 181.32L546.66 187.2L543.96 190.44L540.21 191.6L536.67 193.78L541.63 193.15L547.63 194.46L548.69 197.01L553.49 193.53L563.09 192.3L565.57 192.99L570.52 190.83L575.03 190.29L574.35 188.28L580.35 186.35L587.78 186.5L587.33 183.95L589.66 180.47L590.63 175.47Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-buensuceso",
+      "psgc": "0405619010",
+      "name": "Buensuceso",
+      "poblacion": false,
+      "population_2020": 4507,
+      "population_2015": 4622,
+      "area_km2": 2.12,
+      "neighbors": [
+        "0405619060",
+        "0405619032",
+        "0405619037",
+        "0405619047",
+        "0405619059",
+        "0405619053"
+      ],
+      "path": "M291.62 108.62L292.39 105.59L288.97 102.32L280.61 106.48L278.61 109.13L275.1 110.84L272.28 114.43L269.57 116.28L264.58 119.86L255.09 126.34L254.42 131.11L257.21 134.83L257.71 137.95L259.85 139.92L262.81 140.67L262.14 145.04L263.4 146.01L269.06 146.12L271.25 148.28L269.79 151.84L271.99 153.67L263.5 161.87L261.62 167.48L259.21 167.8L256.17 165.97L253.87 169.21L250.31 168.88L249.99 163.92L245.49 162.95L244.3 166.62L244.41 172.07L247.39 175.93L252.35 175.59L254.88 182.74L254 184.33L256.76 190.58L256.32 192.06L258.62 192.39L261.2 196.14L265.1 192.58L270.07 191.11L272.38 191.3L276.29 188.93L276.59 182.84L274.51 179.69L273.53 171.56L272.02 169.82L275.13 167.72L277.35 164.61L280.81 162.33L283.91 158.58L290.3 155.2L289.86 153.46L286.75 152.82L287.99 149.8L287.28 142.31L289.5 135.91L290.03 131.53L288.88 129.61L285.86 128.24L281.52 124.12L283.91 121.2L287.99 120.1L289.96 113.4L289.44 111.8Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-bungahan",
+      "psgc": "0405619011",
+      "name": "Bungahan",
+      "poblacion": false,
+      "population_2020": 247,
+      "population_2015": 242,
+      "area_km2": 2.58,
+      "neighbors": [
+        "0405619027",
+        "0405619031",
+        "0405619057"
+      ],
+      "path": "M102.48 260.03L100.53 260.92L98.37 265.72L96.21 267.05L97.07 277.75L92.96 274.74L91.01 277.42L87.98 277.19L85.71 279.42L82.25 278.76L81.27 276.97L73.05 278.2L71.86 275.3L70.24 266.83L68.18 263.71L65.91 263.38L65.7 259.81L60.5 259.7L59.42 265.72L54.88 264.27L55.31 267.72L58.55 268.5L60.5 271.51L62.34 276.34L60.67 283.46L55.7 289.17L57.04 293.69L58.77 293.69L60.83 298.48L60.72 305.39L63.42 306.06L64.72 308.84L70.78 308.96L71 312.86L81.82 316.98L83.33 322.89L87.23 318.76L91.77 320.1L94.47 316.87L98.69 316.53L105.73 317.87L110.05 314.97L110.49 305.95L109.3 302.83L110.92 299.71L109.95 296.14L106.38 295.25L107.35 292.24L111.35 286.74L111.78 282.43L114.6 282.1L116.11 277.08L115.68 273.85L117.3 271.62L116 268.73L110.05 264.94L106.7 261.04L102.7 263.04Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-butaguin",
+      "psgc": "0405619012",
+      "name": "Butaguin",
+      "poblacion": false,
+      "population_2020": 832,
+      "population_2015": 766,
+      "area_km2": 4.02,
+      "neighbors": [
+        "0405619007",
+        "0405619026",
+        "0405619029",
+        "0405619035",
+        "0405619037",
+        "0405619039",
+        "0405619044",
+        "0405619050"
+      ],
+      "path": "M240.02 113.96L233.86 116.78L226.74 118.18L226.01 119.26L209.04 119.04L201.18 112.14L194.69 112.03L188.51 110.95L184.43 109.55L182.65 111.38L180.13 111.27L179.08 110.95L170.91 115.16L170.5 122.06L166.83 125.51L164 123.25L163.9 120.87L158.97 124.11L153 118.18L144 124.11L144.52 125.41L139.39 139.65L136.87 135.65L132.68 138.68L131.43 143.31L128.18 145.69L129.86 147.52L137.82 151.08L140.23 155.51L146.2 157.23L148.19 160.58L151.75 159.17L156.77 163.81L161.59 163.71L164.11 162.63L166.72 163.92L172.38 164.35L176.26 163.81L180.24 161.22L188.09 164.68L191.97 165.54L195.32 164.68L198.57 165.32L197.94 161.98L204.01 161.44L206.84 162.95L209.46 162.3L207.36 158.75L210.5 156.49L210.19 150.57L212.48 151.56L215.82 147.51L214.14 143.37L208.9 141.9L211.02 139.97L214.34 139.94L213.74 137.22L217.31 135.55L222.08 136.48L226.03 136.23L226.95 134.28L227.24 129.81L225.01 125.98L229.56 122.68L231.71 125.88L236.12 123.2L239.39 123.3L239.02 120.37Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-calumangin",
+      "psgc": "0405619013",
+      "name": "Calumangin",
+      "poblacion": false,
+      "population_2020": 2172,
+      "population_2015": 2275,
+      "area_km2": 1.57,
+      "neighbors": [
+        "0405619021"
+      ],
+      "path": "M65.61 35.67L58.28 33.24L52.36 33.3L39.58 30.92L35.34 26.74L30.13 24.6L25.82 21.92L22.52 18.19L9.98 9.84L11.66 19.82L13.56 24.6L14.28 30.02L16.28 36.05L19.55 41.61L14.4 43.6L12.15 43.54L14.43 49.45L18.41 51.5L19.78 54.74L24.7 55.28L26.58 56.47L28.47 61.21L30.35 62.08L34.12 67.58L37.79 65.96L38.84 60.78L43.66 60.78L48.79 59.27L50.36 54.74L55.49 46.43L59.47 48.7L61.88 45.79L61.67 42.44L64.39 39.1Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-camohaguin",
+      "psgc": "0405619014",
+      "name": "Camohaguin",
+      "poblacion": false,
+      "population_2020": 4249,
+      "population_2015": 4130,
+      "area_km2": 5.04,
+      "neighbors": [
+        "0405619004",
+        "0405619023",
+        "0405619048"
+      ],
+      "path": "M498.66 140.63L495.63 141.06L491.64 146.02L485.07 146.87L475.97 146.43L472.1 145.4L470.96 143.27L462.7 139.13L461.2 141.34L457.15 141.48L451.57 138.85L450.61 136.52L445.86 135.81L444.21 131.55L438.89 128.63L438.57 126.54L432.36 123.8L427.71 123.33L426.38 124.46L423.15 123.35L422.16 129.76L423.81 137.26L423.21 139.97L426.22 142.36L426.74 148.55L429.67 150.25L429.22 153.57L426.97 157.67L423.66 158.75L422.39 163.16L420.21 164.24L421.64 168.8L426.67 172.74L428.54 173.13L432.37 179.08L434.32 180.86L434.47 183.49L440.25 184.8L438.37 188.28L440.55 194.23L439.35 195.47L442.57 199.25L445.2 200.88L452.93 199.72L453.91 197.24L456.98 194.46L460.74 195.16L461.04 197.79L466.29 197.01L469.07 198.79L468.99 200.88L474.54 201.73L477.17 200.18L479.72 204.97L481.15 205.75L484.37 203.2L486.7 204.2L488.28 201.8L491.2 199.87L495.03 203.35L498.03 203.81L500.06 206.83L503.16 208.9L509.89 206.91L512.81 207.6L513.79 204.2L511.01 196.78L508.24 193.69L506.89 188.43L503.51 186.04L501.48 180.32L502.08 168.8L499.83 164.32L502.31 163.31L501.63 160.45L502.08 155.58L499.76 154.42L499.68 146.31Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-casasahan-ibaba",
+      "psgc": "0405619015",
+      "name": "Casasahan Ibaba",
+      "poblacion": false,
+      "population_2020": 442,
+      "population_2015": 538,
+      "area_km2": 1.73,
+      "neighbors": [
+        "0405619001"
+      ],
+      "path": "M150.49 402.96L139.75 403.2L125.65 398.17L121.81 401.06L120.35 400.74L116.72 409.93L113.3 411.74L111.95 414.31L116.07 427.76L115.52 429.9L118.53 433.16L121.33 434.15L125.47 434.11L128.7 439.04L130.61 438.16L131.97 441.33L133.96 440.91L138.35 445.12L137.06 447.61L138.58 450.21L138.3 452.75L140.74 453.87L145.77 452.91L147.2 448.49L149.45 445.76L153.41 445.89L155.46 444.03L156.19 440.5L162.1 437.74L161.9 432.84L159.99 429.77L156.91 428.63L160.79 424.69L154.03 420.9L154.16 418.68L147.07 416.1L142.86 412.35L146.48 410.28L149.53 406.99Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-casasahan-ilaya",
+      "psgc": "0405619016",
+      "name": "Casasahan Ilaya",
+      "poblacion": false,
+      "population_2020": 285,
+      "population_2015": 443,
+      "area_km2": 0.81,
+      "neighbors": [
+        "0405619001",
+        "0405619027"
+      ],
+      "path": "M127.36 356.54L122.6 356.65L110.59 345.06L110.05 342.95L104.97 343.73L107.46 346.18L106.16 347.96L106.27 350.97L109.08 352.19L108.86 355.09L112.33 357.21L115.25 357.66L118.82 360.55L118.38 367.35L120.32 370.71L116.55 374.22L113.26 383.96L111.52 391.7L125.65 398.17L129.22 395.1L131.08 391.91L136.51 388.92L137.9 387.39L132.32 377.42L134.46 375.55L134.13 370.54L127.88 367.06L125.54 361.98Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-cawayan",
+      "psgc": "0405619017",
+      "name": "Cawayan",
+      "poblacion": false,
+      "population_2020": 227,
+      "population_2015": 260,
+      "area_km2": 3.61,
+      "neighbors": [
+        "0405619018",
+        "0405619058",
+        "0405619045",
+        "0405619056"
+      ],
+      "path": "M594.21 347.84L591.68 344.96L587.41 343.57L584.33 344.96L582.38 343.57L579.08 343.57L576.68 348.75L574.58 349.05L576.85 351.58L576.63 354.13L569.74 357.79L570.28 360.24L565.43 360.9L563.38 365.01L559.61 370.56L558.96 374.11L554.55 380.66L547.44 384.32L544.96 384.76L540.11 383.54L536.34 377.66L530.09 381.88L526 378.99L522.66 379.77L522.12 383.43L523.19 393.31L522.33 395.97L524.16 397.19L528.15 404.4L530.09 410.62L524.81 414.72L528.16 416.37L528.63 419.2L538.49 422.6L540.76 420.27L544.74 421.16L549.7 421.05L554.33 423.49L555.73 426.49L558.21 427.26L558.53 429.93L570.82 425.71L575.02 423.94L577.7 417.98L589.69 377.62L591.89 366.31L592.5 358.65Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-gayagayaan",
+      "psgc": "0405619018",
+      "name": "Gayagayaan",
+      "poblacion": false,
+      "population_2020": 423,
+      "population_2015": 476,
+      "area_km2": 8.68,
+      "neighbors": [
+        "0405619002",
+        "0405619006",
+        "0405619017",
+        "0405619058"
+      ],
+      "path": "M528.63 419.2L517.27 419.27L515.33 417.94L511.67 419.39L508.87 422.16L504.45 418.16L500.42 418.39L499.71 426.04L498.74 427.04L493.46 427.93L490.01 426.04L485.16 427.49L483.44 425.71L478.81 426.38L473.77 425.95L473.44 428.2L476.73 429.45L473.22 434.3L474.32 436.45L469.49 439.61L465.33 444.91L462.7 452.82L460.18 455.86L463.25 456.43L464.12 458.46L462.59 461.85L468.29 460.72L469.27 462.19L466.75 465.69L463.57 467.61L463.25 472.57L459.19 472.23L460.72 476.3L458.86 479.69L455.46 481.27L459.52 486.69L455.02 487.93L457.77 491.77L461.63 492.35L467.96 497.07L465.55 502.83L465.33 505.2L471.9 510.17L472.66 505.5L474.28 503.62L484.09 500.51L487.21 501.4L488.61 497.07L493.78 495.4L498.85 496.29L501 499.84L506.06 498.51L509.62 498.84L510.37 492.3L515.65 493.18L517.38 497.62L523.52 495.85L532.78 495.85L545.07 497.29L563.64 502.11L570.01 464.5L573.85 446.19L577.7 417.98L575.02 423.94L570.82 425.71L558.53 429.93L558.21 427.26L555.73 426.49L554.33 423.49L549.7 421.05L544.74 421.16L540.76 420.27L538.49 422.6Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-gitnang-barrio",
+      "psgc": "0405619019",
+      "name": "Gitnang Barrio",
+      "poblacion": false,
+      "population_2020": 703,
+      "population_2015": 816,
+      "area_km2": 3.58,
+      "neighbors": [
+        "0405619025",
+        "0405619028",
+        "0405619033"
+      ],
+      "path": "M384.8 311.73L375.04 309.56L373.01 312.49L364.61 309.94L359.8 315.43L355.45 315.66L352.82 319.06L348.47 317.75L347.35 315.12L345.02 314.27L339.1 316.78L332.41 311.33L329.34 310.25L326.18 313.42L315.83 319.22L312.57 323L310.44 323.82L315.03 329.46L315.97 333.19L313.96 338.03L311.14 340.65L302.29 342.04L294.35 341.99L290.63 349.01L292.58 365.32L294.12 368.03L297.95 368.82L298.94 371.19L317.36 366.88L323.22 367.28L326.58 372.79L328.21 371.5L332.4 372.68L334.69 369.22L337.76 369.65L339.24 371.72L342.73 364.86L341.66 362.36L338.86 360.63L338.67 357.38L342.33 357.36L344.89 356.12L351.35 356.26L354.1 357.8L356.51 355.82L354.72 351.72L356.48 347.51L355.14 346.05L357.47 341.93L359.84 340.99L361.04 333.76L366.2 328.89L370.41 331.56L373.91 330.77L378.96 331.45L383.56 328.74L385.42 325.46L387.61 317.56Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-hagakhakin",
+      "psgc": "0405619023",
+      "name": "Hagakhakin",
+      "poblacion": false,
+      "population_2020": 1776,
+      "population_2015": 1785,
+      "area_km2": 3.02,
+      "neighbors": [
+        "0405619009",
+        "0405619014",
+        "0405619045",
+        "0405619048"
+      ],
+      "path": "M556.16 151.95L553.71 150.66L549.66 144.15L544.23 140.24L537.16 138.95L535.45 143.09L531.03 144.61L526.86 139.92L524.8 136.59L522.99 135.79L517.88 139.27L512.39 139.9L511.94 141.36L507.82 141.99L498.66 140.63L499.68 146.31L499.76 154.42L502.08 155.58L501.63 160.45L502.31 163.31L499.83 164.32L502.08 168.8L501.48 180.32L503.51 186.04L506.89 188.43L508.24 193.69L511.01 196.78L513.79 204.2L512.81 207.6L512.66 209.84L519.49 210.31L522.42 205.67L526.92 206.21L528.2 204.2L532.63 205.67L535.63 202.27L533.38 201.11L532.78 196.94L535.63 197.09L536.67 193.78L540.21 191.6L543.96 190.44L546.66 187.2L547.93 181.32L545.91 176.99L547.78 171.97L548.16 168.18L545.38 165.94L547.11 159.91L554.46 154.19Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-hardinan",
+      "psgc": "0405619020",
+      "name": "Hardinan",
+      "poblacion": false,
+      "population_2020": 177,
+      "population_2015": 303,
+      "area_km2": 2.31,
+      "neighbors": [
+        "0405619007",
+        "0405619029",
+        "0405619031",
+        "0405619044"
+      ],
+      "path": "M176.67 181.29L173.64 179.89L170.81 183.12L166.31 181.51L163.06 182.59L160.65 182.05L159.08 183.99L154.57 183.12L154.57 185.17L157.51 186.47L158.24 188.73L157.3 193.81L146.09 190.03L138.65 190.35L135.41 194.78L141.17 195.96L138.56 202.33L134.99 201.36L132.16 203.51L131.74 206.97L130.07 208.15L127.24 214.63L129.96 221.21L134.05 218.94L139.91 221.42L143.16 221.32L141.8 224.34L146.51 232.1L150.59 235.23L154.99 235.77L159.18 235.23L165.78 236.64L169.45 234.26L182.33 236.42L178.46 232.1L180.55 227.68L185.79 224.77L187.78 220.56L186 217.22L187.46 214.2L183.9 209.77L179.29 208.59L178.66 203.73L176.26 199.42L175.63 195.85L173.53 193.37L175.1 190.35L174.79 186.9Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-inaclagan",
+      "psgc": "0405619021",
+      "name": "Inaclagan",
+      "poblacion": false,
+      "population_2020": 1959,
+      "population_2015": 1942,
+      "area_km2": 4.9,
+      "neighbors": [
+        "0405619013",
+        "0405619022",
+        "0405619049"
+      ],
+      "path": "M98.89 49.21L91.68 47.06L89.46 45.48L85.36 45.48L80.37 44.3L72.98 39.2L71.63 37.7L65.61 35.67L64.39 39.1L61.67 42.44L61.88 45.79L59.47 48.7L55.49 46.43L50.36 54.74L48.79 59.27L43.66 60.78L38.84 60.78L37.79 65.96L37.58 70.6L35.7 75.13L26.06 87.21L25.43 92.29L29.62 93.69L31.82 95.52L30.98 99.51L33.5 102.43L37.79 104.48L38.21 109.44L45.44 112.78L50.06 116.81L51.09 121.2L49 129.4L51.51 135.44L54.55 138.14L60.83 132.63L62.72 133.93L67.12 131.77L68.37 129.51L74.24 131.88L81.05 127.24L91.63 124L90.06 120.55L89.95 116.88L91.63 114.94L92.88 105.34L91.1 103.72L90.37 99.73L92.78 95.31L97.7 94.23L94.66 89.05L89.64 83.33L88.38 80.74L88.27 76.97L89.43 75.35L87.12 73.08L87.02 70.28L89.11 68.66L90.37 65.64L93.09 62.51L94.87 56.14L98.12 54.53L97.7 51.07Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-inagbuhan-ilaya",
+      "psgc": "0405619022",
+      "name": "Inagbuhan Ilaya",
+      "poblacion": false,
+      "population_2020": 175,
+      "population_2015": 251,
+      "area_km2": 2.86,
+      "neighbors": [
+        "0405619007",
+        "0405619021",
+        "0405619049",
+        "0405619050"
+      ],
+      "path": "M116.34 114.08L109.46 114.7L108.54 108.95L103.96 111.3L96.76 107.82L96.23 106.2L92.88 105.34L91.63 114.94L89.95 116.88L90.06 120.55L91.63 124L81.05 127.24L74.24 131.88L68.37 129.51L67.12 131.77L62.72 133.93L60.83 132.63L54.55 138.14L53.92 143.53L55.18 147.63L58.21 148.6L61.67 153.24L66.59 153.78L71.73 159.5L74.34 164.78L78.74 166.51L83.67 166.94L86.28 168.67L92.78 167.91L99.38 165.32L100.74 162.63L108.38 158.31L111.53 159.71L117.5 157.02L127.45 145.47L123.26 136.63L123.15 132.63L121.48 128.32L122.32 125.19L114.88 119.58Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-labnig",
+      "psgc": "0405619024",
+      "name": "Labnig",
+      "poblacion": false,
+      "population_2020": 745,
+      "population_2015": 729,
+      "area_km2": 5.1,
+      "neighbors": [
+        "0405619004",
+        "0405619025",
+        "0405619028",
+        "0405619034",
+        "0405619054"
+      ],
+      "path": "M405.13 204.51L401.23 200.88L395.93 198.65L397.55 196.32L396.05 191.6L397.02 189.05L392.9 185.42L389.59 183.79L388.17 181.63L383.22 178L379.84 177.61L379.66 171.68L374.86 174.21L375.75 176.86L374.8 179.26L375.28 184.68L373.35 187.28L370.48 186.53L366.87 188.65L363.5 195.96L359.51 195.59L356.32 194.13L351.88 194.22L352.41 199.16L347.44 198.97L341.59 200.62L341.23 207.66L338.92 209.39L340.26 212.78L337.5 213.23L337.68 215.79L339.72 219.08L338.13 221.82L338.21 228.22L339.46 232.33L342.38 237.73L342.12 247.23L343.09 250.89L334.22 253.54L338.13 260.39L342.65 264.41L342.03 267.06L345.31 267.98L337.33 282.69L333.51 288.72L340.37 292.16L343.07 290.08L345.47 293.94L349 296.88L349.6 300.44L352.9 302.21L351.7 305.15L352.22 307.55L357.55 308.16L360.1 309.4L364.61 309.94L368.54 302.09L368.98 297.46L371.39 295.54L372.27 291.37L375.23 287.75L373.8 284.93L371.72 284.25L372.38 278.61L369.64 267.43L371.5 263.71L369.64 259.75L373.04 254.22L373.69 250.72L377.64 252.53L380.6 250.5L379.61 243.61L380.16 237.29L381.92 234.46L381.59 231.3L384.11 231.64L386.74 229.38L389.81 225.09L387.39 223.06L383.62 216.34L380.4 214.36L380.22 210.57L385.53 210.19L392.33 214.82L397.37 209.85L404.93 208.38Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-laguna",
+      "psgc": "0405619025",
+      "name": "Laguna",
+      "poblacion": false,
+      "population_2020": 550,
+      "population_2015": 483,
+      "area_km2": 1.29,
+      "neighbors": [
+        "0405619019",
+        "0405619024",
+        "0405619055",
+        "0405619054"
+      ],
+      "path": "M333.51 288.72L331.91 289.55L327.66 287.35L320.91 286.17L321 290L318.6 290.92L315.85 296.95L310.35 304.9L309.47 308.19L304.67 309.56L305.3 311.94L300.05 311.72L302.64 316.39L301.2 320.87L302.48 321.74L306 323.56L310.44 323.82L312.57 323L315.83 319.22L326.18 313.42L329.34 310.25L332.41 311.33L339.1 316.78L345.02 314.27L347.35 315.12L348.47 317.75L352.82 319.06L355.45 315.66L359.8 315.43L364.61 309.94L360.1 309.4L357.55 308.16L352.22 307.55L351.7 305.15L352.9 302.21L349.6 300.44L349 296.88L345.47 293.94L343.07 290.08L340.37 292.16Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-lagyo",
+      "psgc": "0405619060",
+      "name": "Lagyo",
+      "poblacion": false,
+      "population_2020": 2079,
+      "population_2015": 2025,
+      "area_km2": 1.12,
+      "neighbors": [
+        "0405619010",
+        "0405619053"
+      ],
+      "path": "M322.48 119.74L320.06 117.81L318.1 118.34L310.8 114.2L309.79 111.26L307.55 112.71L302.83 113.43L298.54 113.12L295.15 111.83L291.62 108.62L289.44 111.8L289.96 113.4L287.99 120.1L283.91 121.2L281.52 124.12L285.86 128.24L288.88 129.61L290.03 131.53L289.5 135.91L287.28 142.31L287.99 149.8L291.1 149.35L294.91 147.34L298.82 147.34L301.75 144.78L309.55 143.95L308.84 142.49L318.6 135.18L322.95 134.82L324.73 130.52L321.09 130.52L321.06 125.8Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-mabini",
+      "psgc": "0405619026",
+      "name": "Mabini",
+      "poblacion": true,
+      "population_2020": 2227,
+      "population_2015": 2224,
+      "area_km2": 0.35,
+      "neighbors": [
+        "0405619003",
+        "0405619012",
+        "0405619036",
+        "0405619037",
+        "0405619059"
+      ],
+      "path": "M239.39 123.3L236.12 123.2L231.71 125.88L229.56 122.68L225.01 125.98L227.24 129.81L226.95 134.28L231.56 138.35L232.29 144.61L236.21 147.85L237.62 150.3L244.65 144.39L245.28 142.13L244.23 136.73L244.76 133.71L243.48 130.19L240.55 127.49L239.87 125.27Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-mabunga",
+      "psgc": "0405619027",
+      "name": "Mabunga",
+      "poblacion": false,
+      "population_2020": 406,
+      "population_2015": 468,
+      "area_km2": 3.61,
+      "neighbors": [
+        "0405619011",
+        "0405619016",
+        "0405619031",
+        "0405619042"
+      ],
+      "path": "M164.37 285.44L159.82 284.1L155.39 281.1L154.63 284.88L150.08 288L147.7 287.22L147.06 285L142.29 284.55L136.78 279.98L134.83 276.86L130.18 277.75L126.82 281.99L124.88 280.2L121.85 281.1L120.33 284.77L121.2 289.12L119.79 290.12L116 289.34L114.71 290.79L111.35 286.74L107.35 292.24L106.38 295.25L109.95 296.14L110.92 299.71L109.3 302.83L110.49 305.95L110.05 314.97L105.73 317.87L98.69 316.53L94.47 316.87L91.77 320.1L87.23 318.76L83.33 322.89L87.98 328.35L91.23 331.02L102.59 343.73L104.43 347.07L106.16 347.96L107.46 346.18L104.97 343.73L110.05 342.95L110.59 345.06L122.6 356.65L127.36 356.54L129.53 352.75L132.02 351.08L137.43 352.31L136.67 350.19L139.16 346.96L136.02 346.62L136.67 342.05L138.72 338.49L140.78 337.48L141 332.8L138.18 332.25L135.91 329.13L137.64 326.56L140.24 327.34L151.6 327.12L151.38 323.22L149.44 321.66L156.47 317.87L157.01 311.52L153.44 311.74L154.3 308.51L157.44 307.28L162.63 310.18L161.88 305.84L158.96 301.93L160.36 298.37L164.8 295.81L162.63 292.02L164.69 289.68Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-malabtog",
+      "psgc": "0405619028",
+      "name": "Malabtog",
+      "poblacion": false,
+      "population_2020": 308,
+      "population_2015": 305,
+      "area_km2": 5.47,
+      "neighbors": [
+        "0405619004",
+        "0405619008",
+        "0405619019",
+        "0405619024",
+        "0405619033"
+      ],
+      "path": "M415.26 233.96L415.18 231.87L412.11 230.56L413.38 225.46L416.76 223.45L419.16 220.59L421.86 220.28L422.84 217.11L424.64 216.18L420.96 212.24L421.56 209.07L419.69 206.98L410.68 208.76L407.08 204.82L405.13 204.51L404.93 208.38L397.37 209.85L392.33 214.82L385.53 210.19L380.22 210.57L380.4 214.36L383.62 216.34L387.39 223.06L389.81 225.09L386.74 229.38L384.11 231.64L381.59 231.3L381.92 234.46L380.16 237.29L379.61 243.61L380.6 250.5L377.64 252.53L373.69 250.72L373.04 254.22L369.64 259.75L371.5 263.71L369.64 267.43L372.38 278.61L371.72 284.25L373.8 284.93L375.23 287.75L372.27 291.37L371.39 295.54L368.98 297.46L368.54 302.09L364.61 309.94L373.01 312.49L375.04 309.56L384.8 311.73L393.87 317.05L394.27 321.23L392.82 324.01L413.08 318.29L419.99 316.59L421.94 315.35L426.44 314.97L428.47 309.02L423.36 309.17L414.21 306.46L419.24 302.52L422.09 303.06L422.91 295.33L429.89 291.16L430.42 278.25L431.17 270.75L427.57 269.52L429.52 263.33L424.56 261.79L425.24 259.62L419.09 257.07L417.96 253.44L416.46 238.98L414.36 238.29Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-manlayaan",
+      "psgc": "0405619029",
+      "name": "Manlayaan",
+      "poblacion": false,
+      "population_2020": 853,
+      "population_2015": 717,
+      "area_km2": 2.06,
+      "neighbors": [
+        "0405619012",
+        "0405619020",
+        "0405619037",
+        "0405619040",
+        "0405619044",
+        "0405619046"
+      ],
+      "path": "M216.73 222.34L217.26 212.53L215.03 210.13L219.16 205.01L218.63 199.99L221.91 199.99L223.39 197.16L221.91 193.56L219.69 191.06L221.6 182.44L221.66 178.03L217.47 171.01L211.05 167.43L209.07 164.46L209.46 162.3L206.84 162.95L202.23 170.72L204.54 170.72L205.48 175.25L202.96 175.9L197.52 175.68L191.34 184.1L189.24 184.31L190.08 189.38L193.12 192.94L193.33 195.85L195.42 197.58L195.32 204.38L192.8 212.47L191.02 212.04L187.46 214.2L186 217.22L187.78 220.56L185.79 224.77L180.55 227.68L178.46 232.1L182.33 236.42L187.73 238.04L195.99 238.47L201.59 240.65L204.24 240L205.93 231.71L209 230.73L213.76 234.11L216.73 234.98L215.35 228.33L215.56 223.43Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-marcelo-h-del-pilar",
+      "psgc": "0405619030",
+      "name": "Marcelo H. del Pilar",
+      "poblacion": false,
+      "population_2020": 198,
+      "population_2015": 211,
+      "area_km2": 2.77,
+      "neighbors": [
+        "0405619007",
+        "0405619057"
+      ],
+      "path": "M103.04 204.81L102.73 202.44L97.91 202.22L96.34 198.23L93.83 197.15L80.52 188.63L79.79 182.69L80.11 177.41L81.47 172.98L80.31 169.42L73.51 169.21L48.06 181.36L47.3 186.7L36.81 188.71L38.54 191.39L40.16 197.96L34.21 206.43L28.69 196.07L23.39 199.52L20.15 199.85L23.07 205.2L21.44 208.55L25.99 214.12L29.88 213.12L35.19 216.01L35.51 211.56L37.89 211.89L38 215.79L37.02 221.7L38.86 224.37L40.81 220.92L43.08 221.25L40.81 228.16L45.25 228.38L47.95 233.84L52.06 234.74L54.98 232.62L57.04 233.29L59.64 228.61L65.9 226.17L68.72 222.25L75.11 217.24L79.22 210.11L83.44 209.77L86.04 208.32L92.63 208.32L96.31 209.55L98.37 205.2Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-mataas-na-bundok",
+      "psgc": "0405619031",
+      "name": "Mataas na Bundok",
+      "poblacion": false,
+      "population_2020": 190,
+      "population_2015": 227,
+      "area_km2": 3.98,
+      "neighbors": [
+        "0405619011",
+        "0405619020",
+        "0405619027",
+        "0405619040",
+        "0405619042",
+        "0405619057"
+      ],
+      "path": "M182.33 236.42L169.45 234.26L165.78 236.64L159.18 235.23L154.99 235.77L150.59 235.23L146.51 232.1L141.8 224.34L143.16 221.32L139.91 221.42L134.05 218.94L129.96 221.21L127.24 214.63L119.79 219.58L116.55 225.15L116.44 229.5L113.3 231.95L112.97 235.52L109.84 237.63L109.73 241.42L108.54 246.77L102.91 250.11L102.48 254.24L103.99 256.36L102.48 260.03L102.7 263.04L106.7 261.04L110.05 264.94L116 268.73L117.3 271.62L115.68 273.85L116.11 277.08L114.6 282.1L111.78 282.43L111.35 286.74L114.71 290.79L116 289.34L119.79 290.12L121.2 289.12L120.33 284.77L121.85 281.1L124.88 280.2L126.82 281.99L130.18 277.75L134.83 276.86L136.78 279.98L142.29 284.55L147.06 285L147.7 287.22L150.08 288L154.63 284.88L155.39 281.1L159.82 284.1L164.37 285.44L166.31 285.44L166.75 281.99L165.12 278.76L165.56 276.3L167.72 274.52L173.99 274.07L175.14 273.35L173.13 271.93L171.91 268.46L172.28 259.95L174.49 258.98L175.67 255.68L179.6 258.84L182.1 259.47L182.86 249.15L181.28 247.85L183.18 239.45Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-maunlad",
+      "psgc": "0405619032",
+      "name": "Maunlad",
+      "poblacion": true,
+      "population_2020": 689,
+      "population_2015": 785,
+      "area_km2": 0.05,
+      "neighbors": [
+        "0405619010",
+        "0405619038",
+        "0405619041",
+        "0405619047",
+        "0405619059"
+      ],
+      "path": "M255.09 126.34L264.58 119.86L253.6 121.08L252.1 121.24L252.84 127.83Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-pagsabangan",
+      "psgc": "0405619033",
+      "name": "Pagsabangan",
+      "poblacion": false,
+      "population_2020": 536,
+      "population_2015": 628,
+      "area_km2": 5.84,
+      "neighbors": [
+        "0405619006",
+        "0405619019",
+        "0405619028",
+        "0405619051"
+      ],
+      "path": "M426.44 314.97L421.94 315.35L419.99 316.59L413.08 318.29L392.82 324.01L394.27 321.23L393.87 317.05L384.8 311.73L387.61 317.56L385.42 325.46L383.56 328.74L378.96 331.45L373.91 330.77L370.41 331.56L366.2 328.89L361.04 333.76L359.84 340.99L357.47 341.93L355.14 346.05L356.48 347.51L354.72 351.72L356.51 355.82L354.1 357.8L351.35 356.26L344.89 356.12L342.33 357.36L338.67 357.38L338.86 360.63L341.66 362.36L342.73 364.86L339.24 371.72L337.76 369.65L334.69 369.22L332.4 372.68L328.21 371.5L326.58 372.79L329.23 379.03L327.59 382.33L324.42 383.43L324.2 385.43L327.22 386.76L327.43 390.53L330.88 396.19L323.88 405.62L326.89 410.17L330.13 409.29L332.5 409.95L335.19 408.73L337.99 409.4L339.28 407.96L351.03 407.96L352.86 406.62L355.88 406.85L359.99 422.11L380.27 421.65L379.94 419.06L374.46 414.2L375.87 408.07L380.71 408.56L387.07 405.4L392.11 404.72L396.71 404.61L398.58 401.56L387.51 399.75L387.94 391.17L393.64 389.82L394.19 386.66L393.1 384.62L396.27 380.56L394.19 376.61L398.36 373.78L395.33 367.09L397.59 366.33L418.63 329.53L421.16 328.17L420.39 325.01L424.99 323.88L427.51 321.51L425.76 317Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-panikihan",
+      "psgc": "0405619034",
+      "name": "Panikihan",
+      "poblacion": false,
+      "population_2020": 2328,
+      "population_2015": 2294,
+      "area_km2": 4.61,
+      "neighbors": [
+        "0405619004",
+        "0405619024",
+        "0405619053",
+        "0405619054"
+      ],
+      "path": "M377.4 148.48L375.97 145.94L371.86 148.09L365.13 141.34L364.04 137.18L360.96 136.95L358.21 139.53L351.11 141.3L341.27 140.64L340.21 141.38L340.12 146.95L336.27 152.38L337.32 156.14L335.46 158.94L332.09 159.49L333.6 162.78L335.91 164.34L335.91 169.55L332.54 173.11L329.96 177.77L326.95 178.96L326.95 181.79L322.24 185.08L321.27 190.75L319.76 194.86L316.92 195.32L313.72 197.79L311.24 197.7L314.61 202.45L315.23 209.12L316.92 212.14L313.55 213.96L314.26 217.16L310.71 216.8L308.93 218.44L307.69 226.12L307.96 230.14L311.33 232.79L310.18 238.46L307.96 239.37L307.87 242.2L311.68 248.6L311.51 250.89L307.43 252.99L308.22 261.95L312.31 262.13L317.1 259.94L320.38 256.83L326.24 256.74L326.68 251.53L330.67 250.25L334.22 253.54L343.09 250.89L342.12 247.23L342.38 237.73L339.46 232.33L338.21 228.22L338.13 221.82L339.72 219.08L337.68 215.79L337.5 213.23L340.26 212.78L338.92 209.39L341.23 207.66L341.59 200.62L347.44 198.97L352.41 199.16L351.88 194.22L356.32 194.13L359.51 195.59L363.5 195.96L366.87 188.65L370.48 186.53L373.35 187.28L375.28 184.68L374.8 179.26L375.75 176.86L374.86 174.21L379.66 171.68L381.4 168.76L380 165.32L381.25 161.81L380.5 159.63L385.34 157.89L386.23 155.6L382.05 151.17L378.16 151.2Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-penafrancia",
+      "psgc": "0405619035",
+      "name": "Peñafrancia",
+      "poblacion": true,
+      "population_2020": 1277,
+      "population_2015": 1272,
+      "area_km2": 0.06,
+      "neighbors": [
+        "0405619012",
+        "0405619036",
+        "0405619039",
+        "0405619041"
+      ],
+      "path": "M244.27 106.75L241.95 107.44L240.02 113.96L239.02 120.37L239.39 123.3L241.54 116.91L244.32 114.9L244.5 114.86L247.47 112.33L247.27 110.5Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-pipisik",
+      "psgc": "0405619036",
+      "name": "Pipisik",
+      "poblacion": true,
+      "population_2020": 742,
+      "population_2015": 811,
+      "area_km2": 0.04,
+      "neighbors": [
+        "0405619003",
+        "0405619026",
+        "0405619035",
+        "0405619041"
+      ],
+      "path": "M246.46 122.2L244.32 114.9L241.54 116.91L239.39 123.3L239.87 125.27L241.61 123.37Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-progreso",
+      "psgc": "0405619037",
+      "name": "Progreso",
+      "poblacion": false,
+      "population_2020": 3535,
+      "population_2015": 3465,
+      "area_km2": 3.22,
+      "neighbors": [
+        "0405619010",
+        "0405619012",
+        "0405619026",
+        "0405619029",
+        "0405619046",
+        "0405619059",
+        "0405619053"
+      ],
+      "path": "M237.62 150.3L236.21 147.85L232.29 144.61L231.56 138.35L226.95 134.28L226.03 136.23L222.08 136.48L217.31 135.55L213.74 137.22L214.34 139.94L211.02 139.97L208.9 141.9L214.14 143.37L215.82 147.51L212.48 151.56L210.19 150.57L210.5 156.49L207.36 158.75L209.46 162.3L209.07 164.46L211.05 167.43L217.47 171.01L221.66 178.03L221.6 182.44L219.69 191.06L221.91 193.56L223.39 197.16L221.91 199.99L218.63 199.99L219.16 205.01L215.03 210.13L217.26 212.53L216.73 222.34L229.41 214.55L231.62 215.23L234.04 213.98L237.3 217.36L236.17 218.8L237.9 223.63L240.11 227.16L245.29 228.75L249.81 235.67L252.13 241.47L255.77 242.15L256.1 244.19L259.87 242.2L259.95 236.63L261.28 235.56L268.23 234.2L267.57 231.59L256.1 226.7L256.43 223.07L255.33 219.2L259.52 216.25L260.84 213.07L257.97 212.5L259.74 209.32L259.85 206.6L255.99 204.89L253.56 199.67L252.68 195.58L256.32 192.06L256.76 190.58L254 184.33L254.88 182.74L252.35 175.59L247.39 175.93L244.41 172.07L244.3 166.62L245.49 162.95L242.73 162.11L240.86 155.05Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-rizal",
+      "psgc": "0405619038",
+      "name": "Rizal",
+      "poblacion": true,
+      "population_2020": 943,
+      "population_2015": 1186,
+      "area_km2": 0.04,
+      "neighbors": [
+        "0405619003",
+        "0405619032",
+        "0405619041",
+        "0405619059"
+      ],
+      "path": "M252.84 127.83L252.1 121.24L246.46 122.2L248.22 130.12Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-rosario",
+      "psgc": "0405619039",
+      "name": "Rosario",
+      "poblacion": false,
+      "population_2020": 6477,
+      "population_2015": 6208,
+      "area_km2": 2.17,
+      "neighbors": [
+        "0405619012",
+        "0405619035",
+        "0405619050"
+      ],
+      "path": "M244.27 106.75L241.84 101.64L239.79 94.47L240.55 91.62L238.07 88.6L234.27 87.03L231.15 84.03L225.83 82.28L219.85 78.45L214.88 76.41L212.11 76.36L203.36 73.46L203.08 75.52L204.98 78.75L201.63 82.65L197.1 81.17L196.26 83.11L190.29 81.82L185.05 96.28L183.27 97.14L176.36 95.95L175.73 101.56L179.82 107.71L180.13 111.27L182.65 111.38L184.43 109.55L188.51 110.95L194.69 112.03L201.18 112.14L209.04 119.04L226.01 119.26L226.74 118.18L233.86 116.78L240.02 113.96L241.95 107.44Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-agustin",
+      "psgc": "0405619040",
+      "name": "San Agustin",
+      "poblacion": false,
+      "population_2020": 196,
+      "population_2015": 179,
+      "area_km2": 1.48,
+      "neighbors": [
+        "0405619029",
+        "0405619031",
+        "0405619042",
+        "0405619043",
+        "0405619046"
+      ],
+      "path": "M201.59 240.65L195.99 238.47L187.73 238.04L182.33 236.42L183.18 239.45L181.28 247.85L182.86 249.15L182.1 259.47L179.6 258.84L175.67 255.68L174.49 258.98L172.28 259.95L171.91 268.46L173.13 271.93L175.14 273.35L181.59 274.55L188.68 273.79L191.96 275.2L195.14 272.92L199.05 272.7L203.5 274.22L213.02 276.19L216.09 280.76L217.79 280.55L222.23 268.66L218 263.11L220.64 257.55L222.87 254.93L213.55 251.55L202.61 242.42Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-diego-bukid",
+      "psgc": "0405619058",
+      "name": "San Diego (Bukid)",
+      "poblacion": false,
+      "population_2020": 373,
+      "population_2015": 463,
+      "area_km2": 6.01,
+      "neighbors": [
+        "0405619006",
+        "0405619008",
+        "0405619017",
+        "0405619018",
+        "0405619051",
+        "0405619056"
+      ],
+      "path": "M508.21 337.74L503.92 332.58L501.19 331.52L497.15 332.22L493.67 330.05L469.27 322.41L469.49 342.51L466.75 346.91L463.9 349.96L463.68 351.66L455.68 356.06L455.68 359.45L458.75 359.9L463.25 363.4L464.34 365.54L464.56 369.72L463.25 372.09L463.9 375.59L462.59 384.51L465 387.56L464.78 391.51L461.82 392.87L460.29 390.72L456.78 393.54L455.68 400.54L452.07 406.07L455.79 412.4L452.66 415.25L454.98 416.53L461.16 416.35L459.96 421.54L465.77 421.43L469.6 425.49L473.77 425.95L478.81 426.38L483.44 425.71L485.16 427.49L490.01 426.04L493.46 427.93L498.74 427.04L499.71 426.04L500.42 418.39L504.45 418.16L508.87 422.16L511.67 419.39L515.33 417.94L517.27 419.27L528.63 419.2L528.16 416.37L524.81 414.72L530.09 410.62L528.15 404.4L524.16 397.19L522.33 395.97L523.19 393.31L522.12 383.43L522.66 379.77L520.82 377.22L523.95 367.34L520.72 365.56L516.2 365.01L515.55 359.66L517.04 355.28L515.76 348.58L513.17 348.92L511.99 346.03L513.17 340.15Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-diego-poblacion",
+      "psgc": "0405619041",
+      "name": "San Diego (Poblacion)",
+      "poblacion": true,
+      "population_2020": 877,
+      "population_2015": 1136,
+      "area_km2": 0.07,
+      "neighbors": [
+        "0405619032",
+        "0405619035",
+        "0405619036",
+        "0405619038",
+        "0405619047"
+      ],
+      "path": "M253.6 121.08L253.16 111.54L251.4 113.75L245.78 115.34L244.5 114.86L244.32 114.9L246.46 122.2L252.1 121.24Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-isidro-kanluran",
+      "psgc": "0405619042",
+      "name": "San Isidro Kanluran",
+      "poblacion": false,
+      "population_2020": 215,
+      "population_2015": 206,
+      "area_km2": 3.91,
+      "neighbors": [
+        "0405619001",
+        "0405619027",
+        "0405619031",
+        "0405619040",
+        "0405619043"
+      ],
+      "path": "M216.09 280.76L213.02 276.19L203.5 274.22L199.05 272.7L195.14 272.92L191.96 275.2L188.68 273.79L181.59 274.55L175.14 273.35L173.99 274.07L167.72 274.52L165.56 276.3L165.12 278.76L166.75 281.99L166.31 285.44L164.37 285.44L164.69 289.68L162.63 292.02L164.8 295.81L160.36 298.37L158.96 301.93L161.88 305.84L162.63 310.18L157.44 307.28L154.3 308.51L153.44 311.74L157.01 311.52L156.47 317.87L149.44 321.66L151.38 323.22L151.6 327.12L140.24 327.34L137.64 326.56L135.91 329.13L138.18 332.25L141 332.8L140.78 337.48L138.72 338.49L136.67 342.05L136.02 346.62L139.16 346.96L136.67 350.19L137.43 352.31L132.02 351.08L129.53 352.75L127.36 356.54L131.16 361.18L134.8 361.07L138.55 362.09L144.72 359.71L149.47 359.82L151.49 362L152.4 366.86L151.73 369.61L155.73 371.03L158.79 368.43L159.02 363.67L157.52 358.8L161.04 354.25L161.04 348.12L163.91 337.22L169.31 337.22L186.08 319.73L192.8 319.73L201.29 321.43L201.73 317.79L204.71 310.98L210.89 313.25L213.42 309.5L213.86 306.21L217.39 298.6L215.96 293.37L208.35 288.26L208.35 285.88L211.7 284.47Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-isidro-silangan",
+      "psgc": "0405619043",
+      "name": "San Isidro Silangan",
+      "poblacion": false,
+      "population_2020": 102,
+      "population_2015": 252,
+      "area_km2": 3.83,
+      "neighbors": [
+        "0405619040",
+        "0405619042",
+        "0405619046",
+        "0405619055",
+        "0405619052"
+      ],
+      "path": "M231.73 293.15L228.53 291.78L226.88 289.51L227.1 285.08L224.39 284.36L217.79 280.55L216.09 280.76L211.7 284.47L208.35 285.88L208.35 288.26L215.96 293.37L217.39 298.6L213.86 306.21L213.42 309.5L210.89 313.25L204.71 310.98L201.73 317.79L201.29 321.43L192.8 319.73L186.08 319.73L169.31 337.22L163.91 337.22L161.04 348.12L161.04 354.25L157.52 358.8L159.02 363.67L163.79 363.57L166.42 365.58L171.9 360.28L173.67 363.03L179.34 361.26L181.77 357.23L185.78 356.54L187.5 359.79L190.12 358.07L195.32 359.1L198.61 358.66L202.47 360.03L204.95 358.02L208.15 356.87L208.56 354.07L210.87 352.56L212.02 347.37L210.49 343.98L207.2 342.96L208.51 337.77L212.9 336.98L215.2 338.56L219.69 337.54L224.63 340.7L226.93 325.8L233.94 321.96L237.89 319.25L239.2 324.22L238.66 327.27L242.05 329.19L247.53 326.82L251.48 328.85L252.9 325.91L256.08 326.03L259.37 328.74L267.04 323.88L271.67 322.77L272.96 321.62L259.92 307.29L255.64 303L252.36 302.09L249.4 303.9L242.16 302.32L235.81 299.72L233.28 296.79Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-juan-de-jesus",
+      "psgc": "0405619044",
+      "name": "San Juan de Jesus",
+      "poblacion": false,
+      "population_2020": 328,
+      "population_2015": 293,
+      "area_km2": 0.87,
+      "neighbors": [
+        "0405619007",
+        "0405619012",
+        "0405619020",
+        "0405619029"
+      ],
+      "path": "M206.84 162.95L204.01 161.44L197.94 161.98L198.57 165.32L195.32 164.68L191.97 165.54L188.09 164.68L188.51 169.42L184.11 172.55L183.48 177.62L181.18 177.19L176.67 181.29L174.79 186.9L175.1 190.35L173.53 193.37L175.63 195.85L176.26 199.42L178.66 203.73L179.29 208.59L183.9 209.77L187.46 214.2L191.02 212.04L192.8 212.47L195.32 204.38L195.42 197.58L193.33 195.85L193.12 192.94L190.08 189.38L189.24 184.31L191.34 184.1L197.52 175.68L202.96 175.9L205.48 175.25L204.54 170.72L202.23 170.72Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-san-vicente",
+      "psgc": "0405619045",
+      "name": "San Vicente",
+      "poblacion": false,
+      "population_2020": 2651,
+      "population_2015": 2900,
+      "area_km2": 8.82,
+      "neighbors": [
+        "0405619008",
+        "0405619009",
+        "0405619017",
+        "0405619023",
+        "0405619048",
+        "0405619056"
+      ],
+      "path": "M592.6 172.02L590.63 175.47L589.66 180.47L587.33 183.95L587.78 186.5L580.35 186.35L574.35 188.28L575.03 190.29L570.52 190.83L565.57 192.99L563.09 192.3L553.49 193.53L548.69 197.01L547.63 194.46L541.63 193.15L536.67 193.78L535.63 197.09L532.78 196.94L533.38 201.11L535.63 202.27L532.63 205.67L528.2 204.2L526.92 206.21L522.42 205.67L519.49 210.31L512.66 209.84L515.67 214.71L515.52 221.59L513.94 224.3L517.17 226.08L519.94 229.4L519.04 233.26L521.67 238.13L527.22 245.4L527.82 248.72L525.8 252.2L521.44 254.68L521.97 260.55L517.99 265.57L517.77 267.04L522.2 274.23L522.42 276.63L524.9 277.48L530 283.58L539.3 293.71L543.43 301.29L548.16 301.36L549.59 307.93L547.03 310.48L550.94 313.27L549.51 319.53L550.71 320.92L554.16 318.37L554.54 322.7L562.12 333.05L567 335.22L568.5 342.25L570 343.18L572.77 348.05L574.58 349.05L576.68 348.75L579.08 343.57L582.38 343.57L584.33 344.96L587.41 343.57L591.68 344.96L594.21 347.84L596.4 338.04L597.5 325.73L601.16 305.38L601.77 290.93L600.43 288.04L592.26 283.39L591.89 279.75L594.82 275.73L594.45 272.96L592.38 271.21L594.09 266.81L592.99 263.92L587.5 267.06L585.3 265.93L585.3 261.53L582.25 262.79L582.5 267.69L577.99 266.31L576.16 264.17L576.16 259.77L574.69 256.88L570.91 252.23L566.03 250.48L565.18 242.18L559.81 242.56L557.13 239.42L553.84 241.43L552.37 240.05L550.3 231.51L553.71 227.86L553.59 211.66L555.18 209.02L563.84 209.02L567.13 210.15L569.81 209.65L571.64 212.79L574.08 211.4L577.01 214.54L580.3 213.29L586.4 215.55L593.64 213.54L597.14 214.59L598.92 213.36L598.57 209.51L596.74 207.36L599.23 203.27L596.35 201.79L598.74 199.83L600.12 195.86L605.25 196.24L605 193.49L606.3 189.69L608.77 188.41L609.99 185.45L608.62 183.24L606.04 184.93L604.57 180.6L602.88 178.52L598.21 175.77L592.01 173.96Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-sastre",
+      "psgc": "0405619046",
+      "name": "Sastre",
+      "poblacion": false,
+      "population_2020": 1103,
+      "population_2015": 930,
+      "area_km2": 2.58,
+      "neighbors": [
+        "0405619029",
+        "0405619037",
+        "0405619040",
+        "0405619043",
+        "0405619055",
+        "0405619053"
+      ],
+      "path": "M256.1 244.19L255.77 242.15L252.13 241.47L249.81 235.67L245.29 228.75L240.11 227.16L237.9 223.63L236.17 218.8L237.3 217.36L234.04 213.98L231.62 215.23L229.41 214.55L216.73 222.34L215.56 223.43L215.35 228.33L216.73 234.98L213.76 234.11L209 230.73L205.93 231.71L204.24 240L201.59 240.65L202.61 242.42L213.55 251.55L222.87 254.93L220.64 257.55L218 263.11L222.23 268.66L217.79 280.55L224.39 284.36L227.1 285.08L226.88 289.51L228.53 291.78L231.73 293.15L232.39 289.4L234.04 286.56L239.45 285.42L240.44 284.17L238.12 280.43L245.29 273.04L246.5 270.88L251.47 269.64L254.88 266.68L257.31 266.46L256.54 262.25L259.74 260.09L260.95 255.21L263.05 255.89L263.38 253.17L258.41 245.78Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-tabing-dagat",
+      "psgc": "0405619047",
+      "name": "Tabing Dagat",
+      "poblacion": true,
+      "population_2020": 2867,
+      "population_2015": 2924,
+      "area_km2": 0.1,
+      "neighbors": [
+        "0405619010",
+        "0405619032",
+        "0405619041"
+      ],
+      "path": "M269.57 116.28L261.64 115.84L258.54 113.06L259.68 110.81L253.16 111.54L253.6 121.08L264.58 119.86Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-tumayan",
+      "psgc": "0405619048",
+      "name": "Tumayan",
+      "poblacion": false,
+      "population_2020": 272,
+      "population_2015": 456,
+      "area_km2": 3.32,
+      "neighbors": [
+        "0405619004",
+        "0405619008",
+        "0405619014",
+        "0405619023",
+        "0405619045"
+      ],
+      "path": "M512.81 207.6L509.89 206.91L503.16 208.9L500.06 206.83L498.03 203.81L495.03 203.35L491.2 199.87L488.28 201.8L486.7 204.2L484.37 203.2L481.15 205.75L479.72 204.97L477.17 200.18L474.54 201.73L468.99 200.88L469.07 198.79L466.29 197.01L461.04 197.79L460.74 195.16L456.98 194.46L453.91 197.24L452.93 199.72L445.2 200.88L442.65 207.52L442.95 211L440.32 212.32L438.52 215.64L435.07 215.18L436.42 220.05L435.97 221.98L432.14 225.53L434.89 229.98L438.43 227.21L440.27 226.92L441.12 230.41L442.9 230.06L446.49 226.63L450.74 227.35L453.92 224.45L456.4 224.73L458.09 226.77L460.64 227.21L465.03 229.54L469.98 227.5L471.82 233.04L480.02 234.79L498.49 247.43L500.95 250.62L504.85 258.6L512.78 265.37L517.99 265.57L521.97 260.55L521.44 254.68L525.8 252.2L527.82 248.72L527.22 245.4L521.67 238.13L519.04 233.26L519.94 229.4L517.17 226.08L513.94 224.3L515.52 221.59L515.67 214.71L512.66 209.84Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-arcaya",
+      "psgc": "0405619049",
+      "name": "Villa Arcaya",
+      "poblacion": false,
+      "population_2020": 2091,
+      "population_2015": 2137,
+      "area_km2": 2.3,
+      "neighbors": [
+        "0405619021",
+        "0405619022",
+        "0405619050"
+      ],
+      "path": "M141.1 60.85L136.5 57.5L129.53 57.08L123.3 58.56L116.66 57.92L112.07 56.5L103.04 50.73L98.89 49.21L97.7 51.07L98.12 54.53L94.87 56.14L93.09 62.51L90.37 65.64L89.11 68.66L87.02 70.28L87.12 73.08L89.43 75.35L88.27 76.97L88.38 80.74L89.64 83.33L94.66 89.05L97.7 94.23L92.78 95.31L90.37 99.73L91.1 103.72L92.88 105.34L96.23 106.2L96.76 107.82L103.96 111.3L108.54 108.95L109.46 114.7L116.34 114.08L120.43 111.17L122.77 107.59L123.21 104.84L126.46 104.62L129.2 101.34L129.5 99.36L126.54 96.54L124.47 89.76L126.03 81.59L125.21 77.07L129.14 74.14L132.62 74.62L138.21 69.52L137.57 64.81Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-bota",
+      "psgc": "0405619050",
+      "name": "Villa Bota",
+      "poblacion": false,
+      "population_2020": 3093,
+      "population_2015": 2835,
+      "area_km2": 4.16,
+      "neighbors": [
+        "0405619007",
+        "0405619012",
+        "0405619022",
+        "0405619039",
+        "0405619049"
+      ],
+      "path": "M203.36 73.46L198.51 71.79L187.71 68.91L185 66.52L175.32 65.08L169.56 63.36L164.76 63.88L158.57 62.52L148.66 62.96L141.1 60.85L137.57 64.81L138.21 69.52L132.62 74.62L129.14 74.14L125.21 77.07L126.03 81.59L124.47 89.76L126.54 96.54L129.5 99.36L129.2 101.34L126.46 104.62L123.21 104.84L122.77 107.59L120.43 111.17L116.34 114.08L114.88 119.58L122.32 125.19L121.48 128.32L123.15 132.63L123.26 136.63L127.45 145.47L128.18 145.69L131.43 143.31L132.68 138.68L136.87 135.65L139.39 139.65L144.52 125.41L144 124.11L153 118.18L158.97 124.11L163.9 120.87L164 123.25L166.83 125.51L170.5 122.06L170.91 115.16L179.08 110.95L180.13 111.27L179.82 107.71L175.73 101.56L176.36 95.95L183.27 97.14L185.05 96.28L190.29 81.82L196.26 83.11L197.1 81.17L201.63 82.65L204.98 78.75L203.08 75.52Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-fuerte",
+      "psgc": "0405619051",
+      "name": "Villa Fuerte",
+      "poblacion": false,
+      "population_2020": 664,
+      "population_2015": 815,
+      "area_km2": 6.52,
+      "neighbors": [
+        "0405619006",
+        "0405619008",
+        "0405619033",
+        "0405619058"
+      ],
+      "path": "M469.27 322.41L456.78 326.48L446.8 324.67L442.2 317.9L435.51 314.51L426.44 314.97L425.76 317L427.51 321.51L424.99 323.88L420.39 325.01L421.16 328.17L418.63 329.53L397.59 366.33L395.33 367.09L398.36 373.78L394.19 376.61L396.27 380.56L393.1 384.62L394.19 386.66L393.64 389.82L387.94 391.17L387.51 399.75L398.58 401.56L396.71 404.61L392.11 404.72L393.1 405.96L394.85 413.19L396.82 415.33L401.54 417.59L407.02 419.17L412.39 414.88L418.96 421.54L421.92 423.01L422.03 426.62L425.54 426.17L427.73 427.19L429.49 425.49L432.88 425.49L435.51 422.45L437.6 423.24L443.63 423.46L445.93 421.77L446.26 419.17L448.56 417.14L451.52 417.14L452.66 415.25L455.79 412.4L452.07 406.07L455.68 400.54L456.78 393.54L460.29 390.72L461.82 392.87L464.78 391.51L465 387.56L462.59 384.51L463.9 375.59L463.25 372.09L464.56 369.72L464.34 365.54L463.25 363.4L458.75 359.9L455.68 359.45L455.68 356.06L463.68 351.66L463.9 349.96L466.75 346.91L469.49 342.51Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-m-principe",
+      "psgc": "0405619055",
+      "name": "Villa M. Principe",
+      "poblacion": false,
+      "population_2020": 757,
+      "population_2015": 720,
+      "area_km2": 2.78,
+      "neighbors": [
+        "0405619025",
+        "0405619043",
+        "0405619046",
+        "0405619052",
+        "0405619053",
+        "0405619054"
+      ],
+      "path": "M263.05 255.89L260.95 255.21L259.74 260.09L256.54 262.25L257.31 266.46L254.88 266.68L251.47 269.64L246.5 270.88L245.29 273.04L238.12 280.43L240.44 284.17L239.45 285.42L234.04 286.56L232.39 289.4L231.73 293.15L233.28 296.79L235.81 299.72L242.16 302.32L249.4 303.9L252.36 302.09L255.64 303L259.92 307.29L272.96 321.62L271.67 322.77L277.93 330.03L276.03 332.24L286.34 331.45L290.83 326.48L291.93 323.99L301.13 324.33L302.48 321.74L301.2 320.87L302.64 316.39L300.05 311.72L294.47 312.3L294.56 309.56L291.36 302.89L288.79 301.89L287.64 298.78L289.77 296.77L291.63 292.47L289.24 287.99L289.95 283.51L285.07 281.14L285.15 276.84L283.11 272.36L281.78 273.19L277.97 272.27L272.91 274.38L266.96 257.56Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-mendoza",
+      "psgc": "0405619052",
+      "name": "Villa Mendoza",
+      "poblacion": false,
+      "population_2020": 222,
+      "population_2015": 209,
+      "area_km2": 1.42,
+      "neighbors": [
+        "0405619043",
+        "0405619055"
+      ],
+      "path": "M271.67 322.77L267.04 323.88L259.37 328.74L256.08 326.03L252.9 325.91L251.48 328.85L247.53 326.82L242.05 329.19L238.66 327.27L239.2 324.22L237.89 319.25L233.94 321.96L226.93 325.8L224.63 340.7L219.69 337.54L215.2 338.56L212.9 336.98L208.51 337.77L207.2 342.96L210.49 343.98L212.02 347.37L210.87 352.56L208.56 354.07L208.15 356.87L204.95 358.02L214.63 359.93L211.96 362.34L215.97 364.98L224.41 363.28L229.34 360.12L229.67 355.49L232.3 353.58L230.32 350.08L233.39 347.93L260.36 340.37L266.61 336.53L276.03 332.24L277.93 330.03Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-nava",
+      "psgc": "0405619059",
+      "name": "Villa Nava",
+      "poblacion": false,
+      "population_2020": 3462,
+      "population_2015": 3503,
+      "area_km2": 0.85,
+      "neighbors": [
+        "0405619003",
+        "0405619010",
+        "0405619026",
+        "0405619032",
+        "0405619037",
+        "0405619038"
+      ],
+      "path": "M245.49 162.95L249.99 163.92L250.31 168.88L253.87 169.21L256.17 165.97L259.21 167.8L261.62 167.48L263.5 161.87L271.99 153.67L269.79 151.84L271.25 148.28L269.06 146.12L263.4 146.01L262.14 145.04L262.81 140.67L259.85 139.92L257.71 137.95L257.21 134.83L254.42 131.11L255.09 126.34L252.84 127.83L248.22 130.12L243.48 130.19L244.76 133.71L244.23 136.73L245.28 142.13L244.65 144.39L237.62 150.3L240.86 155.05L242.73 162.11Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-padua",
+      "psgc": "0405619053",
+      "name": "Villa Padua",
+      "poblacion": false,
+      "population_2020": 2399,
+      "population_2015": 2341,
+      "area_km2": 7.15,
+      "neighbors": [
+        "0405619010",
+        "0405619060",
+        "0405619034",
+        "0405619037",
+        "0405619046",
+        "0405619055",
+        "0405619054"
+      ],
+      "path": "M340.21 141.38L339.71 139.99L335.42 137.64L333.96 134L334.98 125.38L322.48 119.74L321.06 125.8L321.09 130.52L324.73 130.52L322.95 134.82L318.6 135.18L308.84 142.49L309.55 143.95L301.75 144.78L298.82 147.34L294.91 147.34L291.1 149.35L287.99 149.8L286.75 152.82L289.86 153.46L290.3 155.2L283.91 158.58L280.81 162.33L277.35 164.61L275.13 167.72L272.02 169.82L273.53 171.56L274.51 179.69L276.59 182.84L276.29 188.93L272.38 191.3L270.07 191.11L265.1 192.58L261.2 196.14L258.62 192.39L256.32 192.06L252.68 195.58L253.56 199.67L255.99 204.89L259.85 206.6L259.74 209.32L257.97 212.5L260.84 213.07L259.52 216.25L255.33 219.2L256.43 223.07L256.1 226.7L267.57 231.59L268.23 234.2L261.28 235.56L259.95 236.63L259.87 242.2L256.1 244.19L258.41 245.78L263.38 253.17L263.05 255.89L266.96 257.56L272.91 274.38L277.97 272.27L281.78 273.19L283.11 272.36L289.32 267.8L293.85 259.75L296.42 259.66L297.75 257.83L303.25 254.27L307.43 252.99L311.51 250.89L311.68 248.6L307.87 242.2L307.96 239.37L310.18 238.46L311.33 232.79L307.96 230.14L307.69 226.12L308.93 218.44L310.71 216.8L314.26 217.16L313.55 213.96L316.92 212.14L315.23 209.12L314.61 202.45L311.24 197.7L313.72 197.79L316.92 195.32L319.76 194.86L321.27 190.75L322.24 185.08L326.95 181.79L326.95 178.96L329.96 177.77L332.54 173.11L335.91 169.55L335.91 164.34L333.6 162.78L332.09 159.49L335.46 158.94L337.32 156.14L336.27 152.38L340.12 146.95Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-perez",
+      "psgc": "0405619054",
+      "name": "Villa Perez",
+      "poblacion": false,
+      "population_2020": 703,
+      "population_2015": 819,
+      "area_km2": 2.33,
+      "neighbors": [
+        "0405619024",
+        "0405619025",
+        "0405619034",
+        "0405619055",
+        "0405619053"
+      ],
+      "path": "M334.22 253.54L330.67 250.25L326.68 251.53L326.24 256.74L320.38 256.83L317.1 259.94L312.31 262.13L308.22 261.95L307.43 252.99L303.25 254.27L297.75 257.83L296.42 259.66L293.85 259.75L289.32 267.8L283.11 272.36L285.15 276.84L285.07 281.14L289.95 283.51L289.24 287.99L291.63 292.47L289.77 296.77L287.64 298.78L288.79 301.89L291.36 302.89L294.56 309.56L294.47 312.3L300.05 311.72L305.3 311.94L304.67 309.56L309.47 308.19L310.35 304.9L315.85 296.95L318.6 290.92L321 290L320.91 286.17L327.66 287.35L331.91 289.55L333.51 288.72L337.33 282.69L345.31 267.98L342.03 267.06L342.65 264.41L338.13 260.39Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-tanada",
+      "psgc": "0405619056",
+      "name": "Villa Tañada",
+      "poblacion": false,
+      "population_2020": 151,
+      "population_2015": 194,
+      "area_km2": 3.53,
+      "neighbors": [
+        "0405619008",
+        "0405619017",
+        "0405619058",
+        "0405619045"
+      ],
+      "path": "M574.58 349.05L572.77 348.05L570 343.18L568.5 342.25L567 335.22L562.12 333.05L554.54 322.7L554.16 318.37L550.71 320.92L549.51 319.53L550.94 313.27L547.03 310.48L549.59 307.93L548.16 301.36L543.43 301.29L539.3 293.71L539.36 296.2L536.23 306.75L532.24 312.07L530.74 317.51L526.53 319.84L519.64 326.17L514.68 328.94L508.76 330.72L508.21 337.74L513.17 340.15L511.99 346.03L513.17 348.92L515.76 348.58L517.04 355.28L515.55 359.66L516.2 365.01L520.72 365.56L523.95 367.34L520.82 377.22L522.66 379.77L526 378.99L530.09 381.88L536.34 377.66L540.11 383.54L544.96 384.76L547.44 384.32L554.55 380.66L558.96 374.11L559.61 370.56L563.38 365.01L565.43 360.9L570.28 360.24L569.74 357.79L576.63 354.13L576.85 351.58Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    },
+    {
+      "id": "barangay-villa-victoria",
+      "psgc": "0405619057",
+      "name": "Villa Victoria",
+      "poblacion": false,
+      "population_2020": 357,
+      "population_2015": 351,
+      "area_km2": 3.21,
+      "neighbors": [
+        "0405619007",
+        "0405619011",
+        "0405619030",
+        "0405619031"
+      ],
+      "path": "M127.24 214.63L126.71 211.93L123.68 212.47L122.32 210.85L116.34 210.96L114.98 209.99L109.22 214.09L106.6 212.25L106.81 206.32L103.04 204.81L98.37 205.2L96.31 209.55L92.63 208.32L86.04 208.32L83.44 209.77L79.22 210.11L75.11 217.24L68.72 222.25L65.9 226.17L59.64 228.61L57.04 233.29L54.98 232.62L52.06 234.74L54.23 240.2L58.34 242.09L62.88 248L65.8 248L65.7 254.02L60.29 257.25L60.5 259.7L65.7 259.81L65.91 263.38L68.18 263.71L70.24 266.83L71.86 275.3L73.05 278.2L81.27 276.97L82.25 278.76L85.71 279.42L87.98 277.19L91.01 277.42L92.96 274.74L97.07 277.75L96.21 267.05L98.37 265.72L100.53 260.92L102.48 260.03L103.99 256.36L102.48 254.24L102.91 250.11L108.54 246.77L109.73 241.42L109.84 237.63L112.97 235.52L113.3 231.95L116.44 229.5L116.55 225.15L119.79 219.58Z",
+      "source_org": "NAMRIA and PSA, via OCHA COD-AB (CC BY-IGO)",
+      "source_label": "boundaries and codes",
+      "source_url": "https://data.humdata.org/dataset/cod-ab-phl",
+      "retrieved": "2026-12-30",
+      "status": "needs-review",
+      "note": "Compare names, codes and census counts with the PSA before marking verified. area_km2 is measured from the shapes and totals 185.17, not the 189.65 usually published for the town.",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "by": "brand-agent",
+          "change": "Imported from the Better Gumaca branding kit. See the shared source list for census, town proper and map credits."
+        }
+      ]
+    }
+  ]
+}
