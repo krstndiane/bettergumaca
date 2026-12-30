@@ -1,19 +1,19 @@
 [
   {
     "id": "issue-transparency-link",
-    "title": "The sitemap's \"Philippines Transparency Seal\" link opens a news article",
-    "what": "On the official sitemap, the Transparency Seal entry points to /transparency/, which redirects to a flag-raising news post. The working page is /transparency-seal/, which the homepage links to correctly.",
-    "why": "A resident following the sitemap to find budget documents lands on an unrelated news item.",
+    "title": "Fixed: the sitemap's Transparency Seal link now opens the right page",
+    "what": "On 2026-12-30 the sitemap linked to /transparency-seal/, the working page. The old address /transparency/ still opens a flag-raising news post. On 2026-11-18 the sitemap used that old address.",
+    "why": "Residents using the sitemap now reach the Transparency Seal page. Old links or bookmarks to /transparency/ still land on an unrelated news item.",
     "where": "https://gumaca.gov.ph/sitemap/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-town-profile-404",
-    "title": "The sitemap's \"Town Profile\" link returns a 404",
-    "what": "The sitemap links to /town-profile-2/, which returns \"Page not found\". The homepage links to /town-profile/, which works.",
-    "why": "Two links with the same label lead to different places, and one is a dead end.",
+    "title": "Fixed: the sitemap's \"Town Profile\" link now works",
+    "what": "On 2026-12-30 the sitemap linked to /town-profile/, which works. The old address /town-profile-2/ still shows \"Page not found\". On 2026-11-18 the sitemap used that old address.",
+    "why": "Residents using the sitemap now reach the Town Profile. Old links or bookmarks to /town-profile-2/ are still a dead end.",
     "where": "https://gumaca.gov.ph/sitemap/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-meo-missing",
@@ -25,19 +25,19 @@
   },
   {
     "id": "issue-transparency-empty",
-    "title": "All 20 mandated disclosure categories are marked \"To be published\"",
-    "what": "The official Transparency Seal page lists 7 Transparency Seal categories and 13 Full Disclosure Policy categories, every one with the status \"To be published\".",
-    "why": "No budget, procurement, fund-utilisation or audit document is available from the municipal website. The page itself states this plainly.",
+    "title": "10 of the 20 mandated disclosure categories are still marked \"To be published\"",
+    "what": "On 2026-12-30 the official Transparency Seal page marked 9 categories \"Published\", 1 \"Utilization reports to be published\" and 10 \"To be published\". The same page still says \"None have been uploaded yet\", although it links to uploaded files. On 2026-11-18 all 20 were marked \"To be published\".",
+    "why": "Residents can now open the 2026 budget, audit reports for 2023 to 2025 and other files from the page. Bid results, the procurement plan and several fund reports are still marked \"To be published\".",
     "where": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-assessor-charter",
     "title": "The Municipal Assessor's Citizen's Charter is pending upload",
     "what": "The office page says the Charter PDF is pending upload.",
-    "why": "Real property tax enquiries have no published fees or processing times.",
+    "why": "Most of the office's services show \"Pending confirmation\" instead of a fee and processing time. Only the Certified True Copy of Tax Declaration shows a time, \"35–50 Minutes\".",
     "where": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-ledipo-services",
@@ -45,7 +45,7 @@
     "what": "The office page states its frontline services have not yet been supplied to the municipal website team.",
     "why": "Business and investment enquiries have no published steps.",
     "where": "https://gumaca.gov.ph/ledipo-gumaca/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-oma-hours",
@@ -53,6 +53,6 @@
     "what": "The office directory block shows no hours.",
     "why": "Farmers and fisherfolk cannot tell when to visit.",
     "where": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   }
 ]

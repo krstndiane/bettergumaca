@@ -4,13 +4,19 @@
     "document": "Agency Profile: mandate, functions, and names, positions and contact information of municipal officials",
     "frequency": "One-off, kept current",
     "mandate": "Transparency Seal",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View Offices and Departments",
+        "url": "https://gumaca.gov.ph/offices-and-departments/"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"Mandates, functions and contact details of each office\". A person must check that the link opens the right page.",
     "history": [
       {
         "date": "2026-11-18",
@@ -21,6 +27,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -29,13 +40,27 @@
     "document": "Annual Reports covering at least the last three years",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "CY 2025 Audit Report",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-Annual-Audit-Report-for-CY-2025.pdf"
+      },
+      {
+        "label": "CY 2024 Audit Report",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-Annual-Audit-Report-for-CY-2024.pdf"
+      },
+      {
+        "label": "CY 2023 Audit Report",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-Annual-Audit-Report-for-CY-2023.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"Annual Audit Reports (Commission on Audit) for CY 2023, 2024 and 2025\". A person must check that each link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -46,6 +71,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -54,13 +84,19 @@
     "document": "Approved Budget and corresponding targets",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/Gumaca-Annual-Budget-2026.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -71,6 +107,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -79,13 +120,19 @@
     "document": "Major Programs and Projects, categorised by the five Key Result Areas",
     "frequency": "Annual",
     "mandate": "Transparency Seal",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-AIP-2026.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"Annual Investment Program (AIP) CY 2026, SB Resolution No. 773-2025\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -96,6 +143,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -104,13 +156,19 @@
     "document": "Program or Project Beneficiaries, where applicable",
     "frequency": "Per program",
     "mandate": "Transparency Seal",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View AIP",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-AIP-2026.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"Target outputs per project are listed in the AIP CY 2026\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -121,6 +179,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -133,7 +196,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -146,6 +209,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -158,7 +226,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -171,6 +239,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -179,13 +252,19 @@
     "document": "Annual Budget",
     "frequency": "By calendar year",
     "mandate": "Full Disclosure Policy",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/Gumaca-Annual-Budget-2026.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"FY 2026, Appropriation Ordinance No. 49, Series of 2025 (PHP 409,713,150.00)\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -196,6 +275,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -208,7 +292,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -221,6 +305,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -229,13 +318,23 @@
     "document": "GAD (Gender and Development) Accomplishment Report",
     "frequency": "Annual",
     "mandate": "Full Disclosure Policy",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/11/Gumaca-GAD-AR-2025.pdf"
+      },
+      {
+        "label": "View 2026 GAD Plan",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-GAD-Plan-2026-SB-Resolutions_1.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"FY 2025 Accomplishment Report (approved January 14, 2026); CY 2026 GAD Plan (SB Resolution No. 773 B-2025)\". A person must check that each link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -246,6 +345,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -254,13 +358,19 @@
     "document": "Trust Fund Utilisation",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-Trust-Fund-Utilization-Q4-2025-to-Q3-2026.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"FDP Form 6: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -271,6 +381,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -279,13 +394,19 @@
     "document": "20% Development Fund Utilisation (National Tax Allotment component)",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
-    "official_status": "To be published",
+    "official_status": "Utilization reports to be published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View 2026 plan",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Gumaca-20pct-Development-Fund-2026_1.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"Approved CY 2026 PPAs: PHP 71,822,630.00 (SB Resolution No. 773 D-2025)\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -296,6 +417,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Utilization reports to be published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -308,7 +434,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -321,6 +447,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -333,7 +464,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -346,6 +477,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -358,7 +494,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -371,6 +507,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -383,7 +524,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -396,6 +537,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -404,13 +550,19 @@
     "document": "Statement of Unliquidated Cash Advances",
     "frequency": "Quarterly",
     "mandate": "Full Disclosure Policy",
-    "official_status": "To be published",
+    "official_status": "Published",
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
+    "links": [
+      {
+        "label": "View PDF",
+        "url": "https://gumaca.gov.ph/wp-content/uploads/2026/12/Quarterly-Unliquidated-Cash-Advances.pdf"
+      }
+    ],
     "status": "needs-review",
-    "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
+    "note": "The official page says: \"FDP Form 12: Q4 2025, Q1 2026, Q2 2026, Q3 2026\". A person must check that the link opens the right document.",
     "history": [
       {
         "date": "2026-11-18",
@@ -421,6 +573,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Official status changed from \"To be published\" to \"Published\" on the Transparency Seal page. Page text and links added. The contents of the linked files were not checked."
       }
     ]
   },
@@ -433,7 +590,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -446,6 +603,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -458,7 +620,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -471,6 +633,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   },
@@ -483,7 +650,7 @@
     "source_org": "Municipality of Gumaca (official website)",
     "source_label": "Transparency Seal page",
     "source_url": "https://gumaca.gov.ph/transparency-seal/",
-    "retrieved": "2026-11-18",
+    "retrieved": "2026-12-30",
     "status": "needs-review",
     "note": "A person must check whether the official Transparency Seal page still lists this as \"To be published\".",
     "history": [
@@ -496,6 +663,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Rechecked, no change"
       }
     ]
   }
