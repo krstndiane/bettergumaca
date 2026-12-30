@@ -9,8 +9,8 @@ Kept by the Lead. Last updated 2026-12-30.
 | L1 | Lead | Done locally | Goes out with Diane's first push |
 | S1 | Site | Done | Merged to local `main` 2026-12-30 with Diane's approval |
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
-| D1 | Data | Merged | 8 hotlines, 17 offices. The 2 new hotlines and 3 new offices still need a Checker |
-| D2 | Data | Part merged, part blocked | 17 new services. MCRO (20) and RHU (25) wait for the charter PDFs. Follow-up edits need a Checker |
+| D1 | Data | Checked, waiting for O4 | 8 hotlines, 17 offices. All 15 hotline numbers matched the official page on 2026-12-30. Reviewers: is the PESO office phone also a staff member's own number? |
+| D2 | Data | Part checked, part blocked | 17 new services, all matched. MCRO (20) and RHU (25) wait for the charter PDFs |
 | D5 | Data | Merged, being checked | 120 of 122. Two left out because they concern named employees' leave credits. The two franchises (3394, 3622) were added after the check started |
 | O3 | Diane | Part done | Directory row updated in pull request 621. Left: connect Vercel |
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
@@ -19,7 +19,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Assigned | On `data-d4-records`. Search log goes under Empty searches below |
 | D2b | Data | Being checked | 13 Engineering Office services on `data-d2b-engineering`, not merged yet. Most fees are schedules, so they are null with the page number. Planning and human resources charters also open |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | 3 running | Ordinances; Engineering Office services; and the earlier additions no Checker had seen |
+| C1 | Checker | 2 running | Ordinances; Engineering Office services. Done: D1, D2, D3 and the two franchises |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
