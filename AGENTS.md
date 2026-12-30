@@ -17,6 +17,7 @@ Better Gumaca is an independent, unofficial civic portal for the Municipality of
 | Lead | `docs/`, `AGENTS.md`, `CLAUDE.md` | Write site code or data |
 | Data | `data/` | Set a record to `verified` |
 | Site | `src/`, `scripts/`, `.github/`, `README.md` | Change facts in `data/` |
+| Brand (S7) | Same as Site, plus adding `data/barangays.json` from Diane's branding kit | Change facts in `data/` |
 | Checker | Nothing | Fix what it finds |
 | Budget | `portal.config.ts` in its own repo | Touch this repo |
 

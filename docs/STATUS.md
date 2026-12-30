@@ -19,8 +19,10 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Checked and merged, waiting for O4 | 40 projects, all matched on 2026-12-30. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
 | D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service |
-| S5 | Site | Assigned | Links, accessibility, keyboard and contrast, plus small tricycle page fixes |
+| S5 | Site | Narrowed | Links, tricycle page fixes and Filipino labels only. Layout, keyboard and contrast checks move to after S7 |
 | C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
+| S7 | Brand (Codex, GPT-6.3 Astra) | Assigned | Diane's branding kit: new look, homepage, barangay map and 59 barangay pages, on `brand-ui` |
+| D6 | Data | Waiting | S7. Compare barangay names, codes and populations with PSA itself; the kit took populations from PhilAtlas, the town proper list from Wikipedia and the fort location from Wikidata |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | T1 | Diane | Collecting | Signed consent forms from tricycle drivers and TODA dispatchers |
 | T2 | Site | Merged | Tricycle page, tested with made-up records. Shows an empty state until real forms are in. Needs a removal contact from Diane |
