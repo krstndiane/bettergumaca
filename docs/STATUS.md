@@ -19,11 +19,11 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Checked and merged, waiting for O4 | 40 projects, all matched on 2026-12-30. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md) |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
 | D2c | Data | Checked and merged, waiting for O4 | 8 planning services and 1 human resources service |
-| S5 | Site | Waiting | T2. Links, accessibility, keyboard and contrast |
+| S5 | Site | Assigned | Links, accessibility, keyboard and contrast, plus small tricycle page fixes |
 | C1 | Checker | Up to date | Done: D1, D2, D2b, D2c, D3, D4, D5 |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | T1 | Diane | Collecting | Signed consent forms from tricycle drivers and TODA dispatchers |
-| T2 | Site | Assigned | Tricycle page, built and tested with made-up records |
+| T2 | Site | Merged | Tricycle page, tested with made-up records. Shows an empty state until real forms are in. Needs a removal contact from Diane |
 | B1 | Budget | Waiting | O5 |
 
 ## Deviations from the plan
