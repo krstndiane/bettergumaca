@@ -1,0 +1,93 @@
+[
+  {
+    "priority": "P1",
+    "title": "Transcribe the five published Citizen's Charter PDFs into structured services",
+    "why": "This is the single most useful thing for residents: requirements, fees and processing times per service, searchable across offices. Only 6 of roughly 50 services are listed individually so far.",
+    "where": "The MCRO, RHU, OMA, MSWDO and MBO Charter PDFs linked on this site.",
+    "effort": "High: one office at a time, about an hour each"
+  },
+  {
+    "priority": "P1",
+    "title": "Test every link and charter PDF",
+    "why": "Links were copied from the official pages but could not be opened from the build environment, so none has been confirmed to work.",
+    "where": "Run npm run check-links on a machine with internet access, then record the results.",
+    "effort": "Low"
+  },
+  {
+    "priority": "P1",
+    "title": "Find the budget and procurement records elsewhere",
+    "why": "The municipal site publishes none. They may exist on national portals.",
+    "where": "DILG Full Disclosure Policy Portal (fdpp.dilg.gov.ph), DBM local budget data, PhilGEPS for procurement, COA for audit reports.",
+    "effort": "Medium: needs searching each portal for Gumaca"
+  },
+  {
+    "priority": "P1",
+    "title": "Complete the Sangguniang Bayan roster",
+    "why": "Six members were captured but the list was cut off, so no roster is published here.",
+    "where": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "effort": "Low"
+  },
+  {
+    "priority": "P2",
+    "title": "Find the COA Annual Audit Report for Gumaca",
+    "why": "No audit report has been located. Audit reports are the most independent check on municipal spending.",
+    "where": "coa.gov.ph, local government sector reports, by year.",
+    "effort": "Medium"
+  },
+  {
+    "priority": "P2",
+    "title": "Record the remaining 125 NARO ordinances",
+    "why": "NARO lists 129 Gumaca issuances; 4 are recorded here with exact titles. The rest were only seen in paraphrased form, so they were not published.",
+    "where": "naro.law.upd.edu.ph search for Gumaca, 11 pages.",
+    "effort": "Medium: mechanical but repetitive"
+  },
+  {
+    "priority": "P2",
+    "title": "Confirm the BFP landline",
+    "why": "The published number has one digit more than the other landlines.",
+    "where": "https://gumaca.gov.ph/emergency-hotlines/",
+    "effort": "Low: one phone call"
+  },
+  {
+    "priority": "P2",
+    "title": "Check whether the four-day work week changed office hours",
+    "why": "A March 2026 news report said the Mayor issued Executive Order No. WDL08-03-2026 for a four-day work week, while office pages still show Monday to Friday. News is not a primary source and the order's current status is unknown.",
+    "where": "Ask the Municipal Hall or find the executive order itself. Do not publish the change until a primary source confirms it.",
+    "effort": "Low"
+  },
+  {
+    "priority": "P2",
+    "title": "Add the barangay list",
+    "why": "Residents navigate by barangay. Nothing is published here because the barangay list was not read from a primary source.",
+    "where": "The official Town Profile page, and PSA or PSGC records for the authoritative list.",
+    "effort": "Medium"
+  },
+  {
+    "priority": "P3",
+    "title": "Add contact details for the Mayor and Vice Mayor offices",
+    "why": "Neither page publishes a phone or email.",
+    "where": "Ask the Public Information Office.",
+    "effort": "Low"
+  },
+  {
+    "priority": "P3",
+    "title": "Native-speaker review of the Filipino interface text",
+    "why": "The Filipino strings were drafted quickly and need review by Filipino speakers.",
+    "where": "src/i18n.json",
+    "effort": "Low"
+  },
+  {
+    "priority": "P3",
+    "title": "Report the broken sitemap links to the Public Information Office",
+    "why": "Two sitemap links are broken and the Engineering Office is missing from the directory. Fixing them at source helps every resident, not only this site's users.",
+    "where": "Known issues page; contact via helpdesk@gumaca.gov.ph once you decide to get in touch.",
+    "effort": "Low"
+  },
+  {
+    "priority": "P3",
+    "title": "Decide the corrections channel",
+    "why": "The corrections page cannot link to an issue tracker until the repository is published.",
+    "where": "data/site.json repo_url",
+    "effort": "Low"
+  }
+]

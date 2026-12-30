@@ -1,0 +1,456 @@
+[
+  {
+    "id": "office-mayor",
+    "name": "Office of the Municipal Mayor",
+    "short_name": "Mayor",
+    "category": "Executive",
+    "head_name": "Hon. Webster D. Letargo",
+    "head_position": "Municipal Mayor",
+    "location": "Gumaca Municipal Hall, J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": null,
+    "phones": [],
+    "emails": [],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "staff_count": 4,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Mayor page",
+    "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The office page publishes no direct phone or email. Use the Municipality's general contact details or visit the Municipal Hall.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-vice-mayor",
+    "name": "Office of the Vice Mayor",
+    "short_name": "Vice Mayor",
+    "category": "Legislative",
+    "head_name": "Hon. Rico J. Bañal",
+    "head_position": "Municipal Vice Mayor",
+    "location": "Gumaca Municipal Hall",
+    "office_hours": null,
+    "phones": [],
+    "emails": [],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/vice-mayor-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Vice Mayor page",
+    "source_url": "https://gumaca.gov.ph/vice-mayor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The official page states that office staff and service listings will be published as they become available, and gives no direct phone or email.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-sb",
+    "name": "Office of the Sangguniang Bayan",
+    "short_name": "Sangguniang Bayan",
+    "category": "Legislative",
+    "head_name": "Hon. Rico J. Bañal",
+    "head_position": "Presiding Officer (Municipal Vice Mayor)",
+    "location": "Municipal Building, 3rd Floor",
+    "office_hours": null,
+    "phones": [
+      "(042) 317-6963"
+    ],
+    "emails": [
+      "sangguniangbayan143@gmail.com"
+    ],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Sangguniang Bayan page",
+    "source_url": "https://gumaca.gov.ph/sangguniang-bayan-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "needs-review",
+    "note": "Six members were captured from the official page (Jan Carlo C. Mendoza, Elchor P. Caralian, John Genmar L. Ylagan, Geordil S. Castillo, Espedito F. Sibal, Stephanie C. Marquez), but the capture was cut off mid-list, so the roster here is incomplete. The full membership has not been recorded. Open the official page for the complete list.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page. Member list deliberately not published here because the capture was incomplete."
+      }
+    ]
+  },
+  {
+    "id": "office-mcro",
+    "name": "Office of the Municipal Civil Registrar",
+    "short_name": "MCRO",
+    "category": "Civil registration",
+    "head_name": "Paulyn Ruvinia M. Reduca",
+    "head_position": "Municipal Civil Registrar",
+    "location": "1st Floor, Gumaca Municipal Hall, J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM, Monday to Friday",
+    "phones": [
+      "0950-116-8697",
+      "(042) 317-6710"
+    ],
+    "emails": [
+      "mcrgdrive@gmail.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/mcro-citizens-charter.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Civil Registrar page",
+    "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-assessor",
+    "name": "Office of the Municipal Assessor",
+    "short_name": "Assessor",
+    "category": "Real property assessment",
+    "head_name": "Leonisa L. Dequito, MBA / REA",
+    "head_position": "Municipal Assessor",
+    "location": "1st Floor, Gumaca Municipal Hall, J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM, Monday to Friday",
+    "phones": [
+      "(042) 317-6617"
+    ],
+    "emails": [
+      "assessorgumaca_2016@yahoo.com"
+    ],
+    "charter_url": null,
+    "charter_note": "The official page states the Citizen's Charter PDF is pending upload, so no charter file is available for this office yet.",
+    "official_page": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Assessor page",
+    "source_url": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-rhu",
+    "name": "Gumaca Rural Health Unit (Municipal Health Office)",
+    "short_name": "RHU",
+    "category": "Health",
+    "head_name": "Maria Estelita C. Soriano, MD",
+    "head_position": "Municipal Health Officer",
+    "location": "J.P. Rizal Street, Brgy. Pipisik, Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM",
+    "phones": [
+      "+63 976 451 6053"
+    ],
+    "emails": [
+      "rhugumaca@gmail.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-rhu-citizens-charter.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
+    "staff_count": 22,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Gumaca Rural Health Unit (Municipal Health Office) page",
+    "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The Emergency Hotlines page lists a separate Municipal Health Office line: 042-317-5488.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-oma",
+    "name": "Office of the Municipal Agriculture",
+    "short_name": "OMA",
+    "category": "Agriculture and fisheries",
+    "head_name": "Swendy B. Elejerio",
+    "head_position": "Municipal Agriculturist",
+    "location": "Agri Business Bldg., J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": null,
+    "phones": [
+      "(042) 317-6619"
+    ],
+    "emails": [
+      "omagumaca@gmail.com",
+      "gumaca.agriculture@yahoo.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The official page lists office hours as \"Pending confirmation\", so no hours are shown here.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-mswdo",
+    "name": "Municipal Social Welfare and Development Office",
+    "short_name": "MSWDO",
+    "category": "Social welfare",
+    "head_name": "Nancy Ylagan Pascual, RSW",
+    "head_position": "MSWD Officer",
+    "location": "2nd Floor, MSWDO, J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM, Monday to Friday",
+    "phones": [
+      "0968-858-6879",
+      "0970-173-0201"
+    ],
+    "emails": [
+      "mswdgumacaquezon@gmail.com",
+      "quezonmswdgumaca@gmail.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Social Welfare and Development Office page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-mbo",
+    "name": "Office of the Municipal Budget Officer",
+    "short_name": "MBO",
+    "category": "Budget",
+    "head_name": null,
+    "head_position": null,
+    "location": "2nd Floor, Budget Office, Municipal Building, Gumaca, Quezon",
+    "office_hours": null,
+    "phones": [
+      "(042) 317-6730"
+    ],
+    "emails": [
+      "mbo_gumaca@gmail.com"
+    ],
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mbo-citizens-charter.pdf",
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/mbo-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Budget Officer page",
+    "source_url": "https://gumaca.gov.ph/mbo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The office page publishes no head of office.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-mdrrmo",
+    "name": "Municipal Disaster Risk Reduction and Management Office (KALASAG)",
+    "short_name": "MDRRMO",
+    "category": "Disaster risk reduction",
+    "head_name": null,
+    "head_position": null,
+    "location": null,
+    "office_hours": null,
+    "phones": [
+      "042-317-7833",
+      "0946-333-3911"
+    ],
+    "emails": [],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/kalasag-mdrrmo-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Disaster Risk Reduction and Management Office (KALASAG) page",
+    "source_url": "https://gumaca.gov.ph/kalasag-mdrrmo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Works with the national Office of Civil Defense and the Quezon Provincial DRRMO, per the official page.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-peso",
+    "name": "Public Employment Service Office",
+    "short_name": "PESO",
+    "category": "Employment",
+    "head_name": null,
+    "head_position": null,
+    "location": "J.P. Rizal Street, Pipisik, Municipal Town Hall, Gumaca, Quezon 4307",
+    "office_hours": null,
+    "phones": [
+      "0992 311 1857"
+    ],
+    "emails": [
+      "pesogumaca.quezon@gmail.com"
+    ],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/peso-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Public Employment Service Office page",
+    "source_url": "https://gumaca.gov.ph/peso-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "A unit under the Office of the Municipal Mayor, per the offices directory.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-ledipo",
+    "name": "Local Economic Development and Investment Promotion Office",
+    "short_name": "LEDIPO",
+    "category": "Economic development",
+    "head_name": null,
+    "head_position": null,
+    "location": "G/F Negosyo Center, Municipal Hall of Gumaca, Gumaca, Quezon",
+    "office_hours": null,
+    "phones": [
+      "(042) 317-8033"
+    ],
+    "emails": [
+      "gumacaledipo@gmail.com"
+    ],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/ledipo-gumaca/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Local Economic Development and Investment Promotion Office page",
+    "source_url": "https://gumaca.gov.ph/ledipo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The official page states that LEDIPO's frontline citizen services have not yet been supplied to the municipal website team.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-gso",
+    "name": "General Services Office",
+    "short_name": "GSO",
+    "category": "General services",
+    "head_name": "Atty. Rolando R. Recto",
+    "head_position": "Municipal Administrator / GSO Designate",
+    "location": "1st Floor, Gumaca Municipal Hall, J.P. Rizal Street, Brgy. Pipisik (Pob.), Gumaca, Quezon",
+    "office_hours": "8:00 AM – 5:00 PM",
+    "phones": [
+      "042-317-8033"
+    ],
+    "emails": [
+      "generalservicesofficeinventory@gmail.com",
+      "gso.gso2424@gmail.com"
+    ],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/general-services-office/",
+    "staff_count": 16,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "General Services Office page",
+    "source_url": "https://gumaca.gov.ph/general-services-office/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Not listed on the official Offices and Departments directory page on the date checked; reached through the site's sitemap.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the office page on the official municipal website."
+      }
+    ]
+  },
+  {
+    "id": "office-meo",
+    "name": "Municipal Engineering Office",
+    "short_name": "MEO",
+    "category": "Engineering and building permits",
+    "head_name": null,
+    "head_position": null,
+    "location": null,
+    "office_hours": null,
+    "phones": [],
+    "emails": [],
+    "charter_url": null,
+    "charter_note": null,
+    "official_page": "https://gumaca.gov.ph/meo/",
+    "staff_count": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Engineering Office page",
+    "source_url": "https://gumaca.gov.ph/meo/",
+    "retrieved": "2026-11-18",
+    "status": "needs-review",
+    "note": "Not listed on the official Offices and Departments directory page. The site's sitemap links to it through a path containing \"__trashed\", which redirects to /meo/. The page carries 18 building-permit application forms uploaded in 2021. No head, phone or email is published.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official MEO page, reached through the sitemap link."
+      }
+    ]
+  }
+]

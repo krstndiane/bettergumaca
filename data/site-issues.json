@@ -1,0 +1,58 @@
+[
+  {
+    "id": "issue-transparency-link",
+    "title": "The sitemap's \"Philippines Transparency Seal\" link opens a news article",
+    "what": "On the official sitemap, the Transparency Seal entry points to /transparency/, which redirects to a flag-raising news post. The working page is /transparency-seal/, which the homepage links to correctly.",
+    "why": "A resident following the sitemap to find budget documents lands on an unrelated news item.",
+    "where": "https://gumaca.gov.ph/sitemap/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-town-profile-404",
+    "title": "The sitemap's \"Town Profile\" link returns a 404",
+    "what": "The sitemap links to /town-profile-2/, which returns \"Page not found\". The homepage links to /town-profile/, which works.",
+    "why": "Two links with the same label lead to different places, and one is a dead end.",
+    "where": "https://gumaca.gov.ph/sitemap/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-meo-missing",
+    "title": "The Municipal Engineering Office is missing from the offices directory",
+    "what": "MEO does not appear on the Offices and Departments page. The sitemap reaches it through a path containing \"__trashed\", which redirects to /meo/.",
+    "why": "Residents looking for building permits cannot find the office from the directory, although its 18 permit forms are published.",
+    "where": "https://gumaca.gov.ph/offices-and-departments/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-transparency-empty",
+    "title": "All 20 mandated disclosure categories are marked \"To be published\"",
+    "what": "The official Transparency Seal page lists 7 Transparency Seal categories and 13 Full Disclosure Policy categories, every one with the status \"To be published\".",
+    "why": "No budget, procurement, fund-utilisation or audit document is available from the municipal website. The page itself states this plainly.",
+    "where": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-assessor-charter",
+    "title": "The Municipal Assessor's Citizen's Charter is pending upload",
+    "what": "The office page says the Charter PDF is pending upload.",
+    "why": "Real property tax enquiries have no published fees or processing times.",
+    "where": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-ledipo-services",
+    "title": "LEDIPO has no published service list",
+    "what": "The office page states its frontline services have not yet been supplied to the municipal website team.",
+    "why": "Business and investment enquiries have no published steps.",
+    "where": "https://gumaca.gov.ph/ledipo-gumaca/",
+    "retrieved": "2026-11-18"
+  },
+  {
+    "id": "issue-oma-hours",
+    "title": "The Municipal Agriculture office hours are \"Pending confirmation\"",
+    "what": "The office directory block shows no hours.",
+    "why": "Farmers and fisherfolk cannot tell when to visit.",
+    "where": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18"
+  }
+]

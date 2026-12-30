@@ -1,0 +1,252 @@
+[
+  {
+    "id": "doc-mcro-charter",
+    "title": "Office of the Municipal Civil Registrar Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Office of the Municipal Civil Registrar",
+    "period": "Not stated; uploaded September 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/mcro-citizens-charter.pdf",
+    "summary": null,
+    "listed_at": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Civil Registrar page",
+    "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": "The period comes from the upload path (2026/09), not from the document itself.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-rhu-charter",
+    "title": "Gumaca Rural Health Unit Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Gumaca Rural Health Unit",
+    "period": "Not stated; uploaded September 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-rhu-citizens-charter.pdf",
+    "summary": "Covers 25 health services, per the office page.",
+    "listed_at": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Gumaca Rural Health Unit page",
+    "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-oma-charter",
+    "title": "Office of the Municipal Agriculture Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Office of the Municipal Agriculture",
+    "period": "Not stated; uploaded September 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "summary": "Covers 10 services in 4 categories, per the office page.",
+    "listed_at": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-mswdo-charter",
+    "title": "MSWDO Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Municipal Social Welfare and Development Office",
+    "period": "Not stated; uploaded October 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "summary": "Covers 8 external services, per the office page.",
+    "listed_at": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-mbo-charter",
+    "title": "Office of the Municipal Budget Officer Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Office of the Municipal Budget Officer",
+    "period": "Not stated; uploaded October 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mbo-citizens-charter.pdf",
+    "summary": null,
+    "listed_at": "https://gumaca.gov.ph/mbo-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Budget Officer page",
+    "source_url": "https://gumaca.gov.ph/mbo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-assessor-charter",
+    "title": "Office of the Municipal Assessor Citizen's Charter",
+    "type": "Citizen's Charter",
+    "issuing_office": "Office of the Municipal Assessor",
+    "period": null,
+    "file_type": "PDF",
+    "url": null,
+    "summary": null,
+    "listed_at": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Assessor page",
+    "source_url": "https://gumaca.gov.ph/municipal-assessor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "not-found",
+    "link_status": "not-tested",
+    "note": "The official page states the Charter PDF is pending upload. No file was available on the date checked. This does not mean the office has no Citizen's Charter.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-mcro-forms",
+    "title": "Civil registry request forms (5 forms)",
+    "type": "Forms",
+    "issuing_office": "Office of the Municipal Civil Registrar",
+    "period": "Uploaded September 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "summary": "Birth, death and marriage certificate request forms, marriage licence application requirements, and requirements for corrections under RA 9048 and RA 10172.",
+    "listed_at": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Civil Registrar page",
+    "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-peso-forms",
+    "title": "PESO registration forms (3 forms)",
+    "type": "Forms",
+    "issuing_office": "Public Employment Service Office",
+    "period": "Uploaded October 2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/peso-gumaca/",
+    "summary": "NSRP jobseeker registration, NSRP establishment registration, and SPES application form.",
+    "listed_at": "https://gumaca.gov.ph/peso-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "PESO page",
+    "source_url": "https://gumaca.gov.ph/peso-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-mswdo-form",
+    "title": "Solo Parent application form 2026",
+    "type": "Forms",
+    "issuing_office": "Municipal Social Welfare and Development Office",
+    "period": "2026",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/solo-parent-application-form-2026.pdf",
+    "summary": null,
+    "listed_at": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "link_status": "not-tested",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  },
+  {
+    "id": "doc-meo-forms",
+    "title": "Building permit application forms (18 forms)",
+    "type": "Forms",
+    "issuing_office": "Municipal Engineering Office",
+    "period": "Uploaded July 2021",
+    "file_type": "PDF",
+    "url": "https://gumaca.gov.ph/meo/",
+    "summary": "Architectural, civil/structural, electrical, electronics, mechanical, plumbing, sanitary, fencing, excavation, demolition, repair, scaffolding, sign, sidewalk and occupancy forms, plus the DPWH unified application forms.",
+    "listed_at": "https://gumaca.gov.ph/meo/",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Engineering Office page",
+    "source_url": "https://gumaca.gov.ph/meo/",
+    "retrieved": "2026-11-18",
+    "status": "needs-review",
+    "link_status": "not-tested",
+    "note": "Uploaded in 2021. Confirm with the office that these are still the current versions.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official page that lists it. The link has not been tested from this build environment."
+      }
+    ]
+  }
+]

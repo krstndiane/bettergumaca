@@ -1,0 +1,379 @@
+[
+  {
+    "id": "svc-mayors-clearance",
+    "name": "Issuance of Mayor's Clearance",
+    "office_id": "office-mayor",
+    "office": "Office of the Municipal Mayor",
+    "kind": "Frontline service",
+    "fee": "₱100.00",
+    "processing_time": "about 12 minutes",
+    "requirements": [
+      "Community Tax Certificate and Official Receipt from the Treasurer's Office",
+      "Barangay Clearance from your Barangay Office",
+      "Police Clearance from the Gumaca Municipal Police Station",
+      "Clerk of Court Clearance from the Municipal Trial Court"
+    ],
+    "summary": "Commonly required for employment, scholarship applications, firearms licences and similar purposes.",
+    "url": null,
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Mayor page",
+    "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-job-recommendation",
+    "name": "Job Recommendation",
+    "office_id": "office-mayor",
+    "office": "Office of the Municipal Mayor",
+    "kind": "Frontline service",
+    "fee": "Free",
+    "processing_time": "about 7 minutes",
+    "requirements": [
+      "Complete bio-data or curriculum vitae",
+      "Police Clearance from the Municipal Police Station",
+      "Past employment records or certification"
+    ],
+    "summary": "A recommendation letter for applicants seeking work.",
+    "url": null,
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Mayor page",
+    "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-special-permit",
+    "name": "Issuance of Special Permit",
+    "office_id": "office-mayor",
+    "office": "Office of the Municipal Mayor",
+    "kind": "Frontline service",
+    "fee": "₱100.00",
+    "processing_time": "about 10 minutes",
+    "requirements": [
+      "Barangay Clearance",
+      "Community Tax Certificate",
+      "Official Receipt"
+    ],
+    "summary": "Covers selling, promotional activities, parades, caravans, motorcades, hanging streamers and fund-raising events.",
+    "url": null,
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Mayor page",
+    "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-consultancy",
+    "name": "Technical Consultancy Services (walk-in or farm visit)",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "Free",
+    "processing_time": "20 to 30 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-rsbsa",
+    "name": "Registry System for Basic Sectors in Agriculture (RSBSA) registration",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "Free",
+    "processing_time": "10 to 15 minutes",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-farm-inputs",
+    "name": "Provision of farm inputs (association or walk-in)",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Frontline service",
+    "fee": "None",
+    "processing_time": "10 minutes to 1 day",
+    "requirements": [],
+    "summary": null,
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      }
+    ]
+  },
+  {
+    "id": "svc-bpls",
+    "name": "Business Permit and Licensing System (BPLS)",
+    "office_id": "office-mayor",
+    "office": "Municipality of Gumaca",
+    "kind": "Online service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "Apply for a new business permit or renew an existing one online.",
+    "url": "https://bpbc.ibpls.com/gumacaquezon/",
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Services page",
+    "source_url": "https://gumaca.gov.ph/services/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Runs on an external system (bpbc.ibpls.com), not on the municipal website. You leave the official site to use it.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official Services page."
+      }
+    ]
+  },
+  {
+    "id": "svc-lost-found",
+    "name": "Lost and Found Bulletin",
+    "office_id": "office-mayor",
+    "office": "Public Information Office",
+    "kind": "Online service",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "Browse official notices of lost and found items, or report one.",
+    "url": "https://gumaca.gov.ph/lost-and-found-bulletin/",
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Services page",
+    "source_url": "https://gumaca.gov.ph/services/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the official Services page."
+      }
+    ]
+  },
+  {
+    "id": "svc-rhu-charter",
+    "name": "Health services of the Rural Health Unit (25 services)",
+    "office_id": "office-rhu",
+    "office": "Gumaca Rural Health Unit",
+    "kind": "Citizen's Charter listing",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "The office page states it lists 25 services, with the full Citizen's Charter available as a PDF.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-rhu-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Gumaca Rural Health Unit page",
+    "source_url": "https://gumaca.gov.ph/gumaca-rural-health-unit/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Individual fees, requirements and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Recorded as a charter listing. Individual services not yet transcribed."
+      }
+    ]
+  },
+  {
+    "id": "svc-mswdo-charter",
+    "name": "External services of the MSWDO (8 services)",
+    "office_id": "office-mswdo",
+    "office": "Municipal Social Welfare and Development Office",
+    "kind": "Citizen's Charter listing",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "The office page states it lists 8 frontline (citizen-facing) transactions; one internal staff-only transaction is not shown.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mswdo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "MSWDO page",
+    "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Individual fees, requirements and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Recorded as a charter listing. Individual services not yet transcribed."
+      }
+    ]
+  },
+  {
+    "id": "svc-oma-charter",
+    "name": "All frontline services of the Municipal Agriculture Office (10 services)",
+    "office_id": "office-oma",
+    "office": "Office of the Municipal Agriculture",
+    "kind": "Citizen's Charter listing",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "The office page states it offers 10 services in 4 categories. Three are listed individually on this site.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/gumaca-oma-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Office of the Municipal Agriculture page",
+    "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "The remaining services have not been transcribed yet. Open the Charter PDF for them.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Recorded as a charter listing."
+      }
+    ]
+  },
+  {
+    "id": "svc-mcro-charter",
+    "name": "Civil registry services (Citizen's Charter)",
+    "office_id": "office-mcro",
+    "office": "Office of the Municipal Civil Registrar",
+    "kind": "Citizen's Charter listing",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "Birth, death and marriage registration and certified copies. Request forms are published as PDFs.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/09/mcro-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Civil Registrar page",
+    "source_url": "https://gumaca.gov.ph/civil-registrar-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Individual fees and processing times have not been transcribed yet. Open the Charter PDF for them.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Recorded as a charter listing."
+      }
+    ]
+  },
+  {
+    "id": "svc-mbo-charter",
+    "name": "Budget office services (Citizen's Charter)",
+    "office_id": "office-mbo",
+    "office": "Office of the Municipal Budget Officer",
+    "kind": "Citizen's Charter listing",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "The office page states its first listed service is a government-to-government transaction for barangay and Sangguniang Kabataan officials.",
+    "url": null,
+    "charter_url": "https://gumaca.gov.ph/wp-content/uploads/2026/10/gumaca-mbo-citizens-charter.pdf",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Budget Officer page",
+    "source_url": "https://gumaca.gov.ph/mbo-gumaca/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": "Individual services have not been transcribed yet. Open the Charter PDF for them.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Recorded as a charter listing."
+      }
+    ]
+  },
+  {
+    "id": "svc-building-permits",
+    "name": "Building permit application forms",
+    "office_id": "office-meo",
+    "office": "Municipal Engineering Office",
+    "kind": "Downloadable forms",
+    "fee": null,
+    "processing_time": null,
+    "requirements": [],
+    "summary": "18 permit application forms, including building, electrical, plumbing, sanitary, fencing, demolition and occupancy forms.",
+    "url": null,
+    "charter_url": null,
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Municipal Engineering Office page",
+    "source_url": "https://gumaca.gov.ph/meo/",
+    "retrieved": "2026-11-18",
+    "status": "needs-review",
+    "note": "The forms were uploaded in 2021 and no fees or processing times are published with them. Confirm the current version with the office before use.",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Imported from the MEO page, which is reachable only through the sitemap."
+      }
+    ]
+  }
+]

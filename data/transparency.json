@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ts-agency-profile",
+    "document": "Agency Profile: mandate, functions, and names, positions and contact information of municipal officials",
+    "frequency": "One-off, kept current",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-annual-reports",
+    "document": "Annual Reports covering at least the last three years",
+    "frequency": "Annual",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-approved-budget",
+    "document": "Approved Budget and corresponding targets",
+    "frequency": "Annual",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-major-programs",
+    "document": "Major Programs and Projects, categorised by the five Key Result Areas",
+    "frequency": "Annual",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-beneficiaries",
+    "document": "Program or Project Beneficiaries, where applicable",
+    "frequency": "Per program",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-status-implementation",
+    "document": "Status of Implementation: program and project evaluation or assessment reports",
+    "frequency": "Periodic",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-app-contracts",
+    "document": "Annual Procurement Plan: contracts awarded and names of contractors, suppliers and consultants",
+    "frequency": "Annual",
+    "mandate": "Transparency Seal",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-annual-budget",
+    "document": "Annual Budget",
+    "frequency": "By calendar year",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-app",
+    "document": "Annual Procurement Plan (goods and services, infrastructure, health), with supplemental plans",
+    "frequency": "Annual",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-gad",
+    "document": "GAD (Gender and Development) Accomplishment Report",
+    "frequency": "Annual",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-trust-fund",
+    "document": "Trust Fund Utilisation",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-dev-fund",
+    "document": "20% Development Fund Utilisation (National Tax Allotment component)",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-ldrrmf",
+    "document": "Local Disaster Risk Reduction and Management Fund Utilisation",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-cash-flow",
+    "document": "Statement of Cash Flow",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-bid-results",
+    "document": "Bid Results (civil works, goods and services, consulting services)",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-sef",
+    "document": "Special Education Fund (SEF) Utilisation",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-cash-advances",
+    "document": "Statement of Unliquidated Cash Advances",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-personnel",
+    "document": "Human Resource / Personnel Complement",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-debt-service",
+    "document": "Statement of Debt Service",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  },
+  {
+    "id": "ts-receipts-expenditures",
+    "document": "Statement of Receipts and Expenditures",
+    "frequency": "Quarterly",
+    "mandate": "Full Disclosure Policy",
+    "official_status": "To be published",
+    "source_org": "Municipality of Gumaca (official website)",
+    "source_label": "Transparency Seal page",
+    "source_url": "https://gumaca.gov.ph/transparency-seal/",
+    "retrieved": "2026-11-18",
+    "status": "verified",
+    "note": null,
+    "history": [
+      {
+        "date": "2026-11-18",
+        "by": "initial-import",
+        "change": "Category and its posting status copied from the official Transparency Seal page."
+      }
+    ]
+  }
+]

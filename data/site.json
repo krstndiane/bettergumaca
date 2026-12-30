@@ -1,0 +1,25 @@
+{
+  "name": "Better Gumaca",
+  "tagline": "An independent guide to Gumaca municipal government information",
+  "municipality": "Municipality of Gumaca",
+  "province": "Quezon",
+  "official_site": "https://gumaca.gov.ph/",
+  "official_name": "Municipality of Gumaca official website",
+  "official_contact": {
+    "email": "helpdesk@gumaca.gov.ph",
+    "mobile": "0917-777-3769",
+    "address": "Gumaca Municipal Hall, Rizal St., Brgy. Pipisik (Pob.)",
+    "hours": "Monday to Friday, 8:00 AM – 5:00 PM"
+  },
+  "repo_url": null,
+  "directory_url": "https://lgu.bettergov.ph/",
+  "last_data_update": "2026-11-18",
+  "stale_after_days": 120,
+  "review_cadence": {
+    "hotlines": 30,
+    "offices": 90,
+    "services": 90,
+    "documents": 120,
+    "transparency": 90
+  }
+}
