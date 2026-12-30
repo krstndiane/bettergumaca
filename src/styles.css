@@ -206,14 +206,23 @@ th, td { text-align: left; padding: 14px; border-bottom: 1px solid var(--line); 
 th { background: var(--oat); color: var(--cherry); }
 tbody tr:last-child td { border-bottom: 0; }
 tbody tr:target { background: var(--oat); }
+.disclosures tbody th { background: transparent; color: inherit; width: 32%; }
+.disclosures tbody tr:last-child th { border-bottom: 0; }
+.disclosures td:last-child { width: 25%; }
+.disclosures a, .disclosure-sources a, .updates h3 a { display: inline-flex; align-items: center; min-height: 44px; }
+.disclosures .links { gap: 0 16px; font-weight: 500; }
+.disclosures .cell-label { display: none; }
+.disclosure-counts { margin: 12px 0; }
+.disclosure-counts li { margin-block: 6px; }
+.disclosure-counts strong { color: var(--cherry); font-size: 1.125rem; }
 .prov { margin-top: 12px; border-top: 1px solid var(--line); }
 .prov dl { margin: 0; font-size: .875rem; }
 .prov dt { margin-top: 12px; }
 .callout, .empty-state, .empty { background: var(--oat); padding: 24px; border-radius: 20px; margin: 20px 0; }
 .callout h2, .empty-state h2, .prose h2:first-child { margin-top: 0; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 36px; }
-.updates li, .tasks li, .results li { padding: 16px 0; border-bottom: 1px solid var(--line); }
-.updates time, .results .kind { display: block; margin-bottom: 4px; }
+.updates > li, .tasks li, .results li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.updates > li > time, .results .kind { display: block; margin-bottom: 4px; }
 .results .kind { font-weight: 700; }
 .results a { font-size: 1.125rem; }
 .prose, .prose + .wrap { max-width: 48rem; }
@@ -231,6 +240,17 @@ tbody tr:target { background: var(--oat); }
   .nav details > div { position: static; width: 100%; box-shadow: none; }
   .lang { align-self: start; margin-top: 8px; }
   .hero { padding-top: 0; }
+}
+@media (max-width: 56rem) {
+  .disclosures { display: block; min-width: 0; }
+  .disclosures thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .disclosures tbody { display: block; }
+  .disclosures tbody tr { display: grid; gap: 8px; padding: 16px; }
+  .disclosures tr + tr { border-top: 1px solid var(--line); }
+  .disclosures tbody th, .disclosures td, .disclosures td:last-child { width: auto; padding: 0; border: 0; }
+  .disclosures td { font-size: .875rem; }
+  .disclosures .cell-label { display: inline-block; margin-right: 8px; }
+  .disclosures td:nth-last-child(-n+2) .cell-label { display: block; margin-bottom: 4px; }
 }
 @media (max-width: 46rem) {
   .tower { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-block: 40px 32px; }

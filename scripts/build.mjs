@@ -263,6 +263,30 @@ const index = [];
 // The kind word goes into the searchable text too, so "hotline" or "ordinance" finds the right records.
 const addIdx = (title, kind, p, id, text) => index.push({ t: title, k: kind, u: `${p}#${id}`, x: `${text} ${kind} ${title}`.toLowerCase() });
 
+/* Shared municipal posting status, separate from our editorial checks. */
+const postingLabels = new Map([
+  ['Published', 'transparency_published'],
+  ['Utilization reports to be published', 'transparency_plan'],
+  ['To be published', 'transparency_pending'],
+]);
+const postings = new Map([...postingLabels.keys()].map(status => [status, []]));
+for (const record of transparency) {
+  if (!postings.has(record.official_status)) postings.set(record.official_status, []);
+  postings.get(record.official_status).push(record);
+}
+const disclosureCounts = [...postings].map(([status, records]) => {
+  if (!records.length) return '';
+  const total = status === 'Published' ? ` ${t('of')} <strong>${transparency.length}</strong>` : '';
+  const label = postingLabels.has(status) ? t(postingLabels.get(status)) : esc(status);
+  return `<li><strong>${records.length}</strong>${total} ${label}</li>`;
+}).join('');
+const latestDisclosure = [...transparency].sort((a, b) => b.retrieved.localeCompare(a.retrieved))[0];
+const checked = date => `${t('last_checked')} <time datetime="${esc(date)}">${fmtDate(date)}</time>`;
+const disclosureSummary = latestDisclosure ? `<ul class="plain disclosure-counts">${disclosureCounts}</ul>
+<div class="small links">${ext(latestDisclosure.source_url, t('transparency_official_link'))} <span>${checked(latestDisclosure.retrieved)}</span></div>` : `<p>${t('no_records')}</p>`;
+const annualBudget = transparency.find(r => r.id === 'ts-annual-budget');
+const annualBudgetLink = annualBudget ? `<a href="${href('transparency/#' + annualBudget.id)}">${t('annual_budget_link')}</a>` : '';
+
 const { homeMap, tower } = buildBarangays(read('data/barangays.json'), {
   layout, pageHead, filterBar, noMatch, attrs, addIdx, esc, t, ta, href, fmtDate, badge, staleFlag, EN,
 });
@@ -291,6 +315,8 @@ const topics = [
 ];
 const cards = topics.map(([p, k, n, descriptionKey]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${t(descriptionKey)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : k === 'nav_tricycles' ? 'tricycles_empty_title' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee && s.processing_time);
+// Replace older updates from the same page with the current disclosure breakdown.
+const otherUpdates = updates.filter(u => !latestDisclosure || u.source_url !== latestDisclosure.source_url || u.date > latestDisclosure.retrieved);
 layout({
   p: '', title: site.name,
   desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents and transparency records.`,
@@ -311,14 +337,16 @@ ${tower}
 <p><a href="${href('hotlines/')}">${t('view_all')}</a></p></section>
 <section aria-labelledby="topics-h"><h2 id="topics-h">${t('topics')}</h2><ul class="cards cols">${cards}</ul></section>
 <div class="two">
-<section aria-labelledby="rec-h"><h2 id="rec-h">${t('recent')}</h2><ul class="updates">${updates.map((u) => `<li><time datetime="${u.date}">${fmtDate(u.date)}</time><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p>${ext(u.source_url, t('source'))}</li>`).join('')}</ul></section>
+<section aria-labelledby="rec-h"><h2 id="rec-h">${t('recent')}</h2><ul class="updates">
+<li><h3><a href="${href('transparency/')}">${t('transparency_reports_heading')}</a></h3>
+${disclosureSummary}<div class="links">${annualBudgetLink}</div></li>
+${otherUpdates.map((u) => `<li><time datetime="${u.date}">${fmtDate(u.date)}</time><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p>${ext(u.source_url, t('source'))}</li>`).join('')}</ul></section>
 <section aria-labelledby="ds-h"><h2 id="ds-h">${t('data_status')}</h2><p>${t('data_status_text')}</p>
 <ul class="plain">${Object.keys(STATUS).map((s) => { const n = [...offices, ...services, ...documents, ...hotlines].filter((r) => r.status === s).length; return n ? `<li>${badge(s)} ${n}</li>` : ''; }).join('')}</ul>
-<p><strong>${feeServices.length}</strong> ${t('home_fee_stat')} <strong>${transparency.filter((x) => x.official_status === 'To be published').length}</strong> ${t('home_transparency_stat_before')} “To be published” ${t('home_transparency_stat_after')}</p>
+<p><strong>${feeServices.length}</strong> ${t('home_fee_stat')}</p>
 <p><a href="${href('tasks/')}">${t('footer_tasks')}</a> · <a href="${href('known-issues/')}">${t('nav_issues')}</a> · <a href="${href('maintain/')}">${t('footer_maintain')}</a></p>
 <h3>${t('official_links')}</h3><ul class="plain">
 <li>${ext(site.official_site, t('home_gumaca_official'))}</li>
-<li>${ext('https://gumaca.gov.ph/transparency-seal/', t('home_transparency_official'))}</li>
 <li>${ext('https://www.foi.gov.ph/', t('home_foi'))}</li>
 <li>${ext('https://fdpp.dilg.gov.ph/', t('home_fdpp'))}</li></ul>
 </section></div>
@@ -428,9 +456,12 @@ ${provenance(official)}</li>`;
 /* ---------- Budget and projects ---------- */
 {
   addIdx(EN.budget_title, 'Page', 'budget/', 'budget-page', EN.budget_lead);
-  const budgetCategories = transparency.filter((entry) => /budget/i.test(entry.document || ''));
-  const budgetStatuses = [...new Set(budgetCategories.map((entry) => entry.official_status).filter(Boolean))];
-  const budgetChecked = budgetCategories.map((entry) => entry.retrieved).filter(Boolean).sort().at(-1);
+  const budgetDisclosure = annualBudget ? `<div class="links">
+<strong>${annualBudgetLink}</strong>
+<span class="badge" lang="en">${esc(annualBudget.official_status)}</span>
+${ext(annualBudget.source_url, t('transparency_official_link'))}
+<span class="small">${checked(annualBudget.retrieved)}</span></div>`
+    : `<div class="links"><a href="${href('transparency/')}">${t('budget_transparency_link')}</a></div>`;
   const projectStatusLabels = {
     verified: 'budget_status_verified',
     'needs-review': 'budget_status_needs_review',
@@ -461,17 +492,14 @@ ${project.note ? `<p class="note">${esc(project.note)}</p>` : ''}${projectLink}
 <p class="small">${t('source')}: ${esc(project.source_org)} — ${ext(project.source_url, esc(project.source_label))} · ${t('last_checked')}: <time datetime="${esc(project.retrieved)}">${fmtDate(project.retrieved)}</time></p>
 ${provenance(project)}</li>`;
   }).join('');
-  const statusText = budgetStatuses.length ? budgetStatuses.map((status) => `“${esc(status)}”`).join(', ') : null;
-  const empty = `<section class="empty-state" aria-labelledby="budget-empty-title"><h2 id="budget-empty-title">${t('budget_empty_title')}</h2>
-${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusText}.</p><p>${t('budget_empty_checked')} <time datetime="${esc(budgetChecked)}">${fmtDate(budgetChecked)}</time>.</p>` : `<p>${t('budget_no_transparency_status')}</p>`}
-<p><a href="${href('transparency/')}">${t('budget_transparency_link')}</a> · ${ext(budgetCategories[0]?.source_url || 'https://gumaca.gov.ph/transparency-seal/', t('budget_transparency_source_link'))}</p></section>`;
+  const empty = `<section class="empty-state"><h2>${t('budget_empty_title')}</h2></section>`;
   const portal = `<section class="callout" aria-labelledby="budget-portal-title"><h2 id="budget-portal-title">${t('budget_portal_heading')}</h2>
 <p>${t('budget_portal_plan')}</p><p>${t('budget_portal_note')}</p></section>`;
   const list = projects.length ? `<div data-filter-root><h2 class="sr">${t('budget_filter_heading')}</h2>${filterBar('budget')}<ul class="cards cols" data-filter-list>${items}</ul>${noMatch}</div>` : empty;
   layout({
     p: 'budget/', title: EN.budget_title,
     desc: EN.budget_lead,
-    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${projects.length ? `<p class="note">${t('budget_amount_note')}</p>` : ''}${list}${portal}</div>`,
+    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${budgetDisclosure}${projects.length ? `<p class="note">${t('budget_amount_note')}</p>` : ''}${list}${portal}</div>`,
   });
 }
 
@@ -548,30 +576,46 @@ if (showTricycles) {
 
 /* ---------- Transparency ---------- */
 {
-  transparency.forEach((x) => addIdx(x.document, 'Transparency category', 'transparency/', x.id, `${x.document} ${x.mandate} ${x.frequency}`));
-  const rows = transparency.map((x) => `<tr id="${x.id}"><td>${esc(x.document)}</td><td>${esc(x.frequency)}</td><td>${esc(x.mandate)}</td><td><span class="badge badge-warn">${esc(x.official_status)}</span> ${badge(x.status)}${staleFlag(x)}<div class="small">${ext(x.source_url, t('source'))} · ${t('last_checked')} ${fmtDate(x.retrieved)}</div></td></tr>`).join('');
+  const audit = transparency.find(r => r.id === 'ts-annual-reports');
+  const years = (audit?.links || []).flatMap(link => link.label.match(/\b\d{4}\b/g) || []).sort();
+  const auditNote = audit?.links?.length ? `${t('transparency_coa_note')} <a href="#${esc(audit.id)}"><span>${t('transparency_audit_link')}${years.length ? ` (${years.join(', ')})` : ''}</span></a>` : '';
+  const columns = ['transparency_document', 'transparency_frequency', 'transparency_mandate', 'transparency_status', 'transparency_review'];
+  const cell = (key, value) => `<td role="cell"><strong class="cell-label" aria-hidden="true">${t(key)}</strong>${value}</td>`;
+  const rows = [...postings.values()].flat().map(x => {
+    const links = x.links || [];
+    addIdx(x.document, 'Transparency category', 'transparency/', x.id, `${x.mandate} ${x.frequency} ${links.map(link => link.label).join(' ')}`);
+    const files = links.map(link => ext(link.url, `${esc(link.label)}<span class="sr"> — ${esc(x.document)}</span>`)).join('');
+    const status = `<span lang="en" class="badge${x.official_status === 'Published' ? '' : ' badge-warn'}">${esc(x.official_status)}</span>`;
+    const source = ext(x.source_url, `${t('source')}<span class="sr" lang="en"> — ${esc(x.document)}</span>`);
+    const review = `<div class="small links">${badge(x.status)}${staleFlag(x)}${source}</div>
+<div class="small">${checked(x.retrieved)}</div>`;
+    return `<tr role="row" id="${esc(x.id)}">
+<th role="rowheader" scope="row" lang="en">${esc(x.document)}${files ? `<div class="links">${files}</div>` : ''}</th>
+${cell('transparency_frequency', esc(x.frequency))}
+${cell('transparency_mandate', esc(x.mandate))}
+${cell('transparency_status', status)}
+${cell('transparency_review', review)}</tr>`;
+  }).join('');
   layout({
     p: 'transparency/', title: 'Transparency and public finance',
     desc: 'What the Municipality of Gumaca is required to publish under the Transparency Seal and the Full Disclosure Policy, the status of each category, and where else to look for the records.',
     body: `${pageHead(t('nav_transparency'), t('transparency_intro'))}
 <div class="wrap">
-<section class="callout urgent"><h2>${t('transparency_reports_heading')}</h2>
-<p>${t('transparency_report_prefix')} ${fmtDate(site.last_data_update)}, ${t('transparency_report_suffix')} <strong>${transparency.length}</strong> ${t('transparency_mandated_categories')} ${t('transparency_report_as')} <strong>“To be published”</strong>. ${t('transparency_report_after')}</p>
-<p>${t('transparency_context')}</p>
-<p>${ext('https://gumaca.gov.ph/transparency-seal/', t('transparency_official_link'))}</p></section>
+<section class="callout"><h2>${t('transparency_reports_heading')}</h2>
+${disclosureSummary}
+<p>${t('transparency_context')}</p></section>
 <h2>${t('transparency_categories')}</h2>
-<div class="table-wrap" tabindex="0" role="region" ${ta('transparency_table_label', 'aria-label')}><table><caption class="sr">${t('transparency_table_caption')}</caption>
-<thead><tr><th scope="col">${t('transparency_document')}</th><th scope="col">${t('transparency_frequency')}</th><th scope="col">${t('transparency_mandate')}</th><th scope="col">${t('transparency_status')}</th></tr></thead>
-<tbody>${rows}</tbody></table></div>
+<div class="table-wrap"><table class="disclosures" role="table"><caption class="sr">${t('transparency_table_caption')}</caption>
+<thead role="rowgroup"><tr role="row">${columns.map(key => `<th role="columnheader" scope="col">${t(key)}</th>`).join('')}</tr></thead>
+<tbody role="rowgroup">${rows}</tbody></table></div>
 <h2>${t('transparency_where')}</h2>
-<ul class="plain">
+<ul class="plain disclosure-sources">
 <li>${ext('https://fdpp.dilg.gov.ph/', t('transparency_fdpp'))}${t('transparency_fdpp_note')}</li>
 <li>${ext('https://www.dbm.gov.ph/index.php/about-the-transparency-seal', t('transparency_dbm'))}${t('transparency_dbm_note')}</li>
-<li>${ext('https://www.coa.gov.ph/', t('transparency_coa'))}${t('transparency_coa_note')}</li>
+<li>${ext('https://www.coa.gov.ph/', t('transparency_coa'))}${auditNote}</li>
 <li>${ext('https://www.philgeps.gov.ph/', t('transparency_philgeps'))}${t('transparency_philgeps_note')}</li>
 <li>${ext('https://www.foi.gov.ph/', t('transparency_foi'))}${t('transparency_foi_note')}</li>
 </ul>
-<p class="note">${t('transparency_research_note')} <a href="${href('tasks/')}">${t('footer_tasks')}</a>.</p>
 </div>`,
   });
 }
@@ -588,7 +632,6 @@ if (showTricycles) {
 ${d.summary ? `<p>${esc(d.summary)}</p>` : ''}
 ${d.note ? `<p class="note">${esc(d.note)}</p>` : ''}
 <p class="links">${d.url ? ext(d.url, t('open_doc')) : `<span class="muted">${t('no_file')}</span>`}${ext(d.listed_at, t('official_page'))}</p>
-<p class="small">${t('link_untested')}</p>
 ${provenance(d)}</li>`;
   }).join('');
   layout({
@@ -632,7 +675,7 @@ ${provenance(d)}</li>`;
 /* ---------- Known issues ---------- */
 layout({
   p: 'known-issues/', title: 'Known issues on the official website',
-  desc: 'Broken links, missing pages and gaps found on gumaca.gov.ph, recorded so residents can work around them and so the Municipality can fix them.',
+  desc: 'Problems and fixes on gumaca.gov.ph, with links to the pages checked and dates of the checks.',
   noindex: false,
   body: `${pageHead(t('issues_title'), t('issues_intro'))}
 <div class="wrap"><ol class="tasks">${issues.map((i) => `<li id="${i.id}"><strong>${esc(i.title)}</strong>
@@ -746,7 +789,10 @@ fs.writeFileSync(path.join(DIST, 'search-index.json'), JSON.stringify(index));
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ''}`);
 if (SITE_URL) {
-  const urls = pages.filter((x) => !x.p.endsWith('.html') && x.p !== 'search/' && x.p !== 'tricycles/').map((x) => `<url><loc>${SITE_URL}/${x.p}</loc><lastmod>${site.last_data_update}</lastmod></url>`).join('');
+  const urls = pages.filter((x) => !x.p.endsWith('.html') && x.p !== 'search/' && x.p !== 'tricycles/').map(({ p }) => {
+    const modified = p === 'transparency/' ? latestDisclosure?.retrieved : site.last_data_update;
+    return `<url><loc>${SITE_URL}/${p}</loc>${modified ? `<lastmod>${modified}</lastmod>` : ''}</url>`;
+  }).join('');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
 }
 fs.writeFileSync(path.join(ROOT, 'docs/RESEARCH-BACKLOG.md'),
