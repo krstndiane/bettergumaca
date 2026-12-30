@@ -20,7 +20,7 @@ The official website publishes a lot, but it is organised office by office. A re
 | Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
 | Transparency | 20 | Every mandated disclosure category, with the status the Municipality itself reports |
 | Documents | 10 | Citizen's Charters and downloadable forms |
-| Ordinances | 118 | Ordinances and resolutions, from the 122 Gumaca issuances in the UP Law Center register |
+| Ordinances | 120 | Ordinances and resolutions, from the 122 Gumaca issuances in the UP Law Center register |
 | Known issues | 7 | Broken links and gaps found on the official site |
 
 ### Two findings worth knowing

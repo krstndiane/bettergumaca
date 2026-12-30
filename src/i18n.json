@@ -105,7 +105,17 @@
     "budget_project_link": "Project link",
     "budget_portal_heading": "Separate national budget portal",
     "budget_portal_plan": "A separate portal for national budget lines is planned.",
-    "budget_portal_note": "Those amounts are published budget lines, not money spent. Projects whose titles omit Gumaca would be missed."
+    "budget_portal_note": "Those amounts are published budget lines, not money spent. Projects whose titles omit Gumaca would be missed.",
+    "issuance_ordinance": "Ordinance",
+    "issuance_resolution": "Resolution",
+    "ordinances_register_heading": "Issuances of the Sangguniang Bayan of Gumaca",
+    "ordinances_register_total": "The register lists 122 issuances of the Sangguniang Bayan of Gumaca. Checked on",
+    "ordinances_page_shows": "This page shows",
+    "ordinances_titles_exact": "Titles are copied exactly from the register.",
+    "ordinances_held_review": "A few are held for review.",
+    "ordinances_search_register": "Search Gumaca issuances on the register",
+    "ordinances_backlog_link": "See the research backlog",
+    "correction_issue_link": "Open a new correction issue on GitHub"
   },
   "fil": {
     "skip": "Lumaktaw sa pangunahing nilalaman",
@@ -212,6 +222,16 @@
     "budget_project_link": "Link ng proyekto",
     "budget_portal_heading": "Hiwalay na portal para sa pambansang badyet",
     "budget_portal_plan": "Plano ang hiwalay na portal para sa mga linya ng pambansang badyet.",
-    "budget_portal_note": "Mga inilathalang linya ng badyet ang mga halagang makikita roon, hindi perang nagastos. Hindi maisasama rito ang mga proyektong walang “Gumaca” sa pamagat."
+    "budget_portal_note": "Mga inilathalang linya ng badyet ang mga halagang makikita roon, hindi perang nagastos. Hindi maisasama rito ang mga proyektong walang “Gumaca” sa pamagat.",
+    "issuance_ordinance": "Ordinansa",
+    "issuance_resolution": "Resolusyon",
+    "ordinances_register_heading": "Mga ordinansa at resolusyon ng Sangguniang Bayan ng Gumaca",
+    "ordinances_register_total": "Nakalista sa rehistro ang 122 ordinansa at resolusyon ng Sangguniang Bayan ng Gumaca. Sinuri noong",
+    "ordinances_page_shows": "Ipinapakita sa pahinang ito ang",
+    "ordinances_titles_exact": "Eksaktong kinopya sa rehistro ang mga pamagat.",
+    "ordinances_held_review": "May ilang nakabinbin para sa pagsusuri.",
+    "ordinances_search_register": "Maghanap ng mga tala ng Gumaca sa rehistro",
+    "ordinances_backlog_link": "Tingnan ang talaan ng gawaing pananaliksik",
+    "correction_issue_link": "Magbukas ng bagong isyu para sa pagwawasto sa GitHub"
   }
 }

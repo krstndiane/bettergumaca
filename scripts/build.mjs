@@ -399,24 +399,26 @@ ${provenance(d)}</li>`;
 /* ---------- Ordinances ---------- */
 {
   const items = ordinances.map((o) => {
-    addIdx(o.number, 'Ordinance', 'ordinances/', o.id, `${o.number} ${o.title}`);
+    const isResolution = o.id.startsWith('res-');
+    addIdx(o.number, isResolution ? EN.issuance_resolution : EN.issuance_ordinance, 'ordinances/', o.id, `${o.number} ${o.title}`);
     return `<li id="${o.id}" class="card" ${attrs(`${o.number} ${o.title}`)}>
 <h3>${esc(o.number)}</h3><p>${esc(o.title)}</p>
 <dl class="facts"><div><dt>Date issued</dt><dd>${o.issued ? fmtDate(o.issued) : 'Not shown on the record'}</dd></div>
 <div><dt>Date filed</dt><dd>${o.filed ? fmtDate(o.filed) : 'Not shown on the record'}</dd></div>
 <div><dt>Registration</dt><dd>${esc(o.registration)}</dd></div></dl>
-<p class="meta">${badge(o.status)}</p>
+<p class="meta">${t(isResolution ? 'issuance_resolution' : 'issuance_ordinance')} ${badge(o.status)}</p>
 <p class="note">${esc(o.note)}</p>
 <p class="links">${ext(o.url, t('open_record'))}</p>${provenance(o)}</li>`;
   }).join('');
+  const registerChecked = '2026-12-30';
   layout({
     p: 'ordinances/', title: 'Municipal ordinances',
     desc: 'Gumaca municipal ordinances recorded from the National Administrative Register at the UP Law Center, with exact titles, dates and links.',
     body: `${pageHead(t('nav_ordinances'), 'The Municipality does not publish its ordinances on its website. Local ordinances are filed with the Office of the National Administrative Register at the UP Law Center, and that is where these come from.')}
 <div class="wrap">
-<section class="callout"><h2>Only ${ordinances.length} of 129 are listed here</h2>
-<p>A search of the National Administrative Register for Gumaca returned <strong>129 issuances</strong> on ${fmtDate(site.last_data_update)}. Only the ${ordinances.length} below have been recorded, because only their exact titles were confirmed. The rest were seen in summarised form, and this project does not publish paraphrased titles as if they were the real ones.</p>
-<p>${ext('https://naro.law.upd.edu.ph/search?q=Gumaca', 'Search all Gumaca issuances on NARO')} · <a href="${href('tasks/')}">see the backlog task</a></p></section>
+<section class="callout"><h2>${t('ordinances_register_heading')}</h2>
+<p>${t('ordinances_register_total')} <time datetime="${registerChecked}">${fmtDate(registerChecked)}</time>. ${t('ordinances_page_shows')} <strong>${ordinances.length}</strong> ${t('records')}. ${t('ordinances_titles_exact')} ${t('ordinances_held_review')}</p>
+<p>${ext('https://naro.law.upd.edu.ph/search?q=Gumaca', t('ordinances_search_register'))} · <a href="${href('tasks/')}">${t('ordinances_backlog_link')}</a></p></section>
 <ul class="cards" data-filter-list>${items}</ul>
 <p class="note">Ordinance numbers can repeat or be reused in source records. Where the register shows something inconsistent, check the official copy before relying on it.</p>
 </div>`,
@@ -510,7 +512,7 @@ layout({
 <h2 id="privacy">What not to publish</h2>
 <p>Only publish contact details an office has published itself as a public channel. Do not collect or republish personal information about residents, and do not copy entire documents when a link will do.</p>
 <h2 id="corrections">Reporting a correction</h2>
-<p>${site.repo_url ? `Open an issue at ${ext(site.repo_url, esc(site.repo_url))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
+<p>${site.repo_url ? `${ext(`${site.repo_url.replace(/\/+$/, '')}/issues/new`, t('correction_issue_link'))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
 <h2>Open work</h2><p>See the <a href="${href('tasks/')}">research backlog</a> and the <a href="${href('known-issues/')}">known issues</a>.</p>
 </div>`,
 });
