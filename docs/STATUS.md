@@ -11,7 +11,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | S2 | Site | Done, one test left | Merged to local `main` 2026-12-30. A failed check on GitHub can only be seen after the first push |
 | D1 | Data | Checked, waiting for O4 | 8 hotlines, 17 offices. All 15 hotline numbers matched the official page on 2026-12-30. Reviewers: is the PESO office phone also a staff member's own number? |
 | D2 | Data | Part checked, part blocked | 17 new services, all matched. MCRO (20) and RHU (25) wait for the charter PDFs |
-| D5 | Data | Merged, being checked | 120 of 122. Two left out because they concern named employees' leave credits. The two franchises (3394, 3622) were added after the check started |
+| D5 | Data | Checked, waiting for O4 | 120 of 122, all matched the register on 2026-12-30. The attached PDFs were not opened |
 | O3 | Diane | Part done | Directory row updated in pull request 621. Left: connect Vercel |
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
@@ -19,7 +19,7 @@ Kept by the Lead. Last updated 2026-12-30.
 | D4 | Data | Assigned | On `data-d4-records`. Search log goes under Empty searches below |
 | D2b | Data | Being checked | 13 Engineering Office services on `data-d2b-engineering`, not merged yet. Most fees are schedules, so they are null with the page number. Planning and human resources charters also open |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | 2 running | Ordinances; Engineering Office services. Done: D1, D2, D3 and the two franchises |
+| C1 | Checker | 1 running | Engineering Office services. Done: D1, D2, D3, D5 |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
@@ -36,7 +36,7 @@ Kept by the Lead. Last updated 2026-12-30.
 Diane asked the Lead on 2026-12-30 to do what is best for now. Until the reviewers say otherwise:
 
 - Officials: keep both Castillo and Marquez as the official page lists them, marked `needs-review`.
-- Ordinances: leave out the two about named health workers' leave credits; include the two cockpit franchises, which are public grants.
+- Ordinances: leave out the two about named health workers' leave credits; include the two cockpit franchises, which are public grants. Keep the loan resolution (3419) and the memorial marker ordinance (3461), which name people in public roles.
 - A phone number that may have been personal was removed from the files and from the git history before the first push.
 
 ## Empty searches
