@@ -78,8 +78,8 @@
   },
   {
     "priority": "P3",
-    "title": "Report the broken sitemap links to the Public Information Office",
-    "why": "Two sitemap links are broken and the Engineering Office is missing from the directory. Fixing them at source helps every resident, not only this site's users.",
+    "title": "Report two old page addresses to the Public Information Office",
+    "why": "Checked on 2026-12-30: the sitemap links now work, but two old addresses do not lead to the right page. gumaca.gov.ph/town-profile-2/ shows \"Page not found\", and gumaca.gov.ph/transparency/ opens a flag-raising news post. Residents with old links or bookmarks still land there.",
     "where": "Known issues page; contact via helpdesk@gumaca.gov.ph once you decide to get in touch.",
     "effort": "Low"
   },
