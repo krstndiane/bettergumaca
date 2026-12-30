@@ -157,6 +157,6 @@ Citizen report forms stay out of the first release: they need bot protection and
 
 ## Open decisions
 
-- License: MIT for code and CC BY 4.0 for original text is the suggested pair
-- Maintainer: the right GitHub handle, and who is the second person?
+- License: decided 2026-12-30, MIT for code and CC BY 4.0 for original text
+- Maintainer: `@krstndiane`, confirmed 2026-12-30. Who is the second person?
 - Domain: buy at launch, or stay on the free address for now?

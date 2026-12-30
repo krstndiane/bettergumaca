@@ -103,4 +103,4 @@ Gumaca was not listed on 2026-11-18. See [docs/BETTERLGU-DIRECTORY-DRAFT.md](doc
 
 ## License
 
-Pick one before publishing — MIT for the code and CC BY 4.0 for original text is the usual pairing, and the BetterLGU template guidance suggests MIT. Documents linked from here remain the property of their publishers.
+Code is under the [MIT License](LICENSE). Original text is under [CC BY 4.0](LICENSE-CONTENT.md). Documents quoted or linked from here remain the property of their publishers.

@@ -27,14 +27,14 @@ Lopez and Atimonan are Gumaca's neighbours in the 4th district, so their maintai
 Column order from the directory table: **LGU · Domain · Repository · Socials · Status · Maintainer/s**
 
 ```
-| Gumaca, Quezon | - | - | - | 🔵 Planned | [@diadonquixote](https://github.com/diadonquixote) |
+| Gumaca, Quezon | - | - | - | 🔵 Planned | [@krstndiane](https://github.com/krstndiane) |
 ```
 
 Existing rows use the "Town, Province" form, which is why this reads "Gumaca, Quezon".
 
 Before you use it, confirm:
 
-- **Maintainer handle.** `@diadonquixote` is your GitHub handle. Change it if someone else will maintain the project, or add a co-maintainer — the directory allows several, and a second maintainer is the main defence against a portal going stale.
+- **Maintainer handle.** `@krstndiane` is your GitHub handle. Change it if someone else will maintain the project, or add a co-maintainer — the directory allows several, and a second maintainer is the main defence against a portal going stale.
 - **Domain and Repository** stay `-` until a public repository exists. Move to 🟡 Work in Progress when you publish the repository, and 🟢 Active once the site is live and you intend to keep it current. Update the row each time; the directory marks inactive Planned entries ⚠️ Stale and may list them 🤝 Open for Adoption.
 - **Socials** `-` unless you create project accounts. Do not list the Municipality's own accounts: that would imply this is an official portal.
 
