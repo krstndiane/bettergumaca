@@ -7,6 +7,7 @@
     "nav_home": "Home",
     "nav_services": "Services",
     "nav_offices": "Offices",
+    "nav_officials": "Officials",
     "nav_hotlines": "Hotlines",
     "nav_transparency": "Transparency",
     "nav_documents": "Documents",
@@ -68,7 +69,14 @@
     "search_results": "Search",
     "search_none": "No results. Try a different word, or browse by topic.",
     "search_need_js": "Search needs JavaScript. You can still browse by topic from the menu.",
-    "call": "Call"
+    "call": "Call",
+    "officials_lead": "Who represents me? This page lists the mayor, vice mayor and Sangguniang Bayan members recorded from cited sources.",
+    "officials_term": "Term",
+    "officials_office": "Office",
+    "officials_empty_title": "The officials list has not been checked yet.",
+    "officials_empty_body": "No names are shown because the municipal officials list has not yet been checked against an official source.",
+    "officials_empty_link": "Open the Municipality's official website",
+    "topic_officials": "The mayor, vice mayor and Sangguniang Bayan, with terms and sources."
   },
   "fil": {
     "skip": "Lumaktaw sa pangunahing nilalaman",
@@ -77,6 +85,7 @@
     "nav_home": "Simula",
     "nav_services": "Mga serbisyo",
     "nav_offices": "Mga tanggapan",
+    "nav_officials": "Mga opisyal",
     "nav_hotlines": "Mga hotline",
     "nav_transparency": "Transparency",
     "nav_documents": "Mga dokumento",
@@ -138,6 +147,13 @@
     "search_results": "Paghahanap",
     "search_none": "Walang resulta. Subukan ang ibang salita, o mag-browse ayon sa paksa.",
     "search_need_js": "Kailangan ng JavaScript sa paghahanap. Maaari ka pa ring mag-browse sa menu.",
-    "call": "Tawagan"
+    "call": "Tawagan",
+    "officials_lead": "Sino ang mga kinatawan ko? Nasa pahinang ito ang mga tala tungkol sa alkalde, pangalawang alkalde, at mga kasapi ng Sangguniang Bayan, kasama ang mga pinagmulan ng impormasyon.",
+    "officials_term": "Panunungkulan",
+    "officials_office": "Tanggapan",
+    "officials_empty_title": "Hindi pa nasusuri ang talaan ng mga opisyal.",
+    "officials_empty_body": "Wala pang ipinapakitang pangalan dahil hindi pa nasusuri ang talaan ng mga opisyal ng bayan batay sa opisyal na pinagmulan.",
+    "officials_empty_link": "Buksan ang opisyal na website ng Bayan",
+    "topic_officials": "Ang alkalde, pangalawang alkalde, at mga kasapi ng Sangguniang Bayan, kasama ang panunungkulan at mga pinagmulan."
   }
 }
