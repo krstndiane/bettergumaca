@@ -385,15 +385,15 @@
     "fee": "None",
     "processing_time": "~75 minutes",
     "requirements": [
-      "Financial / Medical Assistance: Updated, original, or certified copy of Medical Certificate / Medical Abstract",
-      "Financial / Medical Assistance: Doctor’s Prescription / Hospital Bill",
-      "Financial / Medical Assistance: Barangay Certificate of Indigency",
+      "Financial / Medical Assistance: Updated, original, or certified copy of Medical Certificate / Medical Abstract (Attending Physician)",
+      "Financial / Medical Assistance: Doctor’s Prescription / Hospital Bill (Hospital Billing Station)",
+      "Financial / Medical Assistance: Barangay Certificate of Indigency (Concerned Barangay)",
       "Financial / Medical Assistance: Any valid ID of the client & the claimant",
-      "Burial Assistance: Funeral contract",
-      "Burial Assistance: Registered Death Certificate",
-      "Burial Assistance: Barangay Certificate of Indigency",
+      "Burial Assistance: Funeral contract (Funeral Service Provider)",
+      "Burial Assistance: Registered Death Certificate (MCR)",
+      "Burial Assistance: Barangay Certificate of Indigency (Concerned Barangay)",
       "Burial Assistance: Any valid ID of the client & the claimant",
-      "Transportation Assistance: Barangay Certificate of Indigency",
+      "Transportation Assistance: Barangay Certificate of Indigency (Concerned Barangay)",
       "Transportation Assistance: Proof of need to travel",
       "Transportation Assistance: Any valid ID of the client"
     ],
@@ -411,6 +411,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -423,12 +428,12 @@
     "fee": "None",
     "processing_time": "~30 minutes",
     "requirements": [
-      "Updated Medical / Clinical Abstract",
-      "Hospital Bill / Promissory Note",
-      "Updated Doctor’s Prescription",
-      "Request for procedures + quotation (CT Scan, MRI, 2D Echo, etc.)",
+      "Updated Medical / Clinical Abstract (Attending Physician)",
+      "Hospital Bill / Promissory Note (Hospital Billing Station)",
+      "Updated Doctor’s Prescription (Attending Physician)",
+      "Request for procedures + quotation (CT Scan, MRI, 2D Echo, etc.) (Attending Physician)",
       "Treatment Protocol (for chemotherapy and dialysis)",
-      "Barangay Certificate of Indigency",
+      "Barangay Certificate of Indigency (Concerned Barangay)",
       "Any valid ID of the client and the claimant"
     ],
     "summary": null,
@@ -445,6 +450,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -457,9 +467,9 @@
     "fee": "ID: ₱30 (Federation); Booklet for Medicines: ₱35 (Federation); DTI Purchase Booklet: ₱35 (Federation)",
     "processing_time": "~33 minutes",
     "requirements": [
-      "Senior Citizen’s Application Form",
-      "Birth Certificate",
-      "Barangay Residency",
+      "Senior Citizen’s Application Form (OSCA Office)",
+      "Birth Certificate (MCR)",
+      "Barangay Residency (Concerned Barangay)",
       "1×1 picture — 2 copies"
     ],
     "summary": null,
@@ -470,12 +480,17 @@
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints the total as \"Up to ₱100 (Federation dues)\". It gives no fee for the step where the application form is issued; the other steps are printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints the total as \"Up to ₱100 (Federation dues)\". Three steps have a fee: ₱30, ₱35 and ₱35. It gives no fee for the step where the application form is issued; the remaining steps are printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Corrected the note on step fees. Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -488,10 +503,10 @@
     "fee": "None",
     "processing_time": null,
     "requirements": [
-      "Philippine Registry for Persons with Disabilities (PRPWD) Form",
-      "Latest Medical Certificate",
-      "Birth Certificate and any government-issued ID",
-      "Barangay Residency",
+      "Philippine Registry for Persons with Disabilities (PRPWD) Form (PDAO)",
+      "Latest Medical Certificate (Attending Physician)",
+      "Birth Certificate and any government-issued ID (MCR and other agencies)",
+      "Barangay Residency (Concerned Barangay)",
       "2 copies of 1×1 picture (for the form and ID) + 1 copy of 2×2 picture"
     ],
     "summary": null,
@@ -502,12 +517,17 @@
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page gives no processing time; it says: \"Processing time was not specified on the office’s ARTA Citizen’s Charter for this transaction — flagged for confirmation.\" It also gives no fee for the step where the application form is issued; the other steps are printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page gives no processing time; it says: \"Processing time was not specified on the office’s ARTA Citizen’s Charter for this transaction — flagged for confirmation.\" It also gives no fee for the step where the application form is issued; the other steps are printed as \"None\". The page also lists the release of a Medicine Booklet and a Purchase Booklet, each with the fee printed as \"None\". To check: compare the name, fee, time and requirements with the charter once it opens.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added the two booklets to the note. Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -520,14 +540,14 @@
     "fee": "None",
     "processing_time": "~45 minutes (plus scheduled home visit)",
     "requirements": [
-      "Barangay Residency Certificate",
-      "Affidavit of two disinterested persons (for unwed, abandoned, separated, widow/widower for more than a year)",
-      "Photocopy of birth certificates for minor children (bring originals)",
-      "Certificate of Legal Separation (original), if applicable",
-      "Certificate of Finality of Marriage (original), if applicable",
-      "Certificate from jail, for applicants whose spouse has been jailed for one year",
-      "Death Certificate (bring original), if applicable",
-      "Birth Certificates of the children",
+      "Barangay Residency Certificate (Concerned Barangay)",
+      "Affidavit of two disinterested persons (for unwed, abandoned, separated, widow/widower for more than a year) (Attorney’s Office)",
+      "Photocopy of birth certificates for minor children (bring originals) (MCR)",
+      "Certificate of Legal Separation (original), if applicable (Attorney’s Office)",
+      "Certificate of Finality of Marriage (original), if applicable (Attorney’s Office)",
+      "Certificate from jail, for applicants whose spouse has been jailed for one year (Jail)",
+      "Death Certificate (bring original), if applicable (MCR)",
+      "Birth Certificates of the children (MCR)",
       "1×1 picture — 2 copies"
     ],
     "summary": null,
@@ -544,6 +564,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -556,8 +581,8 @@
     "fee": "None",
     "processing_time": "duration depends on case complexity (up to 1 week)",
     "requirements": [
-      "Barangay Endorsement / Referral",
-      "PNP Endorsement / Referral (if applicable)"
+      "Barangay Endorsement / Referral (Concerned Barangay)",
+      "PNP Endorsement / Referral (if applicable) (PNP)"
     ],
     "summary": null,
     "url": null,
@@ -573,6 +598,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -585,9 +615,9 @@
     "fee": "None",
     "processing_time": "~4–5 hours",
     "requirements": [
-      "Barangay Endorsement / Referral",
-      "PNP Endorsement / Referral (if applicable)",
-      "Birth Certificate"
+      "Barangay Endorsement / Referral (Concerned Barangay)",
+      "PNP Endorsement / Referral (if applicable) (PNP)",
+      "Birth Certificate (MCR)"
     ],
     "summary": null,
     "url": null,
@@ -603,6 +633,11 @@
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -615,7 +650,7 @@
     "fee": "₱320",
     "processing_time": "~4–5 hours",
     "requirements": [
-      "Photocopy of couple’s Birth Certificates",
+      "Photocopy of couple’s Birth Certificates (MCR)",
       "2 long folders and 2 brown long envelopes"
     ],
     "summary": null,
@@ -626,12 +661,17 @@
     "source_url": "https://gumaca.gov.ph/mswdo-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints ₱320 at the \"Payment of fee\" step, no fee for the inquiry step, and \"None\" for the others. The Municipal Agriculture page lists \"Pre-Marriage Orientation / Counseling\" with fee \"None\" and time \"1–2 hours\"; confirm which applies. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page prints ₱320 at the \"Payment of fee\" step, no fee for the inquiry step, and \"None\" for the others. The Municipal Agriculture page lists \"Pre-Marriage Orientation / Counseling\" with fee \"None\" and time \"1–2 hours\"; the MSWDO page describes PMOC as \"joint with MHO and MAO\", so the two entries may describe one process. Confirm which fee and time apply. To check: compare the name, fee, time and requirements with the charter once it opens.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added the \"joint with MHO and MAO\" wording to the note. Added where to get each requirement, as printed on the office page."
       }
     ]
   },
@@ -808,12 +848,17 @@
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
     "retrieved": "2026-12-30",
     "status": "needs-review",
-    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. The MSWDO page lists \"Pre-Marriage Orientation and Counseling (PMOC)\" with fee \"₱320\" and time \"~4–5 hours\"; confirm which applies. To check: compare the name, fee, time and requirements with the charter once it opens.",
+    "note": "The Citizen's Charter PDF returned a 404 on 2026-12-30, so this entry comes from the office page and has not been compared with the charter. The page does not give the requirements. The MSWDO page lists \"Pre-Marriage Orientation and Counseling (PMOC)\" with fee \"₱320\" and time \"~4–5 hours\"; the MSWDO page describes PMOC as \"joint with MHO and MAO\", so the two entries may describe one process. Confirm which fee and time apply. To check: compare the name, fee, time and requirements with the charter once it opens.",
     "history": [
       {
         "date": "2026-12-30",
         "by": "data-agent",
         "change": "Added from the office page. The charter PDF could not be opened (404)."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Added the MSWDO page's \"joint with MHO and MAO\" wording to the note."
       }
     ]
   },
