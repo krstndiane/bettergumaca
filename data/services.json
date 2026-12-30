@@ -20,13 +20,18 @@
     "source_label": "Office of the Municipal Mayor page",
     "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -50,13 +55,18 @@
     "source_label": "Office of the Municipal Mayor page",
     "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -80,13 +90,18 @@
     "source_label": "Office of the Municipal Mayor page",
     "source_url": "https://gumaca.gov.ph/municipal-mayor-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -106,13 +121,18 @@
     "source_label": "Office of the Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -132,13 +152,18 @@
     "source_label": "Office of the Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -158,13 +183,18 @@
     "source_label": "Office of the Municipal Agriculture page",
     "source_url": "https://gumaca.gov.ph/municipal-agriculture-gumaca/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check the fee, processing time and requirements with the office.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Fee, processing time and requirements copied from the office page, which cites the office's ARTA Citizen's Charter."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -184,13 +214,18 @@
     "source_label": "Municipal Services page",
     "source_url": "https://gumaca.gov.ph/services/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": "Runs on an external system (bpbc.ibpls.com), not on the municipal website. You leave the official site to use it.",
+    "status": "needs-review",
+    "note": "Runs on an external system (bpbc.ibpls.com), not on the municipal website. You leave the official site to use it. A person must check that the link opens and the online service still works as described.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Services page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },
@@ -210,13 +245,18 @@
     "source_label": "Municipal Services page",
     "source_url": "https://gumaca.gov.ph/services/",
     "retrieved": "2026-11-18",
-    "status": "verified",
-    "note": null,
+    "status": "needs-review",
+    "note": "A person must check that the link opens and the online service still works as described.",
     "history": [
       {
         "date": "2026-11-18",
         "by": "initial-import",
         "change": "Imported from the official Services page."
+      },
+      {
+        "date": "2026-12-30",
+        "by": "data-agent",
+        "change": "Status changed from verified to needs-review: imported in November 2026 with no record of a person checking it. Note says what to check. No facts changed."
       }
     ]
   },

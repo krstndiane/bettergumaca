@@ -17,11 +17,11 @@
   },
   {
     "id": "issue-meo-missing",
-    "title": "The Municipal Engineering Office is missing from the offices directory",
-    "what": "MEO does not appear on the Offices and Departments page. The sitemap reaches it through a path containing \"__trashed\", which redirects to /meo/.",
-    "why": "Residents looking for building permits cannot find the office from the directory, although its 18 permit forms are published.",
+    "title": "Fixed: the Municipal Engineering Office is now in the offices directory",
+    "what": "On 2026-12-30 the Offices and Departments page listed the Municipal Engineering Office (MEO), with a link to /gumaca-engineering-office/. The sitemap links to the same page. On 2026-11-18 the office was missing from the directory, and the sitemap reached it through a path containing \"__trashed\".",
+    "why": "Residents looking for building permits can now find the office from the directory.",
     "where": "https://gumaca.gov.ph/offices-and-departments/",
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-30"
   },
   {
     "id": "issue-transparency-empty",
