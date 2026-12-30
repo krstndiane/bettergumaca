@@ -61,7 +61,7 @@ function provenance(r) {
 }
 
 /* ---------- layout ---------- */
-const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
+const NAV = [['', 'nav_home'], ['services/', 'nav_services'], ['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['budget/', 'nav_budget'], ['hotlines/', 'nav_hotlines'], ['transparency/', 'nav_transparency'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances'], ['about/', 'nav_about']];
 const favicon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23145a52'/%3E%3Cpath d='M9 8h8a5 5 0 0 1 2 9.6A5 5 0 0 1 17 24H9z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E";
 const pages = [];
 
@@ -138,12 +138,13 @@ const topics = [
   ['services/', 'nav_services', services.length, 'Fees, requirements and processing times, with the office that handles each'],
   ['offices/', 'nav_offices', offices.length, 'Heads, locations, phone numbers and emails in one list'],
   ['officials/', 'nav_officials', officials.length, null, 'topic_officials'],
+  ['budget/', 'nav_budget', projects.length, null, 'topic_budget'],
   ['hotlines/', 'nav_hotlines', hotlines.length, 'Disaster, police, fire, health, coast guard and hospital numbers'],
   ['transparency/', 'nav_transparency', transparency.length, 'What the Municipality must publish, and what is published so far'],
   ['documents/', 'nav_documents', documents.length, "Citizen's Charters and downloadable forms"],
   ['ordinances/', 'nav_ordinances', ordinances.length, 'Municipal ordinances filed with the UP Law Center'],
 ];
-const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t('no_records') : `${n} ${t('records')}`}</p></li>`).join('');
+const cards = topics.map(([p, k, n, d, dk]) => `<li class="card"><h3><a href="${href(p)}">${t(k)}</a></h3><p>${dk ? t(dk) : esc(d)}</p><p class="meta">${n === 0 ? t(k === 'nav_budget' ? 'budget_no_records' : 'no_records') : `${n} ${t('records')}`}</p></li>`).join('');
 const feeServices = services.filter((s) => s.fee);
 layout({
   p: '', title: site.name,
@@ -273,6 +274,54 @@ ${provenance(official)}</li>`;
   });
 }
 
+/* ---------- Budget and projects ---------- */
+{
+  addIdx(EN.budget_title, 'Page', 'budget/', 'budget-page', EN.budget_lead);
+  const budgetCategories = transparency.filter((entry) => /budget/i.test(entry.document || ''));
+  const budgetStatuses = [...new Set(budgetCategories.map((entry) => entry.official_status).filter(Boolean))];
+  const budgetChecked = budgetCategories.map((entry) => entry.retrieved).filter(Boolean).sort().at(-1);
+  const projectStatusLabels = {
+    verified: 'budget_status_verified',
+    'needs-review': 'budget_status_needs_review',
+    outdated: 'budget_status_outdated',
+    'not-found': 'budget_status_not_found',
+  };
+  const items = projects.map((project) => {
+    addIdx(project.title, 'Project', 'budget/', project.id, `${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`);
+    const dateValue = (value) => value ? { html: `<time datetime="${esc(value)}">${fmtDate(value)}</time>` } : null;
+    const fields = [
+      [EN.budget_record_id, project.id],
+      [EN.budget_location, project.location],
+      [EN.budget_implementing_office, project.implementing_office],
+      [EN.budget_contractor, project.contractor],
+      [EN.budget_contract_amount, project.contract_amount],
+      [EN.budget_fund_source, project.fund_source],
+      [EN.budget_start_date, dateValue(project.start_date)],
+      [EN.budget_target_completion, dateValue(project.target_completion)],
+      [EN.budget_project_status, project.project_status],
+    ].filter(([, value]) => value !== null && value !== undefined);
+    const facts = fields.length ? `<dl class="facts">${fields.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value && typeof value === 'object' ? value.html : esc(value)}</dd></div>`).join('')}</dl>` : '';
+    const projectLink = project.url ? `<p class="links">${ext(project.url, t('budget_project_link'))}</p>` : '';
+    const checkStatus = `<span class="badge badge-${STATUS[project.status][1]}">${t(projectStatusLabels[project.status])}</span>`;
+    return `<li id="${esc(project.id)}" class="card" ${attrs(`${project.title} ${project.location || ''} ${project.implementing_office || ''} ${project.contractor || ''} ${project.fund_source || ''} ${project.project_status || ''}`)}>
+<h3>${esc(project.title)}</h3><p class="meta">${t('budget_record_check_status')} ${checkStatus}${staleFlag(project)}</p>${facts}
+${project.note ? `<p class="note">${esc(project.note)}</p>` : ''}${projectLink}
+<p class="small">${t('source')}: ${esc(project.source_org)} — ${ext(project.source_url, esc(project.source_label))} · ${t('last_checked')}: <time datetime="${esc(project.retrieved)}">${fmtDate(project.retrieved)}</time></p>
+${provenance(project)}</li>`;
+  }).join('');
+  const statusText = budgetStatuses.length ? budgetStatuses.map((status) => `“${esc(status)}”`).join(', ') : null;
+  const empty = `<section class="empty-state" aria-labelledby="budget-empty-title"><h2 id="budget-empty-title">${t('budget_empty_title')}</h2>
+${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusText}.</p><p>${t('budget_empty_checked')} <time datetime="${esc(budgetChecked)}">${fmtDate(budgetChecked)}</time>.</p>` : `<p>${t('budget_no_transparency_status')}</p>`}
+<p><a href="${href('transparency/')}">${t('budget_transparency_link')}</a> · ${ext(budgetCategories[0]?.source_url || 'https://gumaca.gov.ph/transparency-seal/', t('budget_transparency_source_link'))}</p></section>`;
+  const portal = `<section class="callout" aria-labelledby="budget-portal-title"><h2 id="budget-portal-title">${t('budget_portal_heading')}</h2>
+<p>${t('budget_portal_plan')}</p><p>${t('budget_portal_note')}</p></section>`;
+  layout({
+    p: 'budget/', title: EN.budget_title,
+    desc: EN.budget_lead,
+    body: `${pageHead(t('budget_title'), t('budget_lead'))}<div class="wrap" id="budget-page">${projects.length ? `<ul class="cards cols">${items}</ul>` : empty}${portal}</div>`,
+  });
+}
+
 /* ---------- Hotlines ---------- */
 {
   const items = hotlines.map((h) => {
@@ -350,24 +399,26 @@ ${provenance(d)}</li>`;
 /* ---------- Ordinances ---------- */
 {
   const items = ordinances.map((o) => {
-    addIdx(o.number, 'Ordinance', 'ordinances/', o.id, `${o.number} ${o.title}`);
+    const isResolution = o.id.startsWith('res-');
+    addIdx(o.number, isResolution ? EN.issuance_resolution : EN.issuance_ordinance, 'ordinances/', o.id, `${o.number} ${o.title}`);
     return `<li id="${o.id}" class="card" ${attrs(`${o.number} ${o.title}`)}>
 <h3>${esc(o.number)}</h3><p>${esc(o.title)}</p>
 <dl class="facts"><div><dt>Date issued</dt><dd>${o.issued ? fmtDate(o.issued) : 'Not shown on the record'}</dd></div>
 <div><dt>Date filed</dt><dd>${o.filed ? fmtDate(o.filed) : 'Not shown on the record'}</dd></div>
 <div><dt>Registration</dt><dd>${esc(o.registration)}</dd></div></dl>
-<p class="meta">${badge(o.status)}</p>
+<p class="meta">${t(isResolution ? 'issuance_resolution' : 'issuance_ordinance')} ${badge(o.status)}</p>
 <p class="note">${esc(o.note)}</p>
 <p class="links">${ext(o.url, t('open_record'))}</p>${provenance(o)}</li>`;
   }).join('');
+  const registerChecked = '2026-12-30';
   layout({
     p: 'ordinances/', title: 'Municipal ordinances',
     desc: 'Gumaca municipal ordinances recorded from the National Administrative Register at the UP Law Center, with exact titles, dates and links.',
     body: `${pageHead(t('nav_ordinances'), 'The Municipality does not publish its ordinances on its website. Local ordinances are filed with the Office of the National Administrative Register at the UP Law Center, and that is where these come from.')}
 <div class="wrap">
-<section class="callout"><h2>Only ${ordinances.length} of 129 are listed here</h2>
-<p>A search of the National Administrative Register for Gumaca returned <strong>129 issuances</strong> on ${fmtDate(site.last_data_update)}. Only the ${ordinances.length} below have been recorded, because only their exact titles were confirmed. The rest were seen in summarised form, and this project does not publish paraphrased titles as if they were the real ones.</p>
-<p>${ext('https://naro.law.upd.edu.ph/search?q=Gumaca', 'Search all Gumaca issuances on NARO')} · <a href="${href('tasks/')}">see the backlog task</a></p></section>
+<section class="callout"><h2>${t('ordinances_register_heading')}</h2>
+<p>${t('ordinances_register_total')} <time datetime="${registerChecked}">${fmtDate(registerChecked)}</time>. ${t('ordinances_page_shows')} <strong>${ordinances.length}</strong> ${t('records')}. ${t('ordinances_titles_exact')} ${t('ordinances_held_review')}</p>
+<p>${ext('https://naro.law.upd.edu.ph/search?q=Gumaca', t('ordinances_search_register'))} · <a href="${href('tasks/')}">${t('ordinances_backlog_link')}</a></p></section>
 <ul class="cards" data-filter-list>${items}</ul>
 <p class="note">Ordinance numbers can repeat or be reused in source records. Where the register shows something inconsistent, check the official copy before relying on it.</p>
 </div>`,
@@ -461,7 +512,7 @@ layout({
 <h2 id="privacy">What not to publish</h2>
 <p>Only publish contact details an office has published itself as a public channel. Do not collect or republish personal information about residents, and do not copy entire documents when a link will do.</p>
 <h2 id="corrections">Reporting a correction</h2>
-<p>${site.repo_url ? `Open an issue at ${ext(site.repo_url, esc(site.repo_url))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
+<p>${site.repo_url ? `${ext(`${site.repo_url.replace(/\/+$/, '')}/issues/new`, t('correction_issue_link'))}.` : 'The public repository is not published yet, so there is no issue tracker to link to. Once it is, set <code>repo_url</code> in <code>data/site.json</code> and this page will link to it.'} Include the page, what is wrong, and a link to the source that shows the right information. Please do not include personal details in a correction report.</p>
 <h2>Open work</h2><p>See the <a href="${href('tasks/')}">research backlog</a> and the <a href="${href('known-issues/')}">known issues</a>.</p>
 </div>`,
 });
