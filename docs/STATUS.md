@@ -17,9 +17,9 @@ Kept by the Lead. Last updated 2026-12-30.
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
 | D4 | Data | Assigned | On `data-d4-records`. Search log goes under Empty searches below |
-| D2b | Data | Assigned | Engineering Office charter, on `data-d2b-engineering`. Planning and human resources charters also open |
+| D2b | Data | Being checked | 13 Engineering Office services on `data-d2b-engineering`, not merged yet. Most fees are schedules, so they are null with the page number. Planning and human resources charters also open |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | D5 running | Still to check: 2 new hotlines, 3 new offices, D2 follow-up edits, and everything in progress |
+| C1 | Checker | 3 running | Ordinances; Engineering Office services; and the earlier additions no Checker had seen |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
