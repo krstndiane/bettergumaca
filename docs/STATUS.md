@@ -25,7 +25,8 @@ Kept by the Lead. Last updated 2026-12-30.
 | D6 | Data | Merged, names decided by Diane | All 59 codes and all 2015 and 2020 counts match PSA (2026-12-30). Five names are written differently: PSA has San Diego Poblacion, San Diego, Marcelo H. Del Pilar, Mataas Na Bundok, San Juan De Jesus. PSA's 2015 and 2020 files support 8 poblacion barangays; the municipal town profile says nine without naming them. No official source found for the fort watching over Lamon Bay. |
 | P1 | Diane | Live | Public preview at <https://krstndiane.github.io/bettergumaca/>, published at Diane's request 2026-12-30, before the O4 review. Run the manual "Deploy to GitHub Pages" workflow to update it, when Diane asks |
 | D8, S8, D9, S9 | Data, Brand | Merged and live | 2024 census counts, names, review labels, tower text. The municipality now marks 9 of 20 disclosure categories Published (2026-12-30); shown with links. The cash advances file lists named people, so only the official page is linked |
-| D10 | Data | Assigned | Refresh the public to-do list and hotline notes |
+| D10 | Data | Merged, not live yet | Public to-do list, updates and hotline notes corrected. No phone numbers changed |
+| S10 | Brand (Codex, GPT-6.3 Astra) | Working | Refine the whole interface at Diane's request. Diane sees a preview before it is merged or published |
 | D7 | Data | Merged | The Engineering Office is now in the official directory and both sitemap links work |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | T1 | Diane | On hold | Tentative, Diane 2026-12-30. Consent form is ready if it goes ahead |
