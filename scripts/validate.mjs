@@ -119,6 +119,22 @@ for (const f of ['offices', 'services', 'hotlines', 'documents', 'transparency',
       if (f === 'projects' && r.contract_amount !== null && (typeof r.contract_amount !== 'string' || !r.contract_amount.trim())) {
         err(`${where}: contract_amount must be null or the exact published amount as a string`);
       }
+      if (f === 'projects') {
+        const hasAmount = Object.hasOwn(r, 'published_amount');
+        const hasLabel = Object.hasOwn(r, 'published_amount_label');
+        if (hasAmount !== hasLabel) err(`${where}: published_amount and published_amount_label must appear together`);
+        if (hasAmount && hasLabel) {
+          const amount = r.published_amount;
+          const label = r.published_amount_label;
+          if (amount === null && label === null) {
+            // Both values may be unavailable, but the optional fields stay paired.
+          } else if (typeof amount !== 'string' || !amount.trim() || !['Approved Budget for the Contract', 'Total Project Cost'].includes(label)) {
+            err(`${where}: published_amount and published_amount_label must be a non-empty exact amount and a supported source label, or both null`);
+          } else if (r.contract_amount !== null) {
+            err(`${where}: contract_amount must be null when published_amount is used`);
+          }
+        }
+      }
     }
   }
 }

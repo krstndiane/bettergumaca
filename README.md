@@ -14,7 +14,7 @@ The official website publishes a lot, but it is organised office by office. A re
 
 | Section | Records | Notes |
 | --- | --- | --- |
-| Services | 31 | Copied from office pages. Civil Registrar and Rural Health Unit services are not listed individually yet, because their Citizen's Charter links do not open |
+| Services | 53 | Copied from office pages. Civil Registrar and Rural Health Unit services are not listed individually yet, because their Citizen's Charter links do not open |
 | Offices | 17 | Heads, locations, hours, phones, emails |
 | Officials | 12 | Mayor, vice mayor and Sangguniang Bayan |
 | Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
