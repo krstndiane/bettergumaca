@@ -21,7 +21,7 @@ The official website publishes a lot, but it is organised office by office. A re
 | Barangays | 59 | All `needs-review`. The map and barangay pages use Philippine Statistics Authority (PSA) population counts for 2024, 2020 and 2015, the PSA’s 2020 census file for the town proper list and Wikidata for the fort location. See [sources and credits](data/barangays.json) |
 | Officials | 12 | Mayor, vice mayor and Sangguniang Bayan |
 | Hotlines | 8 | MDRRMO (KALASAG), PNP, BFP, Municipal Health Office, Coast Guard, District Hospital, QUEZELCO I, Water District |
-| Transparency | 20 | Municipal posting status for each category, with links in 10 categories |
+| Transparency | 20 | Municipal posting status for each category, with document links in 9 categories |
 | Budget and projects | 40 | 2 DILG SubayBAYAN projects and 38 PhilGEPS notices. Amounts are labelled “Total Project Cost” or “Approved Budget for the Contract” as published. They do not show money spent |
 | Documents | 10 | Citizen's Charters and forms. Five Charter links returned 404 on 2026-12-30, and the Assessor’s Charter was pending upload |
 | Ordinances | 120 | Ordinances and resolutions, from the 122 Gumaca issuances in the UP Law Center register |
