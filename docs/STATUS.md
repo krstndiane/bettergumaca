@@ -16,11 +16,11 @@ Kept by the Lead. Last updated 2026-12-30.
 | S3 | Site | Merged, not reviewed on screen | Officials page builds; phone and desktop layout not tested by the Lead |
 | S4 | Site | Assigned | On `site-s4-budget`, continuing the half-written page |
 | D3 | Data | Merged, waiting for O4 | 12 officials, notes corrected. Reviewers confirm the current holders of the Castillo and Marquez seats |
-| D4 | Data | Assigned | On `data-d4-records`. Search log goes under Empty searches below |
+| D4 | Data | Lead reviewed, to be checked | 40 projects on `data-d4-records`, not merged: 38 PhilGEPS, 2 DILG. COA would not open. See [SEARCH-LOG.md](SEARCH-LOG.md). Needs a field for published amounts first |
 | D2b | Data | Checked and merged, waiting for O4 | 13 Engineering Office services, all matched the charter |
-| D2c | Data | Assigned | Planning (32 pages) and human resources (7 pages) charters, external services only, on `data-d2b-engineering` |
+| D2c | Data | Being checked | 8 planning services and 1 human resources service on `data-d2b-engineering` |
 | S5 | Site | Waiting | S3, S4. Also replace the fixed "of 129" text on the Ordinances page and in `README.md`, and label resolutions as resolutions |
-| C1 | Checker | Up to date | Done: D1, D2, D2b, D3, D5. Next: D2c and D4 |
+| C1 | Checker | 1 running | D2c. Next: D4. Done: D1, D2, D2b, D3, D5 |
 | O4, O5 | Diane | Waiting | C1; then D1, D2, D3, S5. Diane is arranging people to check the records against sources before deployment |
 | B1 | Budget | Waiting | O5 |
 
@@ -39,7 +39,9 @@ Diane asked the Lead on 2026-12-30 to do what is best for now. Until the reviewe
 - Officials: keep both Castillo and Marquez as the official page lists them, marked `needs-review`.
 - Ordinances: leave out the two about named health workers' leave credits; include the two cockpit franchises, which are public grants. Keep the loan resolution (3419) and the memorial marker ordinance (3461), which name people in public roles.
 - A phone number that may have been personal was removed from the files and from the git history before the first push.
+- Project amounts: the sources print approved budgets and project costs, not contract amounts. `projects.json` gets two more fields, `published_amount` (the exact printed figure) and `published_amount_label` (what the source calls it). `contract_amount` stays null unless a source gives one. Amounts are never described as money spent, and never added up.
+- PhilGEPS "Awarded" is the status of a notice, not the progress of the works. The site must say so.
 
 ## Empty searches
 
-None logged yet.
+See [SEARCH-LOG.md](SEARCH-LOG.md).
