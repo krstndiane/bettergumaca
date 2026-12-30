@@ -101,8 +101,20 @@ function loadTricycleList() {
 }
 
 const site = read('data/site.json');
-const tricycleRemovalContact = typeof site.tricycle_removal_contact === 'string' ? site.tricycle_removal_contact.trim() : '';
+const showTricycles = process.env.TRICYCLE_LIST_FILE !== undefined;
+const tricycleRemovalContact = showTricycles && typeof site.tricycle_removal_contact === 'string' ? site.tricycle_removal_contact.trim() : '';
 const i18n = read('src/i18n.json');
+// Publish only the wording applicable to this build in both languages.
+for (const dict of [i18n.en, i18n.fil]) {
+  for (const key of Object.keys(dict)) {
+    if (key.endsWith('_with_tricycles')) {
+      if (showTricycles) dict[key.slice(0, -'_with_tricycles'.length)] = dict[key];
+      delete dict[key];
+    } else if (!showTricycles && key.includes('tricycle')) {
+      delete dict[key];
+    }
+  }
+}
 const EN = i18n.en;
 const offices = read('data/offices.json');
 const services = read('data/services.json');
@@ -157,7 +169,7 @@ function provenance(r) {
 
 /* ---------- layout ---------- */
 const NAV = [
-  ['nav_services', [['services/', 'nav_services'], ['tricycles/', 'nav_tricycles']]],
+  ['nav_services', [['services/', 'nav_services'], ...(showTricycles ? [['tricycles/', 'nav_tricycles']] : [])]],
   ['nav_barangays', [['barangays/', 'nav_barangays']]],
   ['nav_government', [['offices/', 'nav_offices'], ['officials/', 'nav_officials'], ['hotlines/', 'nav_hotlines']]],
   ['nav_transparency', [['transparency/', 'nav_transparency'], ['budget/', 'budget_title'], ['documents/', 'nav_documents'], ['ordinances/', 'nav_ordinances']]],
@@ -268,7 +280,7 @@ const topics = [
   ['officials/', 'nav_officials', officials.length, 'topic_officials'],
   ['budget/', 'nav_budget', projects.length, 'topic_budget'],
   ['hotlines/', 'nav_hotlines', hotlines.length, 'home_hotlines_desc'],
-  ['tricycles/', 'nav_tricycles', tricycles.length, 'topic_tricycles'],
+  ...(showTricycles ? [['tricycles/', 'nav_tricycles', tricycles.length, 'topic_tricycles']] : []),
   ['transparency/', 'nav_transparency', transparency.length, 'home_transparency_desc'],
   ['documents/', 'nav_documents', documents.length, 'home_documents_desc'],
   ['ordinances/', 'nav_ordinances', ordinances.length, 'home_ordinances_desc'],
@@ -277,7 +289,7 @@ const cards = topics.map(([p, k, n, descriptionKey]) => `<li class="card"><h3><a
 const feeServices = services.filter((s) => s.fee && s.processing_time);
 layout({
   p: '', title: site.name,
-  desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents, transparency records and consent-based tricycle contacts.`,
+  desc: `An independent, community-maintained guide to public information from the Municipality of Gumaca, Quezon: services and fees, offices, emergency hotlines, documents and transparency records.`,
   body: `<div class="wrap feature">
   <div class="hero">
     <h1>${t('hero_title')}</h1>
@@ -460,7 +472,7 @@ ${statusText && budgetChecked ? `<p>${t('budget_empty_status_lead')} ${statusTex
 }
 
 /* ---------- Tricycle contacts ---------- */
-{
+if (showTricycles) {
   addIdx(EN.tricycles_title, 'Page', 'tricycles/', 'tricycles-page', EN.tricycles_lead);
   const roleLabels = { driver: 'tricycles_role_driver', dispatcher: 'tricycles_role_dispatcher' };
   const contactLabels = { call: 'tricycles_contact_call', text: 'tricycles_contact_text', both: 'tricycles_contact_both' };
@@ -661,7 +673,7 @@ layout({
 <h2>${t('about_languages')}</h2><p>${t('about_languages_text')}</p>
 <h2>${t('about_privacy')}</h2>
 <p>${t('about_privacy_text')} ${t('no_tracking')}</p>
-${tricycleRemovalContact ? `<p>${t('tricycles_removal_sentence')}</p>` : ''}<p>${t('tricycles_note_no_github')}</p>
+${tricycleRemovalContact ? `<p>${t('tricycles_removal_sentence')}</p>` : ''}${showTricycles ? `<p>${t('tricycles_note_no_github')}</p>` : ''}
 <h2>${t('about_corrections')}</h2>
 <p>${t('about_corrections_before')} <a href="${href('maintain/#corrections')}">${t('footer_report')}</a>. ${t('about_corrections_middle')} <a href="mailto:${esc(site.official_contact.email)}">${esc(site.official_contact.email)}</a>.</p>
 </div>`,
